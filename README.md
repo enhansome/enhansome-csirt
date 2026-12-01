@@ -2,7 +2,7 @@
 
 **Please contribute through pull requests ;)** See [CONTRIBUTING](CONTRIBUTING.md).
 
-Another great list: [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,623 | 🐛 123 | 📅 2026-11-26
+Another great list: [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,625 | 🐛 125 | 📅 2026-11-26
 
 ## Contents
 
@@ -111,7 +111,7 @@ Local resources kept in this repository:
 
 ### Books
 
-* [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 262,542 | 🐛 190 | 📅 2024-11-19
+* [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) ⭐ 262,863 | 🐛 190 | 📅 2024-11-19
 * [Practical Cryptography for Developers](https://cryptobook.nakov.com/), [github](https://github.com/nakov/practical-cryptography-for-developers-book) ⭐ 3,849 | 🐛 60 | 🌐 CSS | 📅 2024-06-07
 * Nice list [here](lists/books.md) by [Cert.BR](http://www.cert.br)
 * [Security Engineering](https://www.cl.cam.ac.uk/~rja14/book.html) — Third Edition
@@ -128,8 +128,8 @@ Local resources kept in this repository:
 
 #### Training and Certifications
 
-* [Awesome Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,804 | 🐛 23 | 📅 2026-08-28: A curated list of awesome infosec courses and training resources.
-* [awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills) ⭐ 4,826 | 🐛 0 | 📅 2026-11-30: A curated list of hacking environments where you can train your cyber skills legally and safely.
+* [Awesome Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,806 | 🐛 23 | 📅 2026-08-28: A curated list of awesome infosec courses and training resources.
+* [awesome-cyber-skills](https://github.com/joe-shenouda/awesome-cyber-skills) ⭐ 4,831 | 🐛 0 | 📅 2026-11-30: A curated list of hacking environments where you can train your cyber skills legally and safely.
 * [Guide-CEH-Practical-Master](https://github.com/CyberSecurityUP/Guide-CEH-Practical-Master) ⭐ 1,417 | 🐛 2 | 📅 2023-10-08
 * [AWAE-PREP](https://github.com/wetw0rk/AWAE-PREP) ⭐ 951 | 🐛 1 | 🌐 Java | 📅 2025-01-06: This repository will serve as the "master" repo containing all trainings and tutorials done in preperation for OSWE in conjunction with the AWAE course. This repo will likely contain custom code by me and various courses.
 * [JustTryHarder](https://github.com/sinfulz/JustTryHarder) ⭐ 843 | 🐛 0 | 🌐 Python | 📅 2026-07-07: a cheat sheet which will aid you through the PWK course & the OSCP Exam. (Inspired by PayloadAllTheThings).
@@ -165,7 +165,7 @@ Local resources kept in this repository:
 
 #### Conferences and Slides
 
-* [Hardware Memory Tagging to make C/C++ memory safe(r)](https://github.com/google/sanitizers/blob/master/hwaddress-sanitizer/Hardware%20Memory%20Tagging%20to%20make%20C_C%2B%2B%20memory%20safe%28r%29%20-%20iSecCon%202018.pdf) ⭐ 12,542 | 🐛 549 | 🌐 C | 📅 2026-11-08
+* [Hardware Memory Tagging to make C/C++ memory safe(r)](https://github.com/google/sanitizers/blob/master/hwaddress-sanitizer/Hardware%20Memory%20Tagging%20to%20make%20C_C%2B%2B%20memory%20safe%28r%29%20-%20iSecCon%202018.pdf) ⭐ 12,541 | 🐛 549 | 🌐 C | 📅 2026-11-08
 * [ConPresentations](https://github.com/maddiestone/ConPresentations) ⭐ 368 | 🐛 0 | 📅 2023-09-30 by Maddie Stone.
 * [REhint's Publications](https://github.com/REhints/Publications) ⭐ 358 | 🐛 0 | 🌐 C | 📅 2020-01-03.
 * [The Advanced Threats Evolution: REsearchers Arm Race](https://github.com/REhints/Publications/tree/master/Conferences/OFFZONE'2019) ⭐ 358 | 🐛 0 | 🌐 C | 📅 2020-01-03 by @matrosov
@@ -302,7 +302,7 @@ Local resources kept in this repository:
 Some good places to visit:
 
 * [fuzz.txt](https://github.com/Bo0oM/fuzz.txt) ⭐ 3,406 | 🐛 8 | 📅 2026-07-28: Potentially dangerous files
-* [pocorgtfo](https://github.com/angea/pocorgtfo) ⭐ 1,633 | 🐛 1 | 🌐 TeX | 📅 2024-02-11: a "PoC or GTFO" mirror with extra article index, direct links and clean PDFs.
+* [pocorgtfo](https://github.com/angea/pocorgtfo) ⭐ 1,635 | 🐛 1 | 🌐 TeX | 📅 2024-02-11: a "PoC or GTFO" mirror with extra article index, direct links and clean PDFs.
 * [Vulnserver](https://github.com/stephenbradshaw/vulnserver) ⭐ 1,149 | 🐛 1 | 🌐 C | 📅 2020-10-09: Vulnerable server used for learning software exploitation.
 * [List of Helpful Information Security Multimedia](https://github.com/1337list/ephemera-miscellany/blob/master/hackertalkytalk.md) ⭐ 397 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2018-06-14
 * [Hamid's Bookmarks](https://github.com/Hamid-K/bookmarks) ⭐ 193 | 🐛 1 | 📅 2025-07-27
@@ -316,7 +316,7 @@ Some good places to visit:
 * Github repos:
   * [gabrielmachado](https://github.com/gabrielmachado/)
 * Damn Vulnerable Web Application:
-  * [Damn Vulnerable Web Application (DVWA)](https://github.com/ethicalhack3r/DVWA) ⭐ 14,109 | 🐛 5 | 🌐 PHP | 📅 2026-11-17
+  * [Damn Vulnerable Web Application (DVWA)](https://github.com/ethicalhack3r/DVWA) ⭐ 14,115 | 🐛 5 | 🌐 PHP | 📅 2026-11-17
   * [Damn Vulnerable C Program](https://github.com/hardik05/Damn_Vulnerable_C_Program) ⭐ 736 | 🐛 5 | 🌐 Rust | 📅 2024-10-19: a c program containing vulnerable code for common types of vulnerabilities, can be used to show fuzzing concepts.
   * [Damn Vulnerable Web Application Docker container](https://hub.docker.com/r/vulnerables/web-dvwa/)
 * [vvmlist](https://vvmlist.github.io/): vulnerable virtual machine list is a list of vulnerable vms with their attributes.
@@ -334,7 +334,7 @@ Some good places to visit:
 
 ### Other Repos
 
-* [Cybersecurity](https://github.com/Berkanktk/CyberSecurity) ⭐ 1,635 | 🐛 3 | 🌐 Python | 📅 2026-02-24: A collection of essential and foundational cybersecurity knowledge, thoughtfully organized for easy comprehension.
+* [Cybersecurity](https://github.com/Berkanktk/CyberSecurity) ⭐ 1,636 | 🐛 3 | 🌐 Python | 📅 2026-02-24: A collection of essential and foundational cybersecurity knowledge, thoughtfully organized for easy comprehension.
 * [my-infosec-awesome](https://github.com/pe3zx/my-infosec-awesome) ⚠️ Archived.
 * [hacking-tutorials](https://github.com/maestron/hacking-tutorials) ⭐ 365 | 🐛 3 | 🌐 HTML | 📅 2021-04-16
 * [mubix](https://github.com/mubix/repos) ⭐ 104 | 🐛 0 | 📅 2021-10-22.
@@ -344,14 +344,14 @@ Some good places to visit:
 
 ### Incident Response
 
-* [Maltrail](https://github.com/stamparm/maltrail) ⭐ 8,671 | 🐛 9 | 🌐 Python | 📅 2026-11-30:  Malicious traffic detection system
-* [timesketch](https://github.com/google/timesketch) ⭐ 3,459 | 🐛 252 | 🌐 Python | 📅 2026-11-26: Collaborative forensic timeline analysis.
+* [Maltrail](https://github.com/stamparm/maltrail) ⭐ 8,670 | 🐛 8 | 🌐 Python | 📅 2026-12-01:  Malicious traffic detection system
+* [timesketch](https://github.com/google/timesketch) ⭐ 3,461 | 🐛 253 | 🌐 Python | 📅 2026-11-26: Collaborative forensic timeline analysis.
 * [FIR](https://github.com/certsocietegenerale/FIR/) ⭐ 2,053 | 🐛 13 | 🌐 JavaScript | 📅 2026-09-14 (Fast Incident Response): is an cybersecurity incident management platform designed with agility and speed in mind.
-* [OpenEX](https://www.openex.io/en/): Crisis drills planning platform. [repo](https://github.com/OpenEx-Platform/openex) ⭐ 1,869 | 🐛 957 | 🌐 Java | 📅 2026-11-30
+* [OpenEX](https://www.openex.io/en/): Crisis drills planning platform. [repo](https://github.com/OpenEx-Platform/openex) ⭐ 1,871 | 🐛 930 | 🌐 Java | 📅 2026-12-01
 * [Beagle](https://github.com/yampelo/beagle) ⭐ 1,358 | 🐛 44 | 🌐 Python | 📅 2022-12-13 is an incident response and digital forensics tool which transforms security logs and data into graphs.
-* [Aurora Incident Response](https://github.com/cyb3rfox/Aurora-Incident-Response) ⭐ 1,090 | 🐛 41 | 🌐 JavaScript | 📅 2023-10-05: Incident Response Documentation made easy. Developed by Incident Responders for Incident Responders.
+* [Aurora Incident Response](https://github.com/cyb3rfox/Aurora-Incident-Response) ⭐ 1,091 | 🐛 41 | 🌐 JavaScript | 📅 2023-10-05: Incident Response Documentation made easy. Developed by Incident Responders for Incident Responders.
 * [atc-react](https://github.com/atc-project/atc-react) ⭐ 669 | 🐛 183 | 🌐 Python | 📅 2022-05-31: A knowledge base of actionable Incident Response techniques
-* [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) ⭐ 561 | 🐛 0 | 🌐 HTML | 📅 2026-11-27: open database of real-world AI agent security incidents (prompt injection, agent supply-chain attacks, agent-framework CVEs, AI-orchestrated intrusions), each with an attack-chain diagram and primary sources.
+* [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) ⭐ 632 | 🐛 0 | 🌐 HTML | 📅 2026-11-27: open database of real-world AI agent security incidents (prompt injection, agent supply-chain attacks, agent-framework CVEs, AI-orchestrated intrusions), each with an attack-chain diagram and primary sources.
 * [DFIRTrack](https://github.com/dfirtrack/dfirtrack) ⭐ 542 | 🐛 7 | 🌐 Python | 📅 2026-01-13: The Incident Response Tracking Application
 * [FastIR Collector Linux](https://github.com/SekoiaLab/Fastir_Collector_Linux) ⭐ 175 | 🐛 1 | 🌐 Python | 📅 2021-01-26 (no longer maintained)
 * [global-irt](https://github.com/FIRSTdotorg/global-irt) ⭐ 83 | 🐛 6 | 📅 2023-12-15: Global IRT (Incident Response Team) is a project to describe common IRT and abuse contact information
@@ -391,7 +391,7 @@ Some good places to visit:
 
 ### Risk Assessment and Vulnerability Management
 
-* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,455 | 🐛 107 | 🌐 Go | 📅 2026-11-30 is a fast tool for configurable targeted scanning based on templates offering massive extensibility and ease of use. [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) ⭐ 13,441 | 🐛 176 | 🌐 JavaScript | 📅 2026-11-30: Community curated list of templates for the nuclei engine to find a security vulnerability in application.
+* [Nuclei](https://github.com/projectdiscovery/nuclei) ⭐ 33,489 | 🐛 143 | 🌐 Go | 📅 2026-12-01 is a fast tool for configurable targeted scanning based on templates offering massive extensibility and ease of use. [nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) ⭐ 13,455 | 🐛 160 | 🌐 JavaScript | 📅 2026-12-01: Community curated list of templates for the nuclei engine to find a security vulnerability in application.
   * [Nuclei unleashed - writing first exploit](https://medium.com/@gpiechnik/nuclei-unleashed-writing-first-exploit-6a8dbd6b80b0)
 * [RITA (Real Intelligence Threat Analytics)](https://github.com/ocmdev/rita) ⭐ 2,507 | 🐛 85 | 🌐 Go | 📅 2026-01-12
 * [comply](https://github.com/strongdm/comply) ⭐ 1,596 | 🐛 29 | 🌐 Go | 📅 2022-07-21: Compliance automation framework, focused on SOC2.
@@ -411,7 +411,7 @@ Some good places to visit:
 
 #### Guidelines
 
-* [Open Security Controls Assessment Language (OSCAL)](https://github.com/usnistgov/OSCAL) ⭐ 976 | 🐛 218 | 🌐 XSLT | 📅 2026-11-25: NIST is developing the Open Security Controls Assessment Language (OSCAL), a set of hierarchical, XML-, JSON-, and YAML-based formats that provide a standardized representations of information pertaining to the publication, implementation, and assessment of security controls.
+* [Open Security Controls Assessment Language (OSCAL)](https://github.com/usnistgov/OSCAL) ⭐ 979 | 🐛 215 | 🌐 XSLT | 📅 2026-12-01: NIST is developing the Open Security Controls Assessment Language (OSCAL), a set of hierarchical, XML-, JSON-, and YAML-based formats that provide a standardized representations of information pertaining to the publication, implementation, and assessment of security controls.
 * [NIST Special Publication 800-63B: Digital Identity Guidelines](https://pages.nist.gov/800-63-3/sp800-63b.html)
 * [Easy Ways to Build a Better P@$5w0rd](https://www.nist.gov/blogs/taking-measure/easy-ways-build-better-p5w0rd)
 * [Time for Password Expiration to Die](https://www.sans.org/security-awareness-training/blog/time-password-expiration-die)
@@ -426,24 +426,24 @@ Some good places to visit:
 
 ### Threat Hunting
 
-* [Wazuh](https://wazuh.com/): is a free, open source and enterprise-ready security monitoring solution for threat detection, integrity monitoring, incident response and compliance. [repo](https://github.com/wazuh/wazuh) ⭐ 17,991 | 🐛 2,730 | 🌐 C++ | 📅 2026-11-30 and [ansible](https://github.com/wazuh/wazuh-ansible) ⭐ 430 | 🐛 69 | 🌐 Shell | 📅 2026-11-30
-* [opencti](https://www.opencti.io): [Open Cyber Threat Intelligence Platform](https://github.com/OpenCTI-Platform/opencti) ⭐ 10,472 | 🐛 2,228 | 🌐 TypeScript | 📅 2026-11-30
+* [Wazuh](https://wazuh.com/): is a free, open source and enterprise-ready security monitoring solution for threat detection, integrity monitoring, incident response and compliance. [repo](https://github.com/wazuh/wazuh) ⭐ 18,015 | 🐛 2,745 | 🌐 C++ | 📅 2026-12-01 and [ansible](https://github.com/wazuh/wazuh-ansible) ⭐ 430 | 🐛 68 | 🌐 Shell | 📅 2026-12-01
+* [opencti](https://www.opencti.io): [Open Cyber Threat Intelligence Platform](https://github.com/OpenCTI-Platform/opencti) ⭐ 10,479 | 🐛 2,237 | 🌐 TypeScript | 📅 2026-12-01
 * [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper) ⭐ 5,336 | 🐛 144 | 🌐 TypeScript | 📅 2026-06-01: Identify vulnerabilities in running containers, images, hosts and repositories.
-* [securityonion](https://github.com/Security-Onion-Solutions/securityonion) ⭐ 5,019 | 🐛 62 | 🌐 Shell | 📅 2026-11-30: Security Onion 2.0 (Pre-release) - Linux distro for threat hunting, enterprise security monitoring, and log management
+* [securityonion](https://github.com/Security-Onion-Solutions/securityonion) ⭐ 5,021 | 🐛 50 | 🌐 Shell | 📅 2026-12-01: Security Onion 2.0 (Pre-release) - Linux distro for threat hunting, enterprise security monitoring, and log management
 * [ThreatHunter-Playbook](https://github.com/Cyb3rWard0g/ThreatHunter-Playbook) ⭐ 4,736 | 🐛 6 | 🌐 Python | 📅 2026-01-12: A Threat hunter's playbook to aid the development of techniques and hypothesis for hunting campaigns.
 * [TheHive](https://github.com/TheHive-Project/TheHive) ⚠️ Archived: a Scalable, Open Source and Free Security Incident Response Platform
 * [HELK](https://www.kitploit.com/2019/08/helk-hunting-elk.html) - [The Hunting ELK](https://github.com/Cyb3rWard0g/HELK) ⭐ 3,936 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2024-06-01: The Hunting ELK or simply the HELK is one of the first open source hunt platforms with advanced analytics capabilities such as SQL declarative language, graphing, structured streaming, and even machine learning via Jupyter notebooks and Apache Spark over an ELK stack.
 * [ja3](https://github.com/salesforce/ja3) ⚠️ Archived is a standard for creating SSL client fingerprints in an easy to produce and shareable way.
-* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,657 | 🐛 5 | 🌐 HTML | 📅 2023-01-24: Windows Events Attack Samples.
+* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,658 | 🐛 5 | 🌐 HTML | 📅 2023-01-24: Windows Events Attack Samples.
 * [Interesting large and small malspam attachments from 2023](https://isc.sans.edu/diary/Interesting%20large%20and%20small%20malspam%20attachments%20from%202023/30524) [helpful](https://github.com/DidierStevens/DidierStevensSuite/blob/master/decode-vbe.py) ⭐ 2,587 | 🐛 13 | 🌐 Python | 📅 2026-10-13 [scripts](https://github.com/JohnHammond/vbe-decoder/blob/master/vbe-decoder.py) ⭐ 200 | 🐛 5 | 🌐 Python | 📅 2022-08-09
 * [Yeti](https://github.com/yeti-platform/yeti) ⭐ 2,052 | 🐛 71 | 🌐 Python | 📅 2026-11-30: [Your Everyday](https://yeti-platform.github.io/) [Threat Intelligence](https://github.com/fr0gger/yeti) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2021-02-17
-* [mordor](https://github.com/Cyb3rWard0g/mordor) ⭐ 1,860 | 🐛 14 | 🌐 PowerShell | 📅 2024-03-20: Re-play Adversarial Techniques.
+* [mordor](https://github.com/Cyb3rWard0g/mordor) ⭐ 1,861 | 🐛 14 | 🌐 PowerShell | 📅 2024-03-20: Re-play Adversarial Techniques.
 * [strelka](https://github.com/target/strelka) ⭐ 1,009 | 🐛 18 | 🌐 Python | 📅 2026-11-14: Scanning files at scale with Python and ZeroMQ
 * [BeaconEye](https://github.com/CCob/BeaconEye) ⭐ 964 | 🐛 4 | 🌐 C# | 📅 2024-09-04:  Hunts out CobaltStrike beacons and logs operator command output.
 * [Cortex-Analyzers](https://github.com/TheHive-Project/Cortex-Analyzers/tree/master/thehive-templates) ⭐ 494 | 🐛 159 | 🌐 Python | 📅 2026-11-27: Cortex Analyzers Repository
 * [Threat Hunting Princiĺes](https://github.com/sbousseaden/Slides) ⭐ 377 | 🐛 1 | 📅 2023-01-26
 * [Threat-Hunting](https://github.com/sapphirex00/Threat-Hunting) ⭐ 261 | 🐛 0 | 📅 2019-02-07: Personal compilation of APT malware from whitepaper releases, documents and own research
-* [TheHive4py](https://github.com/TheHive-Project/TheHive4py) ⭐ 244 | 🐛 17 | 🌐 Python | 📅 2026-11-25: Python API Client for TheHive
+* [TheHive4py](https://github.com/TheHive-Project/TheHive4py) ⭐ 244 | 🐛 13 | 🌐 Python | 📅 2026-12-01: Python API Client for TheHive
 * [ioc\_writer](https://github.com/mandiant/ioc_writer) ⚠️ Archived: Provide a python library that allows for basic creation and editing of OpenIOC objects.
 * [TypeDB CTI](https://github.com/typedb-osi/typedb-data-cti) ⭐ 168 | 🐛 0 | 🌐 Python | 📅 2026-10-29: [Open Source Threat Intelligence Platform](https://blog.vaticle.com/introducing-a-knowledge-graph-for-cyber-threat-intelligence-with-typedb-bdb559a92d2a)
 * [thethe](https://thethe.e-paths.com/): Simple, shareable, team-focused and expandable threat hunting environment. [The Threat Hunting Environment](https://github.com/ElevenPaths/thethe) ⚠️ Archived
@@ -462,7 +462,7 @@ Some good places to visit:
   * Part 1: [Capturing Network Packets from Windows Endpoints with Network Shell (Netsh) ⚔️ and Azure Network Watcher 🌩](https://medium.com/threat-hunters-forge/mordor-pcaps-part-1-capturing-network-packets-from-windows-endpoints-with-network-shell-e117b84ec971)
 * [Nimbus Network](https://team-cymru.com/community-services/nimbus/) Traffic Analyzer Augmented with our world-class threat intelligence.
 * Network Analysys:
-  * [Termshark](https://termshark.io/): [A terminal UI for tshark](https://github.com/gcla/termshark) ⭐ 10,076 | 🐛 52 | 🌐 Go | 📅 2024-04-30, inspired by Wireshark.
+  * [Termshark](https://termshark.io/): [A terminal UI for tshark](https://github.com/gcla/termshark) ⭐ 10,078 | 🐛 52 | 🌐 Go | 📅 2024-04-30, inspired by Wireshark.
   * [traffic-analysis-workshop](https://github.com/pan-unit42/traffic-analysis-workshop) ⚠️ Archived and [wireshark-tutorial-decrypting-HTTPS-traffic](https://github.com/pan-unit42/wireshark-tutorial-decrypting-HTTPS-traffic) ⚠️ Archived
   * [Wireshark Tutorial: Exporting Objects from a Pcap](https://unit42.paloaltonetworks.com/using-wireshark-exporting-objects-from-a-pcap/)
   * [Hex Packet Decoder](https://hpd.gasmi.net/): Hex Packet Decoder provides an [HTTP API](https://hpd.gasmi.net/api.html) for you to parse network packets.
@@ -484,12 +484,12 @@ Some good places to visit:
 
 #### MISP
 
-* [MISP (core software)](https://github.com/MISP/MISP) ⭐ 6,718 | 🐛 2,991 | 🌐 PHP | 📅 2026-11-30 - Open Source Threat Intelligence Platform (formely known as Malware Information Sharing Platform)
-* [misp-warninglist](https://github.com/MISP/misp-warninglists) ⭐ 667 | 🐛 53 | 🌐 Python | 📅 2026-11-23: Warning lists to inform users of MISP about potential false-positives or other information in indicators
-* [MISP galaxy](https://github.com/MISP/misp-galaxy) ⭐ 655 | 🐛 38 | 🌐 Python | 📅 2026-11-27: Clusters and elements to attach to MISP events or attributes (like threat actors)
-* [PyMISP](https://github.com/MISP/PyMISP) ⭐ 496 | 🐛 113 | 🌐 Python | 📅 2026-11-27: Python library using the MISP Rest API
+* [MISP (core software)](https://github.com/MISP/MISP) ⭐ 6,718 | 🐛 2,994 | 🌐 PHP | 📅 2026-12-01 - Open Source Threat Intelligence Platform (formely known as Malware Information Sharing Platform)
+* [misp-warninglist](https://github.com/MISP/misp-warninglists) ⭐ 668 | 🐛 53 | 🌐 Python | 📅 2026-11-23: Warning lists to inform users of MISP about potential false-positives or other information in indicators
+* [MISP galaxy](https://github.com/MISP/misp-galaxy) ⭐ 655 | 🐛 39 | 🌐 Python | 📅 2026-11-27: Clusters and elements to attach to MISP events or attributes (like threat actors)
+* [PyMISP](https://github.com/MISP/PyMISP) ⭐ 496 | 🐛 114 | 🌐 Python | 📅 2026-12-01: Python library using the MISP Rest API
 * [misp-modules](https://github.com/MISP/misp-modules) ⭐ 383 | 🐛 138 | 🌐 Python | 📅 2026-11-30: Modules for expansion services, import and export in MISP
-* [misp-taxonomies](https://github.com/MISP/misp-taxonomies) ⭐ 310 | 🐛 42 | 🌐 Python | 📅 2026-11-29: Taxonomies used in MISP taxonomy system and can be used by other information sharing tool.
+* [misp-taxonomies](https://github.com/MISP/misp-taxonomies) ⭐ 310 | 🐛 41 | 🌐 Python | 📅 2026-11-29: Taxonomies used in MISP taxonomy system and can be used by other information sharing tool.
 * [MISP-maltego](https://github.com/MISP/MISP-maltego) ⭐ 184 | 🐛 19 | 🌐 Python | 📅 2024-06-23: Set of Maltego transforms to inferface with a MISP Threat Sharing instance, and also to explore the whole MITRE ATT\&CK dataset.
 * [DigitalSide Threat-Intel](https://github.com/davidonzo/Threat-Intel) ⭐ 165 | 🐛 1 | 🌐 Python | 📅 2024-10-18: Threat-Intel repository. [API](https://github.com/davidonzo/apiosintDS) ⭐ 60 | 🐛 0 | 🌐 Python | 📅 2024-06-13
 * [ansible MISP](https://github.com/juju4/ansible-MISP) ⭐ 59 | 🐛 2 | 🌐 Ruby | 📅 2026-11-22: ansible role to setup MISP, Malware Information Sharing Platform & Threat Sharing.
@@ -567,14 +567,14 @@ Some good places to visit:
 
 ### OSINT - Open Source INTelligence
 
-* [sherlock](https://github.com/sherlock-project/sherlock) ⭐ 119,521 | 🐛 429 | 🌐 Python | 📅 2026-11-30: Hunt down social media accounts by username across social networks
-* [Awesome OSINT](https://github.com/jivoi/awesome-osint) ⭐ 31,458 | 🐛 5 | 📅 2026-11-29: 😱 A curated list of amazingly awesome OSINT
+* [sherlock](https://github.com/sherlock-project/sherlock) ⭐ 120,040 | 🐛 455 | 🌐 Python | 📅 2026-12-01: Hunt down social media accounts by username across social networks
+* [Awesome OSINT](https://github.com/jivoi/awesome-osint) ⭐ 31,504 | 🐛 3 | 📅 2026-11-29: 😱 A curated list of amazingly awesome OSINT
 * [TWINT](https://github.com/twintproject/twint) ⚠️ Archived: An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, following, Tweets and more while evading most API limitations.
 * [Gitrob](https://github.com/michenriksen/gitrob) ⚠️ Archived: Putting the Open Source in OSINT
 * [snscrape](https://github.com/JustAnotherArchivist/snscrape) ⭐ 5,473 | 🐛 73 | 🌐 Python | 📅 2023-11-15: A social networking service scraper in Python
 * [viper](https://github.com/FunnyWolf/Viper) ⭐ 5,367 | 🐛 7 | 📅 2026-05-31: Intranet pentesting tool with webui 开源图形化内网渗透工具
 * [datasploit](https://github.com/DataSploit/datasploit) ⭐ 3,345 | 🐛 107 | 🌐 Python | 📅 2025-11-20: An #OSINT Framework to perform various recon techniques on Companies, People, Phone Number, Bitcoin Addresses, etc., aggregate all the raw data, and give data in multiple formats.
-* (pt-br) [OSINT-Brazuca](https://github.com/osintbrazuca/OSINT-Brazuca) ⭐ 2,873 | 🐛 0 | 🌐 Python | 📅 2026-11-08: Repositório criado com intuito de reunir informações, fontes(websites/portais) e tricks de OSINT dentro do contexto Brasil.
+* (pt-br) [OSINT-Brazuca](https://github.com/osintbrazuca/OSINT-Brazuca) ⭐ 2,876 | 🐛 0 | 🌐 Python | 📅 2026-11-08: Repositório criado com intuito de reunir informações, fontes(websites/portais) e tricks de OSINT dentro do contexto Brasil.
 * [sn0int](https://github.com/kpcyrd/sn0int) ⭐ 2,577 | 🐛 56 | 🌐 Rust | 📅 2026-09-20: Semi-automatic OSINT framework and package manager
 * [DetectDee](https://github.com/piaolin/DetectDee) ⭐ 1,844 | 🐛 19 | 🌐 Go | 📅 2023-08-26: Hunt down social media accounts by username, email or phone across social networks.
 * [⡷⠂𝚔𝚊𝚛𝚖𝚊 𝚟𝟸⠐⢾](https://github.com/Dheerajmadhukar/karma_v2) ⭐ 1,043 | 🐛 8 | 🌐 Shell | 📅 2025-05-21 is a Passive Open Source Intelligence (OSINT) Automated Reconnaissance (framework)
@@ -584,7 +584,7 @@ Some good places to visit:
 * [natlas](https://github.com/natlas/natlas) ⭐ 661 | 🐛 95 | 🌐 Python | 📅 2026-11-30: Scaling Network Scanning. Changes prior to 1.0 may cause difficult to avoid backwards incompatibilities. You've been warned.
 * [Scrummage](https://github.com/matamorphosis/Scrummage) ⭐ 546 | 🐛 1 | 🌐 Python | 📅 2025-01-02: The Ultimate OSINT and Threat Hunting Framework.
 * [dmi-tcat](https://github.com/digitalmethodsinitiative/dmi-tcat) ⚠️ Archived/Digital Methods Initiative - Twitter Capture and Analysis Toolset.
-* [the-endorser](https://github.com/eth0izzle/the-endorser) ⭐ 363 | 🐛 6 | 🌐 Python | 📅 2025-02-28: An OSINT tool that allows you to draw out relationships between people on LinkedIn via endorsements/skills.
+* [the-endorser](https://github.com/eth0izzle/the-endorser) ⭐ 364 | 🐛 6 | 🌐 Python | 📅 2025-02-28: An OSINT tool that allows you to draw out relationships between people on LinkedIn via endorsements/skills.
 * [recox](https://github.com/samhaxr/recox) ⭐ 338 | 🐛 9 | 🌐 Shell | 📅 2024-06-04: Master script for web reconnaissance
 * [3WiFi](http://3wifi.stascorp.com/map): Free Wireless Database. [repo](https://github.com/binarymaster/3WiFi) ⭐ 314 | 🐛 15 | 🌐 PHP | 📅 2022-09-06
 * [Kitsune](https://github.com/evilsocket/kitsune) ⭐ 244 | 🐛 0 | 🌐 Python | 📅 2022-06-06: An artificial neural network to detect automated Twitter accounts (bots).
@@ -615,7 +615,7 @@ Some good places to visit:
 
 #### OSINT Webscraping
 
-* [h8mail](https://github.com/khast3x/h8mail) ⭐ 5,399 | 🐛 40 | 🌐 Python | 📅 2023-08-15: Password Breach Hunting & Email OSINT tool, locally or using premium services. Supports chasing down related email
+* [h8mail](https://github.com/khast3x/h8mail) ⭐ 5,401 | 🐛 40 | 🌐 Python | 📅 2023-08-15: Password Breach Hunting & Email OSINT tool, locally or using premium services. Supports chasing down related email
 * [pwnedOrNot](https://github.com/thewhiteh4t/pwnedOrNot) ⭐ 2,684 | 🐛 6 | 🌐 Python | 📅 2026-03-28 OSINT Tool for Finding Passwords of Compromised Email Addresses.
 * [PwnBin](https://github.com/kahunalu/pwnbin) ⭐ 449 | 🐛 4 | 🌐 Python | 📅 2021-08-24: Python Pastebin Webcrawler that returns list of public pastebins containing keywords
 * [galer](https://github.com/dwisiswant0/galer) ⭐ 262 | 🐛 2 | 🌐 Go | 📅 2025-01-23: A fast tool to fetch URLs from HTML attributes by crawl-in.
@@ -664,10 +664,10 @@ Some good places to visit:
 
 ### Blue Team
 
-* [Awesome Honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,697 | 🐛 40 | 🌐 Python | 📅 2026-06-01: A curated list of awesome honeypots, plus related components and much more, divided into categories such as Web, services, and others, with a focus on free and open source projects.
-* [T-Pot](https://github.com/telekom-security/tpotce) ⭐ 9,785 | 🐛 2 | 🌐 Shell | 📅 2026-11-27: The All In One Honeypot Platform ￼
-* [elastalert](https://github.com/Yelp/elastalert) ⭐ 7,976 | 🐛 1,400 | 🌐 Python | 📅 2024-08-07: Easy & Flexible Alerting With ElasticSearch
-* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,657 | 🐛 5 | 🌐 HTML | 📅 2023-01-24: Windows Events Attack Samples [slides](https://github.com/sbousseaden/Slides) ⭐ 377 | 🐛 1 | 📅 2023-01-26
+* [Awesome Honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,701 | 🐛 41 | 🌐 Python | 📅 2026-06-01: A curated list of awesome honeypots, plus related components and much more, divided into categories such as Web, services, and others, with a focus on free and open source projects.
+* [T-Pot](https://github.com/telekom-security/tpotce) ⭐ 9,797 | 🐛 0 | 🌐 Shell | 📅 2026-11-30: The All In One Honeypot Platform ￼
+* [elastalert](https://github.com/Yelp/elastalert) ⭐ 7,976 | 🐛 1,399 | 🌐 Python | 📅 2024-08-07: Easy & Flexible Alerting With ElasticSearch
+* [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) ⭐ 2,658 | 🐛 5 | 🌐 HTML | 📅 2023-01-24: Windows Events Attack Samples [slides](https://github.com/sbousseaden/Slides) ⭐ 377 | 🐛 1 | 📅 2023-01-26
 * [DeTTECT](https://github.com/rabobank-cdc/DeTTECT) ⭐ 2,366 | 🐛 16 | 🌐 SCSS | 📅 2026-11-05: Detect Tactics, Techniques & Combat Threats
 * [Sooty](https://github.com/TheresAFewConors/Sooty) ⭐ 1,496 | 🐛 19 | 🌐 Python | 📅 2024-09-25: The SOC Analysts all-in-one CLI tool to automate and speed up workflow.
 * [CobaltStrikeScan](https://github.com/Apr4h/CobaltStrikeScan) ⭐ 917 | 🐛 3 | 🌐 C# | 📅 2021-08-19: Scan files or process memory for CobaltStrike beacons and parse their configuration.
@@ -676,8 +676,8 @@ Some good places to visit:
 * [BaselineTraining](https://github.com/rj-chap/BaselineTraining) ⭐ 15 | 🐛 0 | 📅 2019-03-04: Notes from my "Implementing a Kick-Butt Training Program: Blue Team GO!" talk.
 * [tinypw](https://github.com/marconae/tinypw) ⭐ 15 | 🐛 0 | 🌐 Rust | 📅 2026-11-15: Yet another tiny CLI tool to generate passwords
 * MITRE ATT\&CK:
-  * [atomic-red-team](https://github.com/redcanaryco/atomic-red-team) ⭐ 12,942 | 🐛 49 | 🌐 C | 📅 2026-11-30: Small and highly portable detection tests based on MITRE's ATT\&CK.
-  * [Splunk Attack Range](https://github.com/splunk/attack_range) ⭐ 2,590 | 🐛 24 | 🌐 Python | 📅 2026-11-30: A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
+  * [atomic-red-team](https://github.com/redcanaryco/atomic-red-team) ⭐ 12,957 | 🐛 49 | 🌐 C | 📅 2026-11-30: Small and highly portable detection tests based on MITRE's ATT\&CK.
+  * [Splunk Attack Range](https://github.com/splunk/attack_range) ⭐ 2,592 | 🐛 24 | 🌐 Python | 📅 2026-12-01: A tool that allows you to create vulnerable instrumented local or cloud environments to simulate attacks against and collect the data into Splunk.
   * [ATTACK-Tools](https://github.com/nshalabi/ATTACK-Tools) ⭐ 1,058 | 🐛 2 | 🌐 HTML | 📅 2026-01-03: Utilities for MITRE™ ATT\&CK
   * [Atomic Threat Coverage](https://github.com/atc-project/atomic-threat-coverage) ⭐ 1,011 | 🐛 17 | 🌐 Python | 📅 2022-05-25: Actionable analytics designed to combat threats based on MITRE's ATT\&CK.
   * [attack-scripts](https://github.com/mitre-attack/attack-scripts/) ⚠️ Archived: Scripts and a (future) library to improve users' interactions with the ATT\&CK content.
@@ -718,14 +718,14 @@ Some good places to visit:
 
 ### SIEM
 
-* [Fluentd](https://github.com/fluent/fluentd) ⭐ 13,630 | 🐛 134 | 🌐 Ruby | 📅 2026-11-30: Unified Logging Layer (project under CNCF)
-* [Sigma](https://github.com/SigmaHQ/sigma) ⭐ 11,614 | 🐛 404 | 🌐 Python | 📅 2026-11-28: Generic Signature Format for SIEM Systems
-  * [Suspicious Use of Procdump](https://github.com/Neo23x0/sigma/blob/master/rules/windows/builtin/win_susp_procdump.yml) ⭐ 11,614 | 🐛 404 | 🌐 Python | 📅 2026-11-28: Detects suspicious uses of the SysInternals Procdump utility by using a special command line parameter in combination with the lsass.exe process. This way we're also able to catch cases in which the attacker has renamed the procdump executable.
+* [Fluentd](https://github.com/fluent/fluentd) ⭐ 13,631 | 🐛 131 | 🌐 Ruby | 📅 2026-12-01: Unified Logging Layer (project under CNCF)
+* [Sigma](https://github.com/SigmaHQ/sigma) ⭐ 11,622 | 🐛 416 | 🌐 Python | 📅 2026-12-01: Generic Signature Format for SIEM Systems
+  * [Suspicious Use of Procdump](https://github.com/Neo23x0/sigma/blob/master/rules/windows/builtin/win_susp_procdump.yml) ⭐ 11,622 | 🐛 416 | 🌐 Python | 📅 2026-12-01: Detects suspicious uses of the SysInternals Procdump utility by using a special command line parameter in combination with the lsass.exe process. This way we're also able to catch cases in which the attacker has renamed the procdump executable.
   * [KrbRelayUp local privilege escalation.](https://github.com/tsale/Sigma_rules/blob/main/windows_exploitation/KrbRelayUp.yml) ⭐ 127 | 🐛 0 | 🌐 Python | 📅 2025-01-29
-* [RedELK](https://github.com/outflanknl/RedELK) ⭐ 2,694 | 🐛 12 | 🌐 Python | 📅 2026-11-16: Red Team's SIEM - easy deployable tool for Red Teams used for tracking and alarming about Blue Team activities as well as better usability in long term operations.
-* [plaso](https://github.com/log2timeline/plaso/) ⭐ 2,206 | 🐛 386 | 🌐 Python | 📅 2026-11-25: Super timeline all the things.
+* [RedELK](https://github.com/outflanknl/RedELK) ⭐ 2,693 | 🐛 12 | 🌐 Python | 📅 2026-11-16: Red Team's SIEM - easy deployable tool for Red Teams used for tracking and alarming about Blue Team activities as well as better usability in long term operations.
+* [plaso](https://github.com/log2timeline/plaso/) ⭐ 2,208 | 🐛 390 | 🌐 Python | 📅 2026-11-25: Super timeline all the things.
 * [Matano](https://github.com/matanolabs/matano) ⭐ 1,708 | 🐛 55 | 🌐 Rust | 📅 2025-01-08: The open-source [security lake platform for AWS](https://www.matano.dev/blog/2022/08/11/announcing-matano).
-* [Laurel](https://github.com/threathunters-io/laurel) ⭐ 888 | 🐛 11 | 🌐 Rust | 📅 2026-11-29: Transform Linux Audit logs for SIEM usage
+* [Laurel](https://github.com/threathunters-io/laurel) ⭐ 888 | 🐛 10 | 🌐 Rust | 📅 2026-12-01: Transform Linux Audit logs for SIEM usage
 * [Windows 10 ETW Events](https://github.com/jdu2600/Windows10EtwEvents) ⭐ 345 | 🐛 0 | 🌐 C# | 📅 2026-11-18: Events from all manifest-based and mof-based ETW providers across Windows 10 versions.
 * [LORG](https://github.com/jensvoid/lorg) ⭐ 214 | 🐛 5 | 🌐 HTML | 📅 2019-02-22: Apache Logfile Security Analyzer.
 * [TALR](https://github.com/SecurityRiskAdvisors/TALR) ⭐ 93 | 🐛 0 | 🌐 Shell | 📅 2019-02-07: Threat Alert Logic Repository
@@ -750,13 +750,13 @@ Some good places to visit:
 
 ### DNS
 
-* [DNSCrypt](https://dnscrypt.info/) is a protocol that authenticates communications between a DNS client and a DNS resolver. It prevents DNS spoofing. It uses cryptographic signatures to verify that responses originate from the chosen DNS resolver and haven’t been tampered with. [dnscrypt-proxy 2](https://github.com/DNSCrypt/dnscrypt-proxy) ⭐ 13,897 | 🐛 11 | 🌐 Go | 📅 2026-11-30, [resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers) ⭐ 1,606 | 🐛 3 | 🌐 Go | 📅 2026-11-15 and [docker image](https://github.com/DNSCrypt/dnscrypt-server-docker) ⭐ 826 | 🐛 1 | 🌐 Shell | 📅 2026-10-23.
+* [DNSCrypt](https://dnscrypt.info/) is a protocol that authenticates communications between a DNS client and a DNS resolver. It prevents DNS spoofing. It uses cryptographic signatures to verify that responses originate from the chosen DNS resolver and haven’t been tampered with. [dnscrypt-proxy 2](https://github.com/DNSCrypt/dnscrypt-proxy) ⭐ 13,899 | 🐛 9 | 🌐 Go | 📅 2026-12-01, [resolvers](https://github.com/DNSCrypt/dnscrypt-resolvers) ⭐ 1,607 | 🐛 6 | 🌐 Go | 📅 2026-12-01 and [docker image](https://github.com/DNSCrypt/dnscrypt-server-docker) ⭐ 826 | 🐛 1 | 🌐 Shell | 📅 2026-10-23.
 * [dog](https://github.com/ogham/dog) ⭐ 6,695 | 🐛 80 | 🌐 Rust | 📅 2024-05-29: Command-line DNS client
 * [Can I take over XYZ?](https://github.com/EdOverflow/can-i-take-over-xyz) ⭐ 5,854 | 🐛 219 | 🌐 Python | 📅 2025-02-08: a list of services and how to claim (sub)domains with dangling DNS records.
-* [dnstwist](https://github.com/elceef/dnstwist) ⭐ 5,799 | 🐛 21 | 🌐 Python | 📅 2025-04-15
-* [dnstwist](https://github.com/elceef/dnstwist) ⭐ 5,799 | 🐛 21 | 🌐 Python | 📅 2025-04-15: Domain name permutation engine for detecting typo squatting, phishing and corporate espionage
-* [subjack](https://github.com/haccer/subjack) ⭐ 2,137 | 🐛 1 | 🌐 Go | 📅 2026-10-21: Subdomain Takeover tool written in Go
-* [subzy](https://github.com/LukaSikic/subzy) ⭐ 1,616 | 🐛 10 | 🌐 Go | 📅 2024-09-10: Subdomain takeover vulnerability checker.
+* [dnstwist](https://github.com/elceef/dnstwist) ⭐ 5,800 | 🐛 21 | 🌐 Python | 📅 2025-04-15
+* [dnstwist](https://github.com/elceef/dnstwist) ⭐ 5,800 | 🐛 21 | 🌐 Python | 📅 2025-04-15: Domain name permutation engine for detecting typo squatting, phishing and corporate espionage
+* [subjack](https://github.com/haccer/subjack) ⭐ 2,138 | 🐛 1 | 🌐 Go | 📅 2026-10-21: Subdomain Takeover tool written in Go
+* [subzy](https://github.com/LukaSikic/subzy) ⭐ 1,617 | 🐛 10 | 🌐 Go | 📅 2024-09-10: Subdomain takeover vulnerability checker.
 * [Bypass firewalls by abusing DNS history](https://github.com/vincentcox/bypass-firewalls-by-DNS-history) ⭐ 1,313 | 🐛 9 | 🌐 Shell | 📅 2022-09-05: Firewall bypass script based on DNS history records. This script will search for DNS A history records and check if the server replies for that domain. Handy for bugbounty hunters.
 * [dns-rebind-toolkit](https://github.com/brannondorsey/dns-rebind-toolkit) ⭐ 505 | 🐛 3 | 🌐 JavaScript | 📅 2021-10-02: A front-end JavaScript toolkit for creating DNS rebinding attacks.
 * [dref](https://github.com/mwrlabs/dref) ⭐ 495 | 🐛 2 | 🌐 JavaScript | 📅 2021-04-27: DNS Rebinding Exploitation Framework
@@ -825,7 +825,7 @@ SELECT-id-1.FROM`test`
 jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titLe/</teXtarEa/</scRipt/--!>\x3csVg/<sVg/oNloAd=alert()//>\x3e
 ```
 
-* [WAFW00F](https://github.com/EnableSecurity/wafw00f) ⭐ 6,611 | 🐛 4 | 🌐 Python | 📅 2026-04-19 allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website.
+* [WAFW00F](https://github.com/EnableSecurity/wafw00f) ⭐ 6,610 | 🐛 4 | 🌐 Python | 📅 2026-04-19 allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website.
 * [WAF-Hook](https://github.com/xlabssecurity/WAF-Hook) ⭐ 5 | 🐛 0 | 📅 2024-04-02
 * [bypassing moderning web application firewalls](https://www.slideshare.net/slideshow/embed_code/key/bFjIDLqM8iVZ48)
 * [Bypassing Cloudflare WAF with the origin server IP address](https://blog.detectify.com/2019/07/31/bypassing-cloudflare-waf-with-the-origin-server-ip-address/)
@@ -852,19 +852,19 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Forensics
 
-* [MVT](https://github.com/mvt-project/mvt) ⭐ 16,248 | 🐛 63 | 🌐 Python | 📅 2026-11-30 (Mobile Verification Toolkit) helps conducting forensics of mobile devices in order to find signs of a potential compromise.
-* [PCILeech](https://github.com/ufrisk/pcileech) ⭐ 8,017 | 🐛 10 | 🌐 C | 📅 2026-10-05: Direct Memory Access (DMA) Attack Software.
+* [MVT](https://github.com/mvt-project/mvt) ⭐ 16,260 | 🐛 65 | 🌐 Python | 📅 2026-12-01 (Mobile Verification Toolkit) helps conducting forensics of mobile devices in order to find signs of a potential compromise.
+* [PCILeech](https://github.com/ufrisk/pcileech) ⭐ 8,015 | 🐛 10 | 🌐 C | 📅 2026-10-05: Direct Memory Access (DMA) Attack Software.
 * [Dshell](https://github.com/USArmyResearchLab/Dshell) ⭐ 5,519 | 🐛 5 | 🌐 Python | 📅 2026-11-09 is a network forensic analysis framework.
-* [MemProcFS](https://github.com/ufrisk/MemProcFS) ⭐ 4,433 | 🐛 14 | 🌐 C | 📅 2026-11-23: is an easy and convenient way of viewing physical memory as files in a virtual file system.
-* [The Sleuth Kit® (TSK)](https://github.com/sleuthkit/sleuthkit) ⭐ 3,207 | 🐛 501 | 🌐 C | 📅 2026-11-25 is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data
+* [MemProcFS](https://github.com/ufrisk/MemProcFS) ⭐ 4,434 | 🐛 14 | 🌐 C | 📅 2026-11-23: is an easy and convenient way of viewing physical memory as files in a virtual file system.
+* [The Sleuth Kit® (TSK)](https://github.com/sleuthkit/sleuthkit) ⭐ 3,207 | 🐛 501 | 🌐 C | 📅 2026-12-01 is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data
 * [PcapXray](https://github.com/Srinivas11789/PcapXray) ⭐ 1,894 | 🐛 15 | 🌐 Python | 📅 2026-05-01 - A Network Forensics Tool - To visualize a Packet Capture offline as a Network Diagram including device identification, highlight important communication and file extraction
 * [Andriller CE (Community Edition)](https://github.com/den4uk/andriller) ⭐ 1,631 | 🐛 13 | 🌐 Python | 📅 2022-06-27: is software utility with a collection of forensic tools for smartphones. It performs read-only, forensically sound, non-destructive acquisition from Android devices.
 * [PowerForensics](https://github.com/Invoke-IR/PowerForensics) ⭐ 1,444 | 🐛 64 | 🌐 C# | 📅 2023-11-16: PowerForensics provides an all in one platform for live disk forensic analysis. [Powershell](https://www.powershellgallery.com/packages/PowerForensics/1.1.1)
 * [usbrip](https://github.com/snovvcrash/usbrip) ⚠️ Archived (derived from "USB Ripper", not "USB R.I.P." 😲) is an open source forensics tool with CLI interface that lets you keep track of USB device artifacts (aka USB event history, "Connected" and "Disconnected" events) on Linux machines.
-* [AVML](https://github.com/microsoft/avml) ⭐ 1,138 | 🐛 8 | 🌐 Rust | 📅 2026-11-27(Acquire Volatile Memory for Linux).
+* [AVML](https://github.com/microsoft/avml) ⭐ 1,138 | 🐛 3 | 🌐 Rust | 📅 2026-11-30(Acquire Volatile Memory for Linux).
 * [mac\_apt](https://github.com/ydkhatri/mac_apt/) ⭐ 1,109 | 🐛 8 | 🌐 Python | 📅 2026-11-09: macOS Artifact Parsing Tool
 * [CHIRP](https://github.com/cisagov/CHIRP) ⚠️ Archived: A forensic collection tool written in Python.
-* [LeechCore](https://github.com/ufrisk/LeechCore) ⭐ 995 | 🐛 8 | 🌐 C | 📅 2026-11-02: Physical Memory Acquisition Library & The LeechAgent Remote Memory Acquisition Agent.
+* [LeechCore](https://github.com/ufrisk/LeechCore) ⭐ 996 | 🐛 8 | 🌐 C | 📅 2026-11-02: Physical Memory Acquisition Library & The LeechAgent Remote Memory Acquisition Agent.
 * [Kuiper](https://github.com/DFIRKuiper/Kuiper) ⭐ 915 | 🐛 12 | 🌐 JavaScript | 📅 2024-10-12: Digital Forensics Investigation Platform
 * [KAPE](https://www.kroll.com/en/services/cyber-risk/investigate-and-respond/kroll-artifact-parser-extractor-kape) - Kroll Artifact Parser And Extractor: Find, collect and process forensically useful artifacts in minutes. [blog post](https://www.kroll.com/en/insights/publications/cyber/kroll-artifact-parser-extractor-kape). [KAPE docs](https://ericzimmerman.github.io/KapeDocs/) and [KAPE Files](https://github.com/EricZimmerman/KapeFiles) ⭐ 898 | 🐛 14 | 📅 2026-11-14
 * [turbinia](https://github.com/google/turbinia) ⭐ 798 | 🐛 102 | 🌐 Python | 📅 2026-11-24: Automation and Scaling of Digital Forensics Tools
@@ -898,7 +898,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Cloud Forensics Triage Framework (CFTF)](https://www.sans.org/white-papers/40415/)
 * [Forensic Investigation](https://cisco.bravais.com/s/kCvJYJKyhuyQqAZSU6Xk) Cisco Stealthwatch at work
 * Anti-Forensics:
-  * [ShredOS x86\_64 - Disk Eraser](https://github.com/PartialVolume/shredos.x86_64) ⭐ 3,294 | 🐛 77 | 🌐 Makefile | 📅 2026-11-30: for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.
+  * [ShredOS x86\_64 - Disk Eraser](https://github.com/PartialVolume/shredos.x86_64) ⭐ 3,295 | 🐛 77 | 🌐 Makefile | 📅 2026-11-30: for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.
 
 #### PDF
 
@@ -941,7 +941,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Steganography
 
-* [Stegseek](https://github.com/RickdeJager/stegseek) ⭐ 1,358 | 🐛 9 | 🌐 C++ | 📅 2023-10-10: Worlds fastest steghide cracker, chewing through millions of passwords per second
+* [Stegseek](https://github.com/RickdeJager/stegseek) ⭐ 1,360 | 🐛 9 | 🌐 C++ | 📅 2023-10-10: Worlds fastest steghide cracker, chewing through millions of passwords per second
 * [steghide](https://github.com/StefanoDeVuono/steghide) ⭐ 797 | 🐛 4 | 🌐 C++ | 📅 2024-02-20: is a steganography program that is able to hide data in various kinds of image- and audio-files.
 * [stegsolve](https://github.com/eugenekolo/sec-tools/tree/master/stego/stegsolve/stegsolve) ⭐ 692 | 🐛 8 | 🌐 HTML | 📅 2021-03-08.
 * [StegCracker](https://github.com/Paradoxis/StegCracker) ⚠️ Archived: Steganography brute-force utility to uncover hidden data inside files.
@@ -955,20 +955,20 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Malware Analysis
 
-* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,478 | 🐛 25 | 📅 2024-06-07: A curated list of awesome malware analysis tools and resources.
-* [colental/byob: BYOB (Build Your Own Botnet)](https://github.com/colental/byob) ⭐ 9,524 | 🐛 3 | 🌐 Python | 📅 2026-11-20, another [byob](https://github.com/malwaredllc/byob) ⭐ 9,524 | 🐛 3 | 🌐 Python | 📅 2026-11-20
-* [pyWhat](https://github.com/bee-san/pyWhat) ⭐ 7,361 | 🐛 8 | 🌐 Python | 📅 2026-11-05: Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is!
-* A PoC "malware" application with good intentions that aims to stress your anti-malware system: [al-khaser](https://github.com/LordNoteworthy/al-khaser) ⭐ 7,202 | 🐛 42 | 🌐 C++ | 📅 2026-11-11
-* [CAPA](https://github.com/fireeye/capa/) ⭐ 6,375 | 🐛 332 | 🌐 Python | 📅 2026-11-30: The FLARE team's open-source tool to identify capabilities in executable files. [capa-rules](https://github.com/fireeye/capa-rules) ⭐ 757 | 🐛 150 | 📅 2026-11-06
+* [Awesome Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,482 | 🐛 25 | 📅 2024-06-07: A curated list of awesome malware analysis tools and resources.
+* [colental/byob: BYOB (Build Your Own Botnet)](https://github.com/colental/byob) ⭐ 9,523 | 🐛 3 | 🌐 Python | 📅 2026-11-20, another [byob](https://github.com/malwaredllc/byob) ⭐ 9,523 | 🐛 3 | 🌐 Python | 📅 2026-11-20
+* [pyWhat](https://github.com/bee-san/pyWhat) ⭐ 7,362 | 🐛 8 | 🌐 Python | 📅 2026-11-05: Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is!
+* A PoC "malware" application with good intentions that aims to stress your anti-malware system: [al-khaser](https://github.com/LordNoteworthy/al-khaser) ⭐ 7,203 | 🐛 42 | 🌐 C++ | 📅 2026-11-11
+* [CAPA](https://github.com/fireeye/capa/) ⭐ 6,377 | 🐛 332 | 🌐 Python | 📅 2026-12-01: The FLARE team's open-source tool to identify capabilities in executable files. [capa-rules](https://github.com/fireeye/capa-rules) ⭐ 758 | 🐛 150 | 📅 2026-11-06
 * [malwoverview](https://github.com/alexandreborges/malwoverview) ⭐ 4,154 | 🐛 1 | 🌐 Python | 📅 2026-09-22: Malwoverview\.py is a first response tool to perform an initial and quick triage on either a directory containing malware samples or a specific malware sample.
 * [pafish](https://github.com/a0rtega/pafish) ⚠️ Archived: Pafish is a demonstration tool that employs several techniques to detect sandboxes and analysis environments in the same way as malware families do.
-* [speakeasy](https://github.com/fireeye/speakeasy) ⭐ 2,149 | 🐛 26 | 🌐 Python | 📅 2026-11-27: Windows kernel and user mode emulation.
+* [speakeasy](https://github.com/fireeye/speakeasy) ⭐ 2,156 | 🐛 26 | 🌐 Python | 📅 2026-11-27: Windows kernel and user mode emulation.
 * [malware\_training\_vol1](https://github.com/hasherezade/malware_training_vol1) ⭐ 2,110 | 🐛 10 | 🌐 Assembly | 📅 2024-07-01: Materials for Windows Malware Analysis training (volume 1).
-* [Qu1cksc0pe](https://github.com/CYB3RMX/Qu1cksc0pe) ⭐ 2,109 | 🐛 1 | 🌐 YARA | 📅 2026-09-18:  All-in-One malware analysis tool.
-* [malware-ioc](https://github.com/eset/malware-ioc) ⭐ 2,003 | 🐛 0 | 🌐 YARA | 📅 2026-11-10: Indicators of Compromises (IOC) of our various investigations
-* [A Dynamic Binary Instrumentation framework based on LLVM](https://github.com/quarkslab/QBDI) ⭐ 1,842 | 🐛 20 | 🌐 C++ | 📅 2026-09-02
+* [Qu1cksc0pe](https://github.com/CYB3RMX/Qu1cksc0pe) ⭐ 2,110 | 🐛 1 | 🌐 YARA | 📅 2026-09-18:  All-in-One malware analysis tool.
+* [malware-ioc](https://github.com/eset/malware-ioc) ⭐ 2,004 | 🐛 0 | 🌐 YARA | 📅 2026-12-01: Indicators of Compromises (IOC) of our various investigations
+* [A Dynamic Binary Instrumentation framework based on LLVM](https://github.com/quarkslab/QBDI) ⭐ 1,842 | 🐛 20 | 🌐 C++ | 📅 2026-12-01
 * [CS6038/CS5138 Malware Analysis, UC](https://class.malware.re/): [Introduction to Malware Analysis and Reverse Engineering](https://github.com/ckane/CS7038-Malware-Analysis) ⭐ 1,399 | 🐛 5 | 🌐 HTML | 📅 2024-10-28
-* [DRAKVUF Sandbox](https://github.com/CERT-Polska/drakvuf-sandbox) ⭐ 1,381 | 🐛 52 | 🌐 Python | 📅 2026-11-26 - automated hypervisor-level malware analysis system.
+* [DRAKVUF Sandbox](https://github.com/CERT-Polska/drakvuf-sandbox) ⭐ 1,381 | 🐛 51 | 🌐 Python | 📅 2026-11-30 - automated hypervisor-level malware analysis system.
 * [ember](https://github.com/endgameinc/ember) ⚠️ Archived: The EMBER dataset is a collection of features from PE files that serve as a benchmark dataset for researchers.
 * [Malboxes](https://gosecure.net/2017/02/16/introducing-malboxes-a-tool-to-build-malware-analysis-virtual-machines/): a Tool to Build Malware Analysis Virtual Machines, [github](https://github.com/GoSecure/malboxes) ⭐ 1,047 | 🐛 27 | 🌐 Python | 📅 2021-08-23
 * [Coldfire](https://github.com/redcode-labs/Coldfire) ⭐ 985 | 🐛 4 | 🌐 Go | 📅 2024-12-13: Golang malware development library
@@ -986,7 +986,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Malware Scarecrow](https://github.com/kaganisildak/malwarescarecrow) ⭐ 392 | 🐛 0 | 🌐 Python | 📅 2020-09-13
 * [FRITZFROG](https://www.guardicore.com/2020/08/fritzfrog-p2p-botnet-infects-ssh-servers/): A NEW GENERATION OF PEER-TO-PEER BOTNETS. [detection script](https://github.com/guardicore/labs_campaigns/tree/master/FritzFrog) ⭐ 358 | 🐛 7 | 🌐 Java | 📅 2022-02-14
 * [Indicators: Champing at the Cyberbit](https://github.com/citizenlab/malware-indicators/tree/master/201712_Cyberbit) ⭐ 288 | 🐛 2 | 🌐 YARA | 📅 2020-10-04
-* [Vba2Graph](https://github.com/MalwareCantFly/Vba2Graph) ⭐ 281 | 🐛 0 | 🌐 Python | 📅 2021-12-13: Vba2Graph - Generate call graphs from VBA code, for easier analysis of malicious documents.
+* [Vba2Graph](https://github.com/MalwareCantFly/Vba2Graph) ⭐ 280 | 🐛 0 | 🌐 Python | 📅 2021-12-13: Vba2Graph - Generate call graphs from VBA code, for easier analysis of malicious documents.
 * [snake](https://github.com/countercept/snake) ⭐ 219 | 🐛 4 | 🌐 Shell | 📅 2023-07-11: a malware storage zoo
 * [A collection of tools for working with TrickBot](https://github.com/MalwareTech/TrickBot-Toolkit) ⭐ 201 | 🐛 1 | 🌐 Python | 📅 2017-11-11
 * [Puszek](https://github.com/Eterna1/puszek-rootkit) ⭐ 163 | 🐛 1 | 🌐 C | 📅 2018-02-12: Yet another LKM rootkit for Linux. It hooks syscall table.
@@ -1085,7 +1085,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 #### Malware Samples
 
 * [Malware Samples](https://github.com/jstrosch/malware-samples) ⭐ 1,696 | 🐛 1 | 🌐 HTML | 📅 2024-01-13: Malware samples and other artifacts
-* [SoReL-20M](https://github.com/sophos-ai/SOREL-20M) ⭐ 713 | 🐛 14 | 🌐 Python | 📅 2021-04-07: Sophos-ReversingLabs 20 million sample dataset.
+* [SoReL-20M](https://github.com/sophos-ai/SOREL-20M) ⭐ 714 | 🐛 14 | 🌐 Python | 📅 2021-04-07: Sophos-ReversingLabs 20 million sample dataset.
 * [virii](https://github.com/guitmz/virii) ⭐ 668 | 🐛 4 | 🌐 Assembly | 📅 2026-03-29: Collection of ancient computer virus source codes
 * [minizinh0-FUD](https://github.com/gnxbr/Fully-Undetectable-Techniques/) ⭐ 375 | 🐛 0 | 🌐 C | 📅 2025-08-24: A Fully Undetectable Ransomware.
 * [Android-Malware-Samples](https://github.com/fouroctets/Android-Malware-Samples) ⭐ 39 | 🐛 0 | 📅 2017-03-11:  Android Malware Samples
@@ -1112,10 +1112,10 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Repos
 
-* [A repository of LIVE malwares for your own joy and pleasure](https://github.com/ytisf/theZoo) ⭐ 13,617 | 🐛 89 | 🌐 Python | 📅 2026-09-14: [theZoo](http://thezoo.morirt.com)
+* [A repository of LIVE malwares for your own joy and pleasure](https://github.com/ytisf/theZoo) ⭐ 13,620 | 🐛 89 | 🌐 Python | 📅 2026-09-14: [theZoo](http://thezoo.morirt.com)
 * [What is MWDB Core?](https://www.cert.pl/en/news/single/set-up-your-own-malware-repository-with-mwdb-core/) [mwdb-core](https://github.com/CERT-Polska/mwdb-core) ⭐ 411 | 🐛 47 | 🌐 Python | 📅 2026-11-27: Malware repository component for samples & static configuration with REST API interface.
 * [LOLBITS](https://github.com/Kudaes/LOLBITS) ⭐ 221 | 🐛 1 | 🌐 C# | 📅 2022-12-08: C2 framework that uses Background Intelligent Transfer Service (BITS) as communication protocol and Direct Syscalls + Dinvoke for EDR user-mode hooking evasion.
-* [MalwareWorld](https://malwareworld.com/): Check for Suspicious Domains and IPs. Repo: [MalwareWorld](https://github.com/carlospolop/MalwareWorld) ⭐ 157 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30: System based on +500 blacklists and 5 external intelligences to detect internet potencially malicious hosts
+* [MalwareWorld](https://malwareworld.com/): Check for Suspicious Domains and IPs. Repo: [MalwareWorld](https://github.com/carlospolop/MalwareWorld) ⭐ 157 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01: System based on +500 blacklists and 5 external intelligences to detect internet potencially malicious hosts
 * [malware.one](https://malware.one/index.php) is a binary substring searchable malware catalog containing terabytes of malicious code.
 * [Beginner Malware Reversing Challenges](https://www.malwaretech.com/beginner-malware-reversing-challenges), by MalwareTech. [repo](https://github.com/MalwareTech/Beginner-Reversing-Challenges)
 * [C2Matrix](https://www.thec2matrix.com/): The goal of this site is to point you to the best C2 framework for your needs based on your adversary emulation plan and the target environment
@@ -1168,7 +1168,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Virus/Anti-Virus
 
-* [VirusTotal CLI](https://github.com/VirusTotal/vt-cli) ⭐ 1,531 | 🐛 15 | 🌐 Go | 📅 2026-07-07
+* [VirusTotal CLI](https://github.com/VirusTotal/vt-cli) ⭐ 1,532 | 🐛 15 | 🌐 Go | 📅 2026-07-07
 * [avcleaner](https://github.com/scrt/avcleaner) ⭐ 1,074 | 🐛 6 | 🌐 C | 📅 2022-03-10: C/C++ source obfuscator for antivirus bypass
 * [Morris worm](https://github.com/arialdomartini/morris-worm) ⭐ 696 | 🐛 5 | 🌐 C | 📅 2020-11-24
 * [metame](https://github.com/a0rtega/metame) ⭐ 605 | 🐛 4 | 🌐 Python | 📅 2019-10-06: is a simple metamorphic code engine for [arbitrary executables](https://www.kitploit.com/2019/09/metame-metame-is-metamorphic-code.html).
@@ -1199,8 +1199,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Malware Articles and Sources
 
-* [Linux.Kropotkine.asm](https://github.com/vxunderground/MalwareSourceCode/blob/8ce86aa641299d8cfa13ce801bcb6a6b292d6f9b/VXUG/Linux.Kropotkine.asm) ⭐ 18,970 | 🐛 15 | 🌐 Assembly | 📅 2026-05-30
-* [A WILD KOBALOS APPEARS](https://www.welivesecurity.com/wp-content/uploads/2021/01/ESET_Kobalos.pdf), Tricksy Linux malware goes after HPCs. [kobalos iocs](https://github.com/eset/malware-ioc/tree/master/kobalos) ⭐ 2,003 | 🐛 0 | 🌐 YARA | 📅 2026-11-10
+* [Linux.Kropotkine.asm](https://github.com/vxunderground/MalwareSourceCode/blob/8ce86aa641299d8cfa13ce801bcb6a6b292d6f9b/VXUG/Linux.Kropotkine.asm) ⭐ 18,974 | 🐛 15 | 🌐 Assembly | 📅 2026-05-30
+* [A WILD KOBALOS APPEARS](https://www.welivesecurity.com/wp-content/uploads/2021/01/ESET_Kobalos.pdf), Tricksy Linux malware goes after HPCs. [kobalos iocs](https://github.com/eset/malware-ioc/tree/master/kobalos) ⭐ 2,004 | 🐛 0 | 🌐 YARA | 📅 2026-12-01
 * [“VANILLA” malware](https://link.springer.com/article/10.1007/s11416-019-00333-y): vanishing antiviruses by interleaving layers and layers of attacks
 * [A Mix of Python & VBA in a Malicious Word Document](https://isc.sans.edu/forums/diary/A+Mix+of+Python+VBA+in+a+Malicious+Word+Document/26578/)
 * [MalwareAnalysisForHedgehogs](https://www.youtube.com/c/MalwareAnalysisForHedgehogs/videos): Throw your bat cape over your spikes and get started with malware analysis and reverse engineering.
@@ -1212,31 +1212,31 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Reverse Engineering
 
-* [ImHex](https://github.com/WerWolv/ImHex) ⭐ 56,116 | 🐛 418 | 🌐 C++ | 📅 2026-11-30: A Hex Editor for Reverse Engineers, Programmers and people that value their eye sight when working at 3 AM.
+* [ImHex](https://github.com/WerWolv/ImHex) ⭐ 56,141 | 🐛 418 | 🌐 C++ | 📅 2026-12-01: A Hex Editor for Reverse Engineers, Programmers and people that value their eye sight when working at 3 AM.
 * [Sourcetrail](https://github.com/CoatiSoftware/Sourcetrail) ⚠️ Archived:  free and open-source cross-platform source explorer.
-* [rr](https://github.com/rr-debugger/rr) ⭐ 10,773 | 🐛 480 | 🌐 C++ | 📅 2026-11-28: Record and Replay Framework.
-* [Reverse engineering WhatsApp Web](https://github.com/sigalor/whatsapp-web-reveng) ⭐ 6,520 | 🐛 157 | 🌐 JavaScript | 📅 2024-04-22
-* [capa](https://github.com/mandiant/capa) ⭐ 6,375 | 🐛 332 | 🌐 Python | 📅 2026-11-30: The FLARE team's open-source tool to identify capabilities in executable files.
-* [Qiling Framework](https://www.qiling.io/): Qiling Advanced Binary Emulation Framework. [repo](https://github.com/qilingframework/qiling) ⭐ 6,205 | 🐛 146 | 🌐 Python | 📅 2026-10-23
-* [LIEF](https://lief.quarkslab.com/): Library to Instrument Executable Formats  ([github](https://github.com/lief-project/LIEF/) ⭐ 5,685 | 🐛 34 | 🌐 C++ | 📅 2026-11-17)
-* [Reverse Engineer's Toolkit](https://github.com/mentebinaria/retoolkit) ⭐ 5,343 | 🐛 5 | 🌐 Inno Setup | 📅 2026-09-10
-* [Decompyle++](https://github.com/zrax/pycdc) ⭐ 4,685 | 🐛 242 | 🌐 C++ | 📅 2026-04-07: C++ python bytecode disassembler and decompiler
-* [uncompyle6](https://github.com/rocky/python-uncompyle6) ⭐ 4,333 | 🐛 42 | 🌐 Python | 📅 2026-10-05: A cross-version [Python bytecode decompiler](https://www.kitploit.com/2019/07/uncompyle6-cross-version-python.html)
-* [rizin](https://github.com/rizinorg/rizin) ⭐ 4,261 | 🐛 702 | 🌐 C | 📅 2026-11-30: UNIX-like reverse engineering framework and command-line toolset. [site](https://rizin.re/)
-* [flare-floss](https://github.com/fireeye/flare-floss) ⭐ 4,245 | 🐛 124 | 🌐 Python | 📅 2026-11-15: : FireEye Labs Obfuscated String Solver - Automatically extract obfuscated strings from malware.
-* [HyperDbg Debugger](https://github.com/HyperDbg/HyperDbg) ⭐ 4,234 | 🐛 34 | 🌐 C | 📅 2026-11-30: The Source Code of HyperDbg Debugger
+* [rr](https://github.com/rr-debugger/rr) ⭐ 10,774 | 🐛 480 | 🌐 C++ | 📅 2026-11-28: Record and Replay Framework.
+* [Reverse engineering WhatsApp Web](https://github.com/sigalor/whatsapp-web-reveng) ⭐ 6,519 | 🐛 157 | 🌐 JavaScript | 📅 2024-04-22
+* [capa](https://github.com/mandiant/capa) ⭐ 6,377 | 🐛 332 | 🌐 Python | 📅 2026-12-01: The FLARE team's open-source tool to identify capabilities in executable files.
+* [Qiling Framework](https://www.qiling.io/): Qiling Advanced Binary Emulation Framework. [repo](https://github.com/qilingframework/qiling) ⭐ 6,204 | 🐛 146 | 🌐 Python | 📅 2026-10-23
+* [LIEF](https://lief.quarkslab.com/): Library to Instrument Executable Formats  ([github](https://github.com/lief-project/LIEF/) ⭐ 5,685 | 🐛 34 | 🌐 C++ | 📅 2026-12-01)
+* [Reverse Engineer's Toolkit](https://github.com/mentebinaria/retoolkit) ⭐ 5,344 | 🐛 5 | 🌐 Inno Setup | 📅 2026-09-10
+* [Decompyle++](https://github.com/zrax/pycdc) ⭐ 4,686 | 🐛 242 | 🌐 C++ | 📅 2026-04-07: C++ python bytecode disassembler and decompiler
+* [uncompyle6](https://github.com/rocky/python-uncompyle6) ⭐ 4,335 | 🐛 42 | 🌐 Python | 📅 2026-10-05: A cross-version [Python bytecode decompiler](https://www.kitploit.com/2019/07/uncompyle6-cross-version-python.html)
+* [rizin](https://github.com/rizinorg/rizin) ⭐ 4,267 | 🐛 711 | 🌐 C | 📅 2026-12-01: UNIX-like reverse engineering framework and command-line toolset. [site](https://rizin.re/)
+* [flare-floss](https://github.com/fireeye/flare-floss) ⭐ 4,249 | 🐛 124 | 🌐 Python | 📅 2026-12-01: : FireEye Labs Obfuscated String Solver - Automatically extract obfuscated strings from malware.
+* [HyperDbg Debugger](https://github.com/HyperDbg/HyperDbg) ⭐ 4,235 | 🐛 34 | 🌐 C | 📅 2026-11-30: The Source Code of HyperDbg Debugger
 * [qira](https://github.com/geohot/qira) ⭐ 4,072 | 🐛 71 | 🌐 C | 📅 2022-07-02: QEMU Interactive Runtime Analyser.
-* [miasm](https://github.com/cea-sec/miasm) ⭐ 4,029 | 🐛 182 | 🌐 Python | 📅 2026-11-03: Reverse engineering framework in Python
+* [miasm](https://github.com/cea-sec/miasm) ⭐ 4,030 | 🐛 182 | 🌐 Python | 📅 2026-11-03: Reverse engineering framework in Python
 * [Manticore](https://www.kitploit.com/2018/11/manticore-symbolic-execution-tool-for.html?m=1): Symbolic Execution Tool For Analysis Of Binaries And Smart Contracts. [manticore](https://github.com/trailofbits/manticore) ⚠️ Archived:  Symbolic execution tool
-* [Signature-Base](https://github.com/Neo23x0/signature-base) ⭐ 3,083 | 🐛 28 | 🌐 YARA | 📅 2026-11-30: signature-base is the signature database for my scanners LOKI and SPARK Core.
-  * [Generic Anomalies](https://github.com/Neo23x0/signature-base/blob/master/yara/generic_anomalies.yar#L379) ⭐ 3,083 | 🐛 28 | 🌐 YARA | 📅 2026-11-30: Detects an embedded executable in a non-executable file
-* [panda](https://github.com/panda-re/panda) ⭐ 2,801 | 🐛 97 | 🌐 C | 📅 2026-11-11: Platform for Architecture-Neutral Dynamic Analysis.
-* [rehex](https://github.com/solemnwarning/rehex) ⭐ 2,489 | 🐛 24 | 🌐 C++ | 📅 2026-11-29:  Reverse Engineers' Hex Editor.
-* [Glasgow Debug Tool](https://github.com/GlasgowEmbedded/glasgow) ⭐ 2,247 | 🐛 83 | 🌐 Python | 📅 2026-11-30: Scots Army Knife for electronics
+* [Signature-Base](https://github.com/Neo23x0/signature-base) ⭐ 3,086 | 🐛 28 | 🌐 YARA | 📅 2026-11-30: signature-base is the signature database for my scanners LOKI and SPARK Core.
+  * [Generic Anomalies](https://github.com/Neo23x0/signature-base/blob/master/yara/generic_anomalies.yar#L379) ⭐ 3,086 | 🐛 28 | 🌐 YARA | 📅 2026-11-30: Detects an embedded executable in a non-executable file
+* [panda](https://github.com/panda-re/panda) ⭐ 2,802 | 🐛 97 | 🌐 C | 📅 2026-11-11: Platform for Architecture-Neutral Dynamic Analysis.
+* [rehex](https://github.com/solemnwarning/rehex) ⭐ 2,489 | 🐛 24 | 🌐 C++ | 📅 2026-12-01:  Reverse Engineers' Hex Editor.
+* [Glasgow Debug Tool](https://github.com/GlasgowEmbedded/glasgow) ⭐ 2,247 | 🐛 82 | 🌐 Python | 📅 2026-11-30: Scots Army Knife for electronics
 * [qemu\_blog](https://github.com/airbus-seclab/qemu_blog) ⭐ 1,541 | 🐛 0 | 📅 2023-11-03: A series of posts about QEMU internals.
 * [reFlutter](https://github.com/ptswarm/reFlutter) ⚠️ Archived: Flutter Reverse Engineering Framework.
-* [Virtuailor](https://github.com/0xgalz/Virtuailor) ⭐ 1,404 | 🐛 12 | 🌐 Python | 📅 2021-07-04: IDAPython tool for C++ vtables reconstruction.
-* [dexcalibur](https://github.com/FrenchYeti/dexcalibur) ⭐ 1,194 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02: Android reverse engineering tool focused on dynamic instrumentation automation leveraging Frida. It disassembles dex, analyzes it statically, generates hooks, discovers reflected methods, stores intercepted data and does new things from it. Its aim is to be an all-in-one Android reverse engineering platform.
+* [Virtuailor](https://github.com/0xgalz/Virtuailor) ⭐ 1,403 | 🐛 12 | 🌐 Python | 📅 2021-07-04: IDAPython tool for C++ vtables reconstruction.
+* [dexcalibur](https://github.com/FrenchYeti/dexcalibur) ⭐ 1,196 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02: Android reverse engineering tool focused on dynamic instrumentation automation leveraging Frida. It disassembles dex, analyzes it statically, generates hooks, discovers reflected methods, stores intercepted data and does new things from it. Its aim is to be an all-in-one Android reverse engineering platform.
 * [VivienneVMM](https://github.com/changeofpace/VivienneVMM) ⭐ 837 | 🐛 3 | 🌐 C++ | 📅 2020-09-07: VivienneVMM is a stealthy debugging framework implemented via an Intel VT-x hypervisor.
 * [Xori](https://github.com/endgameinc/xori) ⭐ 722 | 🐛 35 | 🌐 Rust | 📅 2023-01-25: Custom disassembly framework
 * [bearparser](https://github.com/hasherezade/bearparser) ⭐ 657 | 🐛 0 | 🌐 C++ | 📅 2026-11-07. [PE-bear](https://github.com/hasherezade/pe-bear-releases) ⭐ 778 | 🐛 9 | 📅 2023-06-04
@@ -1247,7 +1247,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Debugging System with DCI and Windbg](https://standa-note.blogspot.com/2021/03/debugging-system-with-dci-and-windbg.html). [Plus, accompanying my first kernel-to-SMM LPE exploit & demo](https://twitter.com/standa_t/status/1376525000002334725), [SmmExploit](https://github.com/tandasat/SmmExploit) ⭐ 152 | 🐛 0 | 📅 2021-03-29.
 * [pyc2bytecode](https://github.com/knight0x07/pyc2bytecode) ⭐ 143 | 🐛 3 | 🌐 Python | 📅 2023-05-28: A Python Bytecode Disassembler helping reverse engineers in dissecting Python binaries by disassembling and analyzing the compiled python byte-code(.pyc) files across all python versions (including Python 3.10.\*)
 * [Practical-Reverse-Engineering-using-Radare2](https://github.com/s4n7h0/Practical-Reverse-Engineering-using-Radare2) ⭐ 107 | 🐛 0 | 🌐 C | 📅 2017-02-18: Training Materials of Practical Reverse Engineering using Radare2
-* [radare2-webui](https://github.com/radareorg/radare2-webui) ⭐ 100 | 🐛 58 | 🌐 JavaScript | 📅 2026-11-04: webui repository for radare2.
+* [radare2-webui](https://github.com/radareorg/radare2-webui) ⭐ 100 | 🐛 49 | 🌐 JavaScript | 📅 2026-12-01: webui repository for radare2.
 * [functrace](https://github.com/invictus1306/functrace) ⭐ 92 | 🐛 0 | 🌐 C++ | 📅 2019-06-04: is a tool that helps to analyze a binary file with dynamic instrumentation using DynamoRIO
 * [Programmer De-anonymization from Binary Executables](https://github.com/calaylin/bda) ⭐ 88 | 🐛 2 | 🌐 Java | 📅 2018-04-11
 * [aDLL](https://github.com/ideaslocas/aDLL) ⭐ 73 | 🐛 1 | 🌐 C++ | 📅 2021-07-29 - Adventure of Dinamic Lynk Library: aDLL is a binary analysis tool focused on the automatic discovery of DLL Hijacking vulnerabilities. The tool analyzes the image of the binary loaded in memory to search for DLLs loaded at load-time and makes use of the Microsoft Detours library to intercept calls to the LoadLibrary/LoadLibraryEx functions to analyze the DLLs loaded at run-time.
@@ -1280,8 +1280,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [IDA Python](https://medium.com/malware-buddy/reverse-engineering-tips-ida-python-bd0ce64a48ed)
   * [TLS callbacks](https://hex-rays.com/blog/tls-callbacks/)
 * GDB:
-  * [pwndbg](https://github.com/pwndbg/pwndbg) ⭐ 11,260 | 🐛 215 | 🌐 Python | 📅 2026-11-30: Exploit Development and Reverse Engineering with GDB Made Easy
-  * [about gef](https://www.offensivethink.com/about-gef.html). [gef](https://github.com/hugsy/gef) ⭐ 8,456 | 🐛 15 | 🌐 Python | 📅 2026-11-30: GDB Enhanced Features for exploit devs & reversers.
+  * [pwndbg](https://github.com/pwndbg/pwndbg) ⭐ 11,265 | 🐛 212 | 🌐 Python | 📅 2026-12-01: Exploit Development and Reverse Engineering with GDB Made Easy
+  * [about gef](https://www.offensivethink.com/about-gef.html). [gef](https://github.com/hugsy/gef) ⭐ 8,455 | 🐛 15 | 🌐 Python | 📅 2026-11-30: GDB Enhanced Features for exploit devs & reversers.
   * [PEDA](https://github.com/longld/peda) ⭐ 6,171 | 🐛 76 | 🌐 Python | 📅 2024-07-29: Python Exploit Development Assistance for GDB.
   * [some things about gef](https://www.offensivethink.com/about-gef.html)
   * [Controlling GDB](https://sourceware.org/gdb/current/onlinedocs/gdb/Controlling-GDB.html)
@@ -1318,7 +1318,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * Obfuscation/Deobfuscation:
   * [XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator) ⭐ 590 | 🐛 25 | 🌐 Python | 📅 2024-05-05: Extract and Deobfuscate XLM macros (a.k.a Excel 4.0 Macros)
   * [msynth](https://github.com/mrphrazer/msynth) ⭐ 399 | 🐛 0 | 🌐 Python | 📅 2026-09-26: Code deobfuscation framework to simplify Mixed Boolean-Arithmetic (MBA) expressions.
-  * [syntia](https://github.com/RUB-SysSec/syntia) ⭐ 323 | 🐛 4 | 🌐 Python | 📅 2020-06-11: Program synthesis based deobfuscation framework for the USENIX 2017 paper "Syntia: Synthesizing the Semantics of Obfuscated Code"
+  * [syntia](https://github.com/RUB-SysSec/syntia) ⭐ 324 | 🐛 4 | 🌐 Python | 📅 2020-06-11: Program synthesis based deobfuscation framework for the USENIX 2017 paper "Syntia: Synthesizing the Semantics of Obfuscated Code"
   * [batch\_deobfuscator](https://github.com/DissectMalware/batch_deobfuscator) ⭐ 169 | 🐛 3 | 🌐 Python | 📅 2022-10-24: Deobfuscate batch scripts obfuscated using string substitution and escape character techniques.
   * [Stadeo](https://github.com/eset/stadeo) ⭐ 164 | 🐛 1 | 🌐 Python | 📅 2021-11-08: Control-flow-flattening and string deobfuscator
   * [Semi-Automatic Code Deobfuscation](https://github.com/mrphrazer/hitb2021ams_deobfuscation) ⭐ 72 | 🐛 3 | 🌐 Python | 📅 2021-07-08
@@ -1327,7 +1327,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [Deobfuscating DanaBot’s API Hashing](https://malwareandstuff.com/deobfuscating-danabots-api-hashing/)
   * [Deobfuscation](https://blog.quarkslab.com/deobfuscation-recovering-an-ollvm-protected-program.html): recovering an OLLVM-protected program
 * [VX Underground](https://vx-underground.org/)
-  * [MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) ⭐ 18,970 | 🐛 15 | 🌐 Assembly | 📅 2026-05-30: Collection of malware source code for a variety of platforms in an array of different programming languages.
+  * [MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) ⭐ 18,974 | 🐛 15 | 🌐 Assembly | 📅 2026-05-30: Collection of malware source code for a variety of platforms in an array of different programming languages.
   * [VXUG-Papers](https://github.com/vxunderground/VXUG-Papers) ⭐ 1,430 | 🐛 0 | 🌐 C | 📅 2021-12-07: Research code & [papers](https://vx-underground.org/papers.html) from members of vx-underground.
 * (pt-br) [Como automaticamente atachar um processo a um debugger.](https://diegoalbuquerque.github.io/trick-to-bof-debugger.html)
 * [Taming Virtual Machine Based Code Protection](https://malwareandstuff.com/taming-virtual-machine-based-code-protection-1/)
@@ -1354,17 +1354,17 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [edb](https://github.com/eteran/edb-debugger) ⭐ 3,010 | 🐛 65 | 🌐 C++ | 📅 2026-11-23 is a cross-platform AArch32/x86/x86-64 debugger.
 * [NoVmp](https://github.com/can1357/NoVmp) ⭐ 2,240 | 🐛 10 | 🌐 C++ | 📅 2021-08-08: A static devirtualizer for VMProtect x64 3.x powered by VTIL.
 * [Awesome IDA, x64DBG & OllyDBG plugins](https://github.com/fr0gger/awesome-ida-x64-olly-plugin) ⭐ 1,611 | 🐛 1 | 📅 2026-02-20: A curated list of IDA x64DBG and OllyDBG plugins.
-* [Interactive Delphi Reconstructor IDR](https://github.com/crypto2011/IDR) ⭐ 1,179 | 🐛 46 | 🌐 C++ | 📅 2023-08-09: a decompiler of executable files (EXE) and dynamic libraries (DLL), written in Delphi and executed in Windows32 environment.
+* [Interactive Delphi Reconstructor IDR](https://github.com/crypto2011/IDR) ⭐ 1,180 | 🐛 46 | 🌐 C++ | 📅 2023-08-09: a decompiler of executable files (EXE) and dynamic libraries (DLL), written in Delphi and executed in Windows32 environment.
 * [decompile\_java](https://gist.github.com/larshaendler/b0679f6e36e487d00647e2f2a2989c0c), using [CFR](http://www.benf.org/other/cfr/) - another java decompiler.
 
 #### Yara
 
-* [yara](https://github.com/virustotal/yara) ⭐ 10,078 | 🐛 167 | 🌐 C | 📅 2026-11-24: The pattern matching swiss knife
+* [yara](https://github.com/virustotal/yara) ⭐ 10,079 | 🐛 167 | 🌐 C | 📅 2026-11-24: The pattern matching swiss knife
 * [Yara-Rules](https://github.com/Yara-Rules/rules) ⭐ 4,973 | 🐛 27 | 🌐 YARA | 📅 2024-04-17: Repository of yara rules
 * [ReversingLabs YARA Rules](https://github.com/reversinglabs/reversinglabs-yara-rules) ⭐ 958 | 🐛 2 | 🌐 YARA | 📅 2025-11-03
-* [ThreatHunting](https://github.com/GossiTheDog/ThreatHunting) ⭐ 650 | 🐛 0 | 🌐 YARA | 📅 2026-10-30
-* [Yara-Rules](https://github.com/advanced-threat-research/Yara-Rules) ⭐ 632 | 🐛 0 | 🌐 YARA | 📅 2025-03-18: Repository of YARA rules made by McAfee ATR Team.
-* [mkYARA](https://blog.fox-it.com/2019/03/28/mkyara-writing-yara-rules-for-the-lazy-analyst/): Writing YARA rules for the lazy analyst ([github](https://github.com/fox-it/mkyara) ⭐ 221 | 🐛 10 | 🌐 Python | 📅 2021-10-07)
+* [ThreatHunting](https://github.com/GossiTheDog/ThreatHunting) ⭐ 651 | 🐛 0 | 🌐 YARA | 📅 2026-10-30
+* [Yara-Rules](https://github.com/advanced-threat-research/Yara-Rules) ⭐ 631 | 🐛 0 | 🌐 YARA | 📅 2025-03-18: Repository of YARA rules made by McAfee ATR Team.
+* [mkYARA](https://blog.fox-it.com/2019/03/28/mkyara-writing-yara-rules-for-the-lazy-analyst/): Writing YARA rules for the lazy analyst ([github](https://github.com/fox-it/mkyara) ⭐ 220 | 🐛 10 | 🌐 Python | 📅 2021-10-07)
 * [YaraHunts](https://github.com/sbousseaden/YaraHunts) ⭐ 98 | 🐛 0 | 🌐 YARA | 📅 2023-03-27: Random hunting ordiented yara rules
 * [YARA Rules for ProcFilter](https://github.com/godaddy/yara-rules) ⚠️ Archived
 * [Repository containing Indicators of Compromise and Yara rules](https://github.com/advanced-threat-research/IOCs) ⭐ 83 | 🐛 1 | 🌐 HTML | 📅 2021-08-04
@@ -1381,7 +1381,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Ghidrathon](https://github.com/mandiant/Ghidrathon) ⚠️ Archived: The FLARE team's open-source extension to add [Python 3 scripting to Ghidra](https://www.mandiant.com/resources/blog/ghidrathon-snaking-ghidra-python-3-scripting).
 * [AngryGhidra](https://github.com/Nalen98/AngryGhidra) ⭐ 625 | 🐛 1 | 🌐 Java | 📅 2024-07-29: Use angr in Ghidra
 * [SVD-Loader for Ghidra](https://leveldown.de/blog/svd-loader/): Simplifying bare-metal ARM reverse engineering. [repo](https://github.com/leveldown-security/SVD-Loader-Ghidra) ⭐ 601 | 🐛 22 | 🌐 Python | 📅 2024-02-01
-* [ghidra-firmware-utils](https://github.com/al3xtjames/ghidra-firmware-utils) ⭐ 511 | 🐛 11 | 🌐 Java | 📅 2026-09-01: Ghidra utilities for analyzing firmware
+* [ghidra-firmware-utils](https://github.com/al3xtjames/ghidra-firmware-utils) ⭐ 511 | 🐛 12 | 🌐 Java | 📅 2026-09-01: Ghidra utilities for analyzing firmware
 * [G-3PO: A Protocol Droid for Ghidra](https://medium.com/tenable-techblog/g-3po-a-protocol-droid-for-ghidra-4b46fa72f1ff) [repo](https://github.com/tenable/ghidra_tools/tree/main/g3po) ⭐ 314 | 🐛 1 | 🌐 Python | 📅 2023-05-10
 * [dragondance](https://github.com/0ffffffffh/dragondance) ⭐ 300 | 🐛 7 | 🌐 Java | 📅 2024-06-27: Binary code coverage visualizer plugin for Ghidra
 * [ghidra2frida](https://security.humanativaspa.it/ghidra2frida-the-new-bridge-between-ghidra-and-frida/): The new bridge between Ghidra and Frida. [repo](https://github.com/federicodotta/ghidra2frida) ⭐ 135 | 🐛 4 | 🌐 Java | 📅 2024-01-04 [scripts](https://github.com/federicodotta/ghidra2frida/tree/main/java_python_examples) ⭐ 135 | 🐛 4 | 🌐 Java | 📅 2024-01-04
@@ -1401,7 +1401,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### CVEs
 
-* [CVE PoC](https://github.com/trickest/cve) ⭐ 8,264 | 🐛 21 | 🌐 HTML | 📅 2026-11-29: Almost every publicly available CVE PoC.
+* [CVE PoC](https://github.com/trickest/cve) ⭐ 8,267 | 🐛 21 | 🌐 HTML | 📅 2026-12-01: Almost every publicly available CVE PoC.
 * [NotQuite0DayFriday](https://github.com/grimm-co/NotQuite0DayFriday) ⭐ 804 | 🐛 0 | 🌐 Python | 📅 2022-04-22: This is a repo which documents real bugs in real software to illustrate trends, learn how to prevent or find them more quickly.
 * [dorkbot](https://github.com/utiso/dorkbot) ⭐ 550 | 🐛 0 | 🌐 Python | 📅 2026-09-14: Command-line tool to scan Google search results for vulnerabilities.
 * [cve\_manager](https://github.com/aatlasis/cve_manager) ⭐ 77 | 🐛 6 | 🌐 Python | 📅 2021-11-30: A python script that a) parses NIST NVD CVEs, b) prcoesses and exports them to CSV files, c) creates a postgres database and imports all the data in it, d) provides query capabilities for this CVEs database.
@@ -1413,15 +1413,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Vulnerability
 
-* [tsunami-security-scanner](https://github.com/google/tsunami-security-scanner) ⭐ 8,631 | 🐛 15 | 🌐 Java | 📅 2026-11-16: Tsunami is a general purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.
-* [Striker](https://github.com/UltimateHackers/Striker) ⭐ 2,356 | 🐛 19 | 🌐 Python | 📅 2023-06-04 is an offensive information and vulnerability scanner
+* [tsunami-security-scanner](https://github.com/google/tsunami-security-scanner) ⭐ 8,632 | 🐛 15 | 🌐 Java | 📅 2026-11-16: Tsunami is a general purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.
+* [Striker](https://github.com/UltimateHackers/Striker) ⭐ 2,357 | 🐛 19 | 🌐 Python | 📅 2023-06-04 is an offensive information and vulnerability scanner
 * [New NAT/Firewall Bypass Attack Lets Hackers Access Any TCP/UDP Service](https://thehackernews.com/2020/11/new-natfirewall-bypass-attack-lets.html). [NAT Slipstreaming](https://github.com/samyk/slipstream) ⭐ 1,988 | 🐛 5 | 🌐 Perl | 📅 2023-01-14 allows an attacker to remotely access any TCP/UDP services bound to a victim machine, bypassing the victim’s NAT/firewall, just by the victim visiting a website. [there is a version 2](https://samy.pl/slipstream/). video: [Understanding Nat Slipstreaming](https://www.youtube.com/watch?v=8hrONVL5Syk)
 * [CMSScan](https://github.com/ajinabraham/CMSScan) ⭐ 1,087 | 🐛 4 | 🌐 CSS | 📅 2021-05-18: Scan Wordpress, Drupal, Joomla, vBulletin websites for Security issues.
 * [SQL Vulnerability Scanner](https://github.com/WhitewidowScanner/whitewidow) ⚠️ Archived
 * [Security Bulletins that relate to Netflix Open Source](https://github.com/Netflix/security-bulletins) ⭐ 745 | 🐛 2 | 📅 2024-09-27
 * [HellRaiser](https://github.com/m0nad/HellRaiser) ⭐ 587 | 🐛 16 | 🌐 Ruby | 📅 2023-03-08: Vulnerability Scanner
 * [Decentralized Application Security Project](https://www.dasp.co/), [github](https://github.com/CryptoServices/dasp) ⭐ 236 | 🐛 9 | 🌐 HTML | 📅 2021-01-12
-* [OASIS Common Security Advisory Framework (CSAF)](https://oasis-open.github.io/csaf-documentation/) [repo](https://github.com/oasis-tcs/csaf) ⭐ 232 | 🐛 200 | 🌐 HTML | 📅 2026-11-18 [secvisogram](https://github.com/secvisogram/secvisogram) ⭐ 46 | 🐛 70 | 🌐 JavaScript | 📅 2026-11-24 [editor](https://secvisogram.github.io/)
+* [OASIS Common Security Advisory Framework (CSAF)](https://oasis-open.github.io/csaf-documentation/) [repo](https://github.com/oasis-tcs/csaf) ⭐ 232 | 🐛 203 | 🌐 HTML | 📅 2026-11-30 [secvisogram](https://github.com/secvisogram/secvisogram) ⭐ 46 | 🐛 71 | 🌐 JavaScript | 📅 2026-12-01 [editor](https://secvisogram.github.io/)
 * [Open-Source Vulnerability Intelligence Center](https://makyotox.medium.com/patrowlhears-open-source-vulnerability-intelligence-center-a8577c462257): [PatrowlHears](https://github.com/Patrowl/PatrowlHears) ⭐ 170 | 🐛 80 | 🌐 Python | 📅 2026-11-29 - Vulnerability Intelligence Center / Exploits
 * [openVulnQuery](https://github.com/CiscoPSIRT/openVulnQuery) ⭐ 38 | 🐛 6 | 🌐 Python | 📅 2025-11-09: A Python-based client for the Cisco openVuln API
 * [Testing docker CVE scanners. Part 2.5 — Exploiting CVE scanners](https://medium.com/@matuzg/testing-docker-cve-scanners-part-2-5-exploiting-cve-scanners-b37766f73005), [repo](https://github.com/gmatuz/cve-scanner-exploiting-pocs) ⭐ 7 | 🐛 0 | 🌐 Shell | 📅 2020-09-02
@@ -1436,12 +1436,12 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Exploits
 
-* [PEASS](https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite) ⭐ 20,916 | 🐛 2 | 🌐 C# | 📅 2026-11-30: Privilege Escalation Awesome Scripts SUITE.
+* [PEASS](https://github.com/carlospolop/privilege-escalation-awesome-scripts-suite) ⭐ 20,921 | 🐛 2 | 🌐 C# | 📅 2026-12-01: Privilege Escalation Awesome Scripts SUITE.
 * [PowerSploit](https://github.com/PowerShellMafia/PowerSploit) ⚠️ Archived: is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment.
-* [movfuscator](https://github.com/xoreaxeaxeax/movfuscator) ⭐ 10,594 | 🐛 26 | 🌐 C | 📅 2024-05-29: The single instruction C compiler
+* [movfuscator](https://github.com/xoreaxeaxeax/movfuscator) ⭐ 10,598 | 🐛 26 | 🌐 C | 📅 2024-05-29: The single instruction C compiler
 * [The Exploit Database Git Repository](https://github.com/offensive-security/exploitdb) ⚠️ Archived
-* [Pacu](https://github.com/RhinoSecurityLabs/pacu) ⭐ 5,405 | 🐛 39 | 🌐 Python | 📅 2026-11-19: The AWS exploitation framework, designed for testing the security of Amazon Web Services environments. [installation guide](https://github.com/RhinoSecurityLabs/pacu/wiki/Installation) ⭐ 5,405 | 🐛 39 | 🌐 Python | 📅 2026-11-19, [starting guide](https://www.kitploit.com/2018/11/pacu-aws-exploitation-framework.html)
-* [fuxploider](https://github.com/almandin/fuxploider) ⭐ 3,340 | 🐛 14 | 🌐 Python | 📅 2025-05-08: File upload vulnerability scanner and exploitation tool.
+* [Pacu](https://github.com/RhinoSecurityLabs/pacu) ⭐ 5,407 | 🐛 39 | 🌐 Python | 📅 2026-11-19: The AWS exploitation framework, designed for testing the security of Amazon Web Services environments. [installation guide](https://github.com/RhinoSecurityLabs/pacu/wiki/Installation) ⭐ 5,407 | 🐛 39 | 🌐 Python | 📅 2026-11-19, [starting guide](https://www.kitploit.com/2018/11/pacu-aws-exploitation-framework.html)
+* [fuxploider](https://github.com/almandin/fuxploider) ⭐ 3,343 | 🐛 14 | 🌐 Python | 📅 2025-05-08: File upload vulnerability scanner and exploitation tool.
 * [SILENTTRINITY](https://github.com/byt3bl33d3r/SILENTTRINITY) ⚠️ Archived: A post-exploitation agent powered by Python, IronPython, C#/.NET
 * [preeny](https://github.com/zardus/preeny) ⭐ 1,655 | 🐛 19 | 🌐 C | 📅 2026-10-12: Some helpful preload libraries for pwning stuff.
 * [AllPocsFromHackerOne](https://github.com/bminossi/AllVideoPocsFromHackerOne) ⭐ 972 | 🐛 0 | 🌐 Shell | 📅 2025-10-10: This script grabs public report from hacker one and download all JSON files to be grepable.
@@ -1506,7 +1506,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Payloads
 
-* [LaTex Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/LaTeX%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [LaTex Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/LaTeX%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
 * [Phantom-Evasion](https://github.com/oddcod3/Phantom-Evasion) ⚠️ Archived: Python antivirus evasion tool.
 * [Payload Delivery for DevOps](https://khast3x.club/posts/2020-06-27-Cross-Platform-Dropper/): Building a Cross-Platform Dropper Using the Genesis Framework, Metasploit and Docker. [code](https://github.com/gen0cide/gscript) ⭐ 704 | 🐛 6 | 🌐 Go | 📅 2024-02-24
 * [Steganography](https://github.com/ragibson/Steganography#WavSteg) ⭐ 668 | 🐛 0 | 🌐 Python | 📅 2026-11-15: Least Significant Bit Steganography for bitmap images (.bmp and .png), WAV sound files, and byte sequences. Simple LSB Steganalysis (LSB extraction) for bitmap images.
@@ -1550,7 +1550,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Why is My Perfectly Good Shellcode Not Working?](https://blog.senr.io/blog/why-is-my-perfectly-good-shellcode-not-working-cache-coherency-on-mips-and-arm): Cache Coherency on MIPS and ARM.
 * [C-S1lentProcess1njector](https://github.com/s1egesystems/C-S1lentProcess1njector): Process Injector written in C that scans for target processes, once found decrypts RC4 encrypted shellcode and injects/executes in target process' space with little CPU & Memory usage.
 * Windows:
-  * [Unicorn](https://github.com/trustedsec/unicorn) ⭐ 3,962 | 🐛 0 | 🌐 Python | 📅 2026-10-28 is a simple tool for using a PowerShell downgrade attack and inject shellcode straight into memory.
+  * [Unicorn](https://github.com/trustedsec/unicorn) ⭐ 3,963 | 🐛 0 | 🌐 Python | 📅 2026-10-28 is a simple tool for using a PowerShell downgrade attack and inject shellcode straight into memory.
   * [pe\_to\_shellcode](https://github.com/hasherezade/pe_to_shellcode) ⭐ 2,804 | 🐛 16 | 🌐 C++ | 📅 2025-08-30: Converts PE into a shellcode
   * [MaliciousMacroMSBuild](https://github.com/infosecn1nja/MaliciousMacroMSBuild) ⭐ 510 | 🐛 1 | 🌐 Python | 📅 2019-08-06: Generates Malicious Macro and Execute Powershell or Shellcode via MSBuild Application Whitelisting Bypass.
   * [Excel4-DCOM](https://github.com/outflanknl/Excel4-DCOM) ⭐ 327 | 🐛 0 | 🌐 PowerShell | 📅 2019-03-26: PowerShell and Cobalt Strike scripts for lateral movement using Excel 4.0 / XLM macros via DCOM (direct shellcode injection in Excel.exe).
@@ -1601,7 +1601,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Return Oriented Programming (ROP) Attacks](https://resources.infosecinstitute.com/topic/return-oriented-programming-rop-attacks/)
 * Gadgets:
   * [ROPgadget Tool](https://github.com/JonathanSalwan/ROPgadget) ⭐ 4,526 | 🐛 15 | 🌐 Python | 📅 2026-06-24
-  * [one\_gadget](https://github.com/david942j/one_gadget) ⭐ 2,371 | 🐛 2 | 🌐 Ruby | 📅 2026-11-20: The best tool for finding one gadget RCE in libc.so.6.
+  * [one\_gadget](https://github.com/david942j/one_gadget) ⭐ 2,371 | 🐛 3 | 🌐 Ruby | 📅 2026-11-30: The best tool for finding one gadget RCE in libc.so.6.
   * [JOP ROCKET](https://github.com/Bw3ll/JOP_ROCKET) ⭐ 116 | 🐛 0 | 🌐 Python | 📅 2024-08-31: The Jump-oriented Programming Reversing Open Cyber Knowledge Expert Tool, or JOP ROCKET, is a tool designed to help facilitate JOP gadget discovery in an x86 Windows environment.
   * [RETURN ORIENTED PROGRAMMING (ROP)](https://01.org/blogs/cbae1/2017/return-oriented-programming-rop)
   * [ROP Gadget Prevalence and Survival under Compiler-based Binary Diversification Schemes](https://dl.acm.org/doi/10.1145/2995306.2995309)
@@ -1621,34 +1621,34 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Web Exploitation
 
-* [Insecure Direct Object References](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Direct%20Object%20References#tools) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [Server Side Request Forgery](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [CRLF Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/C%20InjectionRLF) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [CSV Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSV%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [Command Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/Command%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [Directory Traversal](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Directory%20Traversal) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [File Inclusion](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [SSTI](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Template%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [LDAP Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/LDAP%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [NoSQL Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/NoSQL%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [IDOR](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Direct%20Object%20References) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [ISCM](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Source%20Code%20Management) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [OAuth](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/OAuth) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [XPATH Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XPATH%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [Bypass Upload Tricky](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Upload%20Insecure%20Files) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-* [awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,374 | 🐛 31 | 📅 2026-10-29:  A list of web application security.
-* [bugbounty-cheatsheet](https://github.com/EdOverflow/bugbounty-cheatsheet) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14: A list of interesting payloads, tips and tricks for bug bounty hunters.
-* [CRLF](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crlf.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [CSV-Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/csv-injection.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [LFI](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/lfi.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [Open-Redirect](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/open-redirect.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [RCE](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/rce.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [Crypto](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crypto.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [Template Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/template-injection.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [XSLT](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xslt.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [Content Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/content-injection.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-* [Awesome Bug Bounty](https://github.com/djadmin/awesome-bug-bounty) ⭐ 6,003 | 🐛 34 | 📅 2026-03-07: A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.
-* [gau](https://github.com/lc/gau) ⭐ 5,189 | 🐛 32 | 🌐 Go | 📅 2026-10-12: Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl.
+* [Insecure Direct Object References](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Direct%20Object%20References#tools) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [Server Side Request Forgery](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [CRLF Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/C%20InjectionRLF) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [CSV Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSV%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [Command Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/Command%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [Directory Traversal](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Directory%20Traversal) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [File Inclusion](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [SSTI](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Template%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [LDAP Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/LDAP%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [NoSQL Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/NoSQL%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [IDOR](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Direct%20Object%20References) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [ISCM](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Insecure%20Source%20Code%20Management) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [OAuth](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/OAuth) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [XPATH Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XPATH%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [Bypass Upload Tricky](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Upload%20Insecure%20Files) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+* [awesome-web-hacking](https://github.com/infoslack/awesome-web-hacking) ⭐ 7,375 | 🐛 31 | 📅 2026-10-29:  A list of web application security.
+* [bugbounty-cheatsheet](https://github.com/EdOverflow/bugbounty-cheatsheet) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14: A list of interesting payloads, tips and tricks for bug bounty hunters.
+* [CRLF](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crlf.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [CSV-Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/csv-injection.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [LFI](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/lfi.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [Open-Redirect](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/open-redirect.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [RCE](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/rce.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [Crypto](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/crypto.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [Template Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/template-injection.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [XSLT](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xslt.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [Content Injection](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/content-injection.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+* [Awesome Bug Bounty](https://github.com/djadmin/awesome-bug-bounty) ⭐ 6,005 | 🐛 34 | 📅 2026-03-07: A comprehensive curated list of available Bug Bounty & Disclosure Programs and Write-ups.
+* [gau](https://github.com/lc/gau) ⭐ 5,195 | 🐛 32 | 🌐 Go | 📅 2026-10-12: Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl.
 * [ParamSpider](https://github.com/devanshbatham/ParamSpider) ⭐ 3,217 | 🐛 40 | 🌐 Python | 📅 2026-03-07: Mining parameters from dark corners of Web Archives.
 * [get-title](https://github.com/tomnomnom/hacks/tree/master/get-title) ⭐ 2,524 | 🐛 53 | 🌐 Go | 📅 2025-03-13
 * [Introducing CookieMonster](https://ian.sh/cookiemonster): a tool for breaking stateless authentication. [cokkiemonster](https://github.com/iangcarroll/cookiemonster/) ⭐ 1,020 | 🐛 5 | 🌐 Go | 📅 2025-01-10
@@ -1662,8 +1662,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Web Security CheatSheet](https://blog.p6.is/Web-Security-CheatSheet/)
 * [Presenting The Pwning-Machine, a versatile and easy to setup Bug bounty environment.](https://blog.yeswehack.com/yeswerhackers/the-pwning-machine/)
 * SQL Injection:
-  * [SQLite Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/SQL%20Injection/SQLite%20Injection.md) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-  * [SQLi](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/sqli.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
+  * [SQLite Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/SQL%20Injection/SQLite%20Injection.md) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+  * [SQLi](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/sqli.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
   * [SQL injection](https://portswigger.net/web-security/sql-injection)
   * [SQL Injection](https://book.hacktricks.xyz/pentesting-web/sql-injection)
   * [Blind SQL injection](https://portswigger.net/web-security/sql-injection/blind)
@@ -1685,11 +1685,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [An investigation into SQL Injection tools — The pattern of each attack tool Part II](https://medium.com/@bigrootno1/an-investigation-into-sql-inection-tools-the-pattern-of-each-attack-tool-part-ii-37568afd7590)
   * [Advanced SQL Injection](https://owasp.org/www-chapter-belgium/assets/2010/2010-06-16/Advanced_SQL_InjectionV2.pdf)
 * CSRF:
-  * [CSRF Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSRF%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+  * [CSRF Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSRF%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
   * [DNS Hijacking Attacks on Home Routers in Brazil](https://cujo.com/dns-hijacking-attacks-on-home-routers-in-brazil/)
   * [Bypassing CSRF tokens with Python’s CGIHTTPServer to exploit SQL injections](https://cobalt.io/blog/bypassing-csrf-tokens-with-pythons-cgihttpserver-to-exploit-sql-injections)
 * HTTP Request Smuggling:
-  * [HTTP Request Smuggler](https://github.com/PortSwigger/http-request-smuggler) ⭐ 1,254 | 🐛 14 | 🌐 Java | 📅 2026-08-13: This is an extension for Burp Suite designed to help you launch HTTP Request Smuggling attacks, originally created during HTTP Desync Attacks research.
+  * [HTTP Request Smuggler](https://github.com/PortSwigger/http-request-smuggler) ⭐ 1,256 | 🐛 14 | 🌐 Java | 📅 2026-08-13: This is an extension for Burp Suite designed to help you launch HTTP Request Smuggling attacks, originally created during HTTP Desync Attacks research.
   * [HTTP.Request.Smuggling.Desync.Attack](https://github.com/nachiketrathod/HTTP.Request.Smuggling.Desync.Attack) ⭐ 15 | 🐛 0 | 📅 2021-04-13: HTTP request smuggling is a technique for interfering with the way of website process the sequences of HTTP requests that are received from one or more users.
   * [Smuggler](https://github.com/amirnsahmad/smuggler) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2025-07-03: An HTTP Request Smuggling / Desync testing tool written in Python 3
   * [HRS - 𝐇𝐓𝐓𝐏 𝐑𝐞𝐪𝐮𝐞𝐬𝐭 𝐒𝐦𝐮𝐠𝐠𝐥𝐢𝐧𝐠 Attack. What, Why and How.](https://twitter.com/sec_r0/status/1427286516196282384/photo/1)
@@ -1699,7 +1699,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [h2c Smuggling](https://labs.bishopfox.com/tech-blog/h2c-smuggling-request-smuggling-via-http/2-cleartext-h2c): Request Smuggling Via HTTP/2 Cleartext (h2c)
   * [Advanced request smuggling](https://portswigger.net/web-security/request-smuggling/advanced)
 * XSS:
-  * [xss cheatsheet](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xss.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
+  * [xss cheatsheet](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xss.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
   * [Cross-site scripting (XSS) cheat sheet](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet)
   * [Reflected XSS on www.hackerone.com via Wistia embed code](https://hackerone.com/reports/986386)
   * [Cross Site Scripting ( XSS ) Vulnerability Payload List](https://github.com/payloadbox/xss-payload-list)
@@ -1712,19 +1712,19 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 +𒀟][𒁹](𒀃[𒀀]+𒀃[𒈫]+𒉺[𒀆]+𒀟+𒌐+"(𒀀)")()
 ```
 
-* [httpx](https://github.com/projectdiscovery/httpx) ⭐ 10,672 | 🐛 12 | 🌐 Go | 📅 2026-11-30 is a fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library, it is designed to maintain the result reliability with increased threads.
+* [httpx](https://github.com/projectdiscovery/httpx) ⭐ 10,684 | 🐛 28 | 🌐 Go | 📅 2026-12-01 is a fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library, it is designed to maintain the result reliability with increased threads.
 
-* [GraphQL](https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696): Common vulnerabilities & how to exploit them. [apis guru for](https://apis.guru/graphql-voyager/) [graphql](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,175 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: ￼ Represent any GraphQL API as an interactive graph.
+* [GraphQL](https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696): Common vulnerabilities & how to exploit them. [apis guru for](https://apis.guru/graphql-voyager/) [graphql](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,179 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: ￼ Represent any GraphQL API as an interactive graph.
 
-* [GraphQL Voyager](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,175 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: 🛰️ Represent any GraphQL API as an interactive graph
+* [GraphQL Voyager](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,179 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: 🛰️ Represent any GraphQL API as an interactive graph
 
-* [JWT Vulnerabilities (Json Web Tokens)](https://book.hacktricks.xyz/pentesting-web/hacking-jwt-json-web-tokens). [The JSON Web Token Toolkit v2](https://github.com/ticarpi/jwt_tool) ⭐ 6,832 | 🐛 76 | 🌐 Python | 📅 2025-05-01
+* [JWT Vulnerabilities (Json Web Tokens)](https://book.hacktricks.xyz/pentesting-web/hacking-jwt-json-web-tokens). [The JSON Web Token Toolkit v2](https://github.com/ticarpi/jwt_tool) ⭐ 6,833 | 🐛 76 | 🌐 Python | 📅 2025-05-01
 
-* [DalFox(Finder Of XSS) / Parameter Analysis and XSS Scanning tool based on golang](https://github.com/hahwul/dalfox) ⭐ 5,403 | 🐛 2 | 🌐 Rust | 📅 2026-11-30
+* [DalFox(Finder Of XSS) / Parameter Analysis and XSS Scanning tool based on golang](https://github.com/hahwul/dalfox) ⭐ 5,411 | 🐛 2 | 🌐 Rust | 📅 2026-11-30
 
 * [waybackurls](https://github.com/tomnomnom/waybackurls) ⭐ 4,614 | 🐛 49 | 🌐 Go | 📅 2024-05-01: Fetch all the URLs that the Wayback Machine knows about for a domain
 
-* [GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) ⭐ 1,704 | 🐛 20 | 🌐 Python | 📅 2024-03-11: GraphQLmap is a scripting engine to interact with a graphql endpoint for pentesting purposes.
+* [GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) ⭐ 1,705 | 🐛 20 | 🌐 Python | 📅 2024-03-11: GraphQLmap is a scripting engine to interact with a graphql endpoint for pentesting purposes.
 
 * [DSSS](https://github.com/stamparm/DSSS) ⭐ 882 | 🐛 0 | 🌐 Python | 📅 2026-10-14, Damn Small SQLi Scanner is a fully functional SQL injection vulnerability scanner (supporting GET and POST parameters) written in under 100 lines of code.
 
@@ -1760,8 +1760,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [CORS'ing a Denial of Service via cache poisoning](https://nathandavison.com/blog/corsing-a-denial-of-service-via-cache-poisoning)
 
 * SSRF:
-  * [SSRF](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/ssrf.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
-  * [Gf-Patterns](https://github.com/1ndianl33t/Gf-Patterns) ⭐ 1,461 | 🐛 27 | 📅 2024-09-13: GF Paterns For (ssrf,RCE,Lfi,sqli,ssti,idor,url redirection,debug\_logic, interesting Subs) parameters grep
+  * [SSRF](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/ssrf.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
+  * [Gf-Patterns](https://github.com/1ndianl33t/Gf-Patterns) ⭐ 1,462 | 🐛 27 | 📅 2024-09-13: GF Paterns For (ssrf,RCE,Lfi,sqli,ssti,idor,url redirection,debug\_logic, interesting Subs) parameters grep
   * [lorsrf](https://github.com/knassar702/lorsrf) ⭐ 296 | 🐛 0 | 🌐 Rust | 📅 2024-09-22: Bruteforcing on Hidden parameters to find SSRF vulnerability using GET and POST Methods.
   * [SSRF Search & Destroy](https://raw.githubusercontent.com/hackerscrolls/SecurityTips/master/MindMaps/SSRF.png):
   * [SSRF Tips](http://blog.safebuff.com/2016/07/03/SSRF-Tips/index.html): some tips with Server Side Request Forgery.
@@ -1772,7 +1772,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [Blind SSRF Chains](https://blog.assetnote.io/2021/01/13/blind-ssrf-chains/) by [shubs](https://twitter.com/infosec_au/status/1349817057873850368?s=09)
 
 * XXE:
-  * [XXE](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xxe.md) ⭐ 6,604 | 🐛 12 | 📅 2023-09-14
+  * [XXE](https://github.com/EdOverflow/bugbounty-cheatsheet/blob/master/cheatsheets/xxe.md) ⭐ 6,603 | 🐛 12 | 📅 2023-09-14
   * [dtd-finder](https://github.com/GoSecure/dtd-finder) ⭐ 663 | 🐛 1 | 🌐 Kotlin | 📅 2024-02-21: List DTDs and generate XXE payloads using those local DTDs.
   * [XMLDecoder payload generator](https://github.com/mhaskar/XMLDecoder-payload-generator) ⭐ 149 | 🐛 0 | 🌐 Python | 📅 2020-11-26: A simple python script to generate XML payloads works for XMLDecoder based on ProcessBuilder and Runtime exec.
   * [Out of Band XXE in an E-commerce IOS app](https://0xgaurang.medium.com/out-of-band-xxe-in-an-e-commerce-ios-app-e22981f7b59b) by [Hack3rScr0lls](https://twitter.com/hackerscrolls/status/1337821232360808453)
@@ -1784,8 +1784,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [Planilhas Baby](https://bigous.me/write-ups/latinoware2021/planilhasbaby.html), ssrf + ssti + xxe.
 
 * Serialization:
-  * [ysoserial](https://github.com/frohoff/ysoserial) ⭐ 9,116 | 🐛 47 | 🌐 Java | 📅 2025-12-04: A proof-of-concept tool for generating payloads that exploit unsafe Java object deserialization.
-  * [marshalsec](https://github.com/mbechler/marshalsec) ⭐ 3,728 | 🐛 5 | 🌐 Java | 📅 2025-01-09: Turning your data into code execution
+  * [ysoserial](https://github.com/frohoff/ysoserial) ⭐ 9,118 | 🐛 47 | 🌐 Java | 📅 2025-12-04: A proof-of-concept tool for generating payloads that exploit unsafe Java object deserialization.
+  * [marshalsec](https://github.com/mbechler/marshalsec) ⭐ 3,729 | 🐛 5 | 🌐 Java | 📅 2025-01-09: Turning your data into code execution
   * [SerializationDumper](https://github.com/NickstaDB/SerializationDumper) ⭐ 1,080 | 🐛 4 | 🌐 Java | 📅 2024-06-21: A tool to dump Java serialization streams in a more human readable form.
   * [owaspsd-deserialize-my-shorts](https://github.com/frohoff/owaspsd-deserialize-my-shorts) ⭐ 6 | 🐛 0 | 🌐 CSS | 📅 2016-03-21: Slide deck from OWASP SD Talk "Deserialize My Shorts: Or How I Learned to Start Worrying and Hate Java Object Deserialization"
   * [SerialVersionUID in Java](https://www.geeksforgeeks.org/serialversionuid-in-java/)
@@ -1813,9 +1813,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Debugging your GraphQL server was never this easy!](https://altair.sirmuel.design/)
 
 * GraphQL:
-  * [GraphQL Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/GraphQL%20Injection) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30
-  * [GraphQL](https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696): Common vulnerabilities & how to exploit them. [apis guru for](https://apis.guru/graphql-voyager/) [graphql](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,175 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: ￼ Represent any GraphQL API as an interactive graph.
-  * [GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) ⭐ 1,704 | 🐛 20 | 🌐 Python | 📅 2024-03-11: is a scripting engine to interact with a graphql endpoint for pentesting purposes.
+  * [GraphQL Injection](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/GraphQL%20Injection) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30
+  * [GraphQL](https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696): Common vulnerabilities & how to exploit them. [apis guru for](https://apis.guru/graphql-voyager/) [graphql](https://github.com/APIs-guru/graphql-voyager) ⭐ 8,179 | 🐛 106 | 🌐 TypeScript | 📅 2026-05-12: ￼ Represent any GraphQL API as an interactive graph.
+  * [GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) ⭐ 1,705 | 🐛 20 | 🌐 Python | 📅 2024-03-11: is a scripting engine to interact with a graphql endpoint for pentesting purposes.
   * [Queries and Mutations](https://graphql.org/learn/queries/)
   * RPC:
     * [pbtk - Reverse engineering Protobuf apps](https://github.com/marin-m/pbtk) ⭐ 1,703 | 🐛 19 | 🌐 Python | 📅 2026-11-27: A toolset for reverse engineering and fuzzing Protobuf-based apps.
@@ -1847,15 +1847,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Burp Suite
 
-* [Awesome Burp Extensions](https://github.com/snoopysecurity/awesome-burp-extensions) ⭐ 3,456 | 🐛 1 | 📅 2026-11-18: A curated list of amazingly awesome Burp Extensions
-* [InQL](https://github.com/doyensec/inql) ⭐ 1,817 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-20 [Scanner](https://blog.doyensec.com/2020/11/19/inql-scanner-v3.html): A Burp Extension for GraphQL Security Testing.
-* [BurpBounty](https://github.com/wagiro/BurpBounty) ⭐ 1,814 | 🐛 7 | 🌐 Java | 📅 2024-04-26: Burp Bounty (Scan Check Builder in BApp Store) is a extension of Burp Suite that improve an active and passiv
+* [Awesome Burp Extensions](https://github.com/snoopysecurity/awesome-burp-extensions) ⭐ 3,457 | 🐛 2 | 📅 2026-11-18: A curated list of amazingly awesome Burp Extensions
+* [InQL](https://github.com/doyensec/inql) ⭐ 1,818 | 🐛 15 | 🌐 Kotlin | 📅 2026-11-20 [Scanner](https://blog.doyensec.com/2020/11/19/inql-scanner-v3.html): A Burp Extension for GraphQL Security Testing.
+* [BurpBounty](https://github.com/wagiro/BurpBounty) ⭐ 1,815 | 🐛 7 | 🌐 Java | 📅 2024-04-26: Burp Bounty (Scan Check Builder in BApp Store) is a extension of Burp Suite that improve an active and passiv
 * [403Bypasser](https://github.com/sting8k/BurpSuite_403Bypasser) ⭐ 1,714 | 🐛 7 | 🌐 Python | 📅 2023-06-29: Burpsuite Extension to bypass 403 restricted directory
 * [403Bypasser](https://github.com/sting8k/BurpSuite_403Bypasser) ⭐ 1,714 | 🐛 7 | 🌐 Python | 📅 2023-06-29
-* [param-miner](https://github.com/PortSwigger/param-miner) ⭐ 1,469 | 🐛 27 | 🌐 Java | 📅 2026-08-13
+* [param-miner](https://github.com/PortSwigger/param-miner) ⭐ 1,470 | 🐛 27 | 🌐 Java | 📅 2026-08-13
 * [AutoRepeater](https://github.com/nccgroup/autorepeater) ⭐ 893 | 🐛 30 | 🌐 Java | 📅 2021-12-15: Automated HTTP Request Repeating With Burp Suite
 * [Java-Deserialization-Scanner](https://github.com/federicodotta/Java-Deserialization-Scanner) ⭐ 805 | 🐛 12 | 🌐 Java | 📅 2021-11-07: All-in-one plugin for Burp Suite for the detection and the exploitation of Java deserialization vulnerabilities.
-* [BurpSuiteHTTPSmuggler](https://github.com/nccgroup/BurpSuiteHTTPSmuggler/) ⭐ 746 | 🐛 1 | 🌐 Java | 📅 2019-05-04: A Burp Suite extension to help pentesters to bypass WAFs or test their effectiveness using a number of techniques
+* [BurpSuiteHTTPSmuggler](https://github.com/nccgroup/BurpSuiteHTTPSmuggler/) ⭐ 747 | 🐛 1 | 🌐 Java | 📅 2019-05-04: A Burp Suite extension to help pentesters to bypass WAFs or test their effectiveness using a number of techniques
 * [BurpExtension-WhatsApp-Decryption-CheckPoint](https://github.com/romanzaikin/BurpExtension-WhatsApp-Decryption-CheckPoint) ⭐ 646 | 🐛 10 | 🌐 Python | 📅 2019-10-21
 * [Burp Collaborator Server docker container with LetsEncrypt certificate](https://github.com/integrity-sa/burpcollaborator-docker) ⭐ 302 | 🐛 1 | 🌐 Shell | 📅 2026-04-09: This repository includes a set of scripts to install a Burp Collaborator Server in a docker environment, using a LetsEncrypt wildcard certificate. The objective is to simplify as much as possible the process of setting up and maintaining the server.
 * [Femida-xss](https://github.com/wish-i-was/femida) ⭐ 282 | 🐛 1 | 🌐 Python | 📅 2019-10-10: Automated blind-xss search for Burp Suite
@@ -1895,8 +1895,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   curl -s URL | grep -Po "(\/)((?:[a-zA-Z\-_\:\.0-9\{\}]+))(\/)*((?:[a-zA-Z\-_\:\.0-9\{\}]+))(\/)((?:[a-zA-Z\-_\/\:\.0-9\{\}]+))" | sort -u
 ```
 
-* [KeyHacks](https://github.com/streaak/keyhacks) ⭐ 6,403 | 🐛 46 | 📅 2026-08-07 is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.
-* [KingOfBugBounty Project](https://github.com/KingOfBugbounty/KingOfBugBountyTips) ⭐ 5,604 | 🐛 3 | 🌐 Python | 📅 2026-10-21: Our main goal is to share tips from some well-known bughunters. Using recon methodology, we are able to find subdomains, apis, and tokens that are already exploitable, so we can report them. We wish to influence Onelinetips and explain the commands, for the better understanding of new hunters..
+* [KeyHacks](https://github.com/streaak/keyhacks) ⭐ 6,404 | 🐛 46 | 📅 2026-08-07 is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.
+* [KingOfBugBounty Project](https://github.com/KingOfBugbounty/KingOfBugBountyTips) ⭐ 5,606 | 🐛 4 | 🌐 Python | 📅 2026-10-21: Our main goal is to share tips from some well-known bughunters. Using recon methodology, we are able to find subdomains, apis, and tokens that are already exploitable, so we can report them. We wish to influence Onelinetips and explain the commands, for the better understanding of new hunters..
 * [BugBountyScanner](https://github.com/chvancooten/BugBountyScanner) ⭐ 922 | 🐛 3 | 🌐 Shell | 📅 2025-11-19: A Bash script and Docker image for Bug Bounty reconnaissance. Intended for headless use.
 * The [Bug Bounty Reconnaissance Framework](https://github.com/honoki/bbrf-server) ⭐ 343 | 🐛 7 | 🌐 Shell | 📅 2025-07-11 (BBRF) can help you coordinate your reconnaissance workflows across multiple devices
 * [How I Might Have Hacked Any Microsoft Account](https://thezerohack.com/how-i-might-have-hacked-any-microsoft-account)
@@ -1914,32 +1914,32 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Pentesting
 
-* [Payloads All The Things](https://github.com/swisskyrepo/PayloadsAllTheThings) ⭐ 83,074 | 🐛 41 | 🌐 Python | 📅 2026-10-30: A list of useful payloads and bypasses for Web Application Security. Feel free to improve with your payloads and techniques!
-* [postwoman](https://github.com/liyasthomas/postwoman) ⭐ 81,019 | 🐛 929 | 🌐 TypeScript | 📅 2026-11-30: alien API request builder - A free, fast, and beautiful alternative to Postman.
-* [Seclists](https://github.com/danielmiessler/SecLists) ⭐ 75,053 | 🐛 13 | 🌐 PHP | 📅 2026-11-30 is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place.
-* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,053 | 🐛 13 | 🌐 PHP | 📅 2026-11-30: is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
-* [mitmproxy](https://github.com/mitmproxy/mitmproxy) ⭐ 47,265 | 🐛 574 | 🌐 Python | 📅 2026-11-23: [An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers](https://mitmproxy.org/).
-* [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest) ⭐ 27,882 | 🐛 194 | 📅 2026-07-25: A collection of awesome penetration testing resources, tools and other shiny things.
-* [RustScan](https://github.com/RustScan/RustScan) ⭐ 20,864 | 🐛 20 | 🌐 Rust | 📅 2026-11-04:  The Modern Day Port Scanner.
+* [Payloads All The Things](https://github.com/swisskyrepo/PayloadsAllTheThings) ⭐ 83,127 | 🐛 41 | 🌐 Python | 📅 2026-10-30: A list of useful payloads and bypasses for Web Application Security. Feel free to improve with your payloads and techniques!
+* [postwoman](https://github.com/liyasthomas/postwoman) ⭐ 81,030 | 🐛 931 | 🌐 TypeScript | 📅 2026-11-30: alien API request builder - A free, fast, and beautiful alternative to Postman.
+* [Seclists](https://github.com/danielmiessler/SecLists) ⭐ 75,080 | 🐛 13 | 🌐 PHP | 📅 2026-12-01 is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place.
+* [SecLists](https://github.com/danielmiessler/SecLists) ⭐ 75,080 | 🐛 13 | 🌐 PHP | 📅 2026-12-01: is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+* [mitmproxy](https://github.com/mitmproxy/mitmproxy) ⭐ 47,287 | 🐛 580 | 🌐 Python | 📅 2026-11-23: [An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers](https://mitmproxy.org/).
+* [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest) ⭐ 27,888 | 🐛 196 | 📅 2026-07-25: A collection of awesome penetration testing resources, tools and other shiny things.
+* [RustScan](https://github.com/RustScan/RustScan) ⭐ 20,871 | 🐛 28 | 🌐 Rust | 📅 2026-12-01:  The Modern Day Port Scanner.
 * [Micro8](https://github.com/Micropoor/Micro8) ⭐ 18,026 | 🐛 17 | 📅 2021-04-10: The Micro8 series is suitable for junior and intermediate security practitioners, Party B security testing, Party A security self-test, network security enthusiasts, etc., enterprise security protection and improvement, the series complies with: Free, free, shared, open source.
-* [Impacket](https://github.com/SecureAuthCorp/impacket) ⭐ 16,336 | 🐛 328 | 🌐 Python | 📅 2026-11-26: is a collection of Python classes for working with network protocols.
-* [PENTESTING-BIBLE](https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE) ⭐ 14,032 | 🐛 28 | 📅 2023-04-03: This repository was created and developed by Ammar Amer @cry\_\_pto Only. Updates to this repository will continue to arrive until the number of links reaches 10000 links & 10000 pdf files .Learn Ethical Hacking and penetration testing .hundreds of ethical hacking & penetration testing & red team & cyber security & computer science resources.
-* [HAck Tricks](https://book.hacktricks.xyz/pentesting-methodology)([Pentesting Methodology](https://github.com/carlospolop/hacktricks) ⭐ 12,863 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30): Here you will find the typical flow that you should follow when pentesting one or more machines.
-* [Nikto](https://github.com/sullo/nikto) ⭐ 10,893 | 🐛 0 | 🌐 Perl | 📅 2026-11-15: web server scanner.
+* [Impacket](https://github.com/SecureAuthCorp/impacket) ⭐ 16,343 | 🐛 326 | 🌐 Python | 📅 2026-12-01: is a collection of Python classes for working with network protocols.
+* [PENTESTING-BIBLE](https://github.com/blaCCkHatHacEEkr/PENTESTING-BIBLE) ⭐ 14,035 | 🐛 28 | 📅 2023-04-03: This repository was created and developed by Ammar Amer @cry\_\_pto Only. Updates to this repository will continue to arrive until the number of links reaches 10000 links & 10000 pdf files .Learn Ethical Hacking and penetration testing .hundreds of ethical hacking & penetration testing & red team & cyber security & computer science resources.
+* [HAck Tricks](https://book.hacktricks.xyz/pentesting-methodology)([Pentesting Methodology](https://github.com/carlospolop/hacktricks) ⭐ 12,873 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01): Here you will find the typical flow that you should follow when pentesting one or more machines.
+* [Nikto](https://github.com/sullo/nikto) ⭐ 10,895 | 🐛 0 | 🌐 Perl | 📅 2026-11-15: web server scanner.
 * [CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) ⚠️ Archived: A swiss army knife for pentesting networks
-* [fleet](https://github.com/fleetdm/fleet) ⭐ 7,288 | 🐛 4,191 | 🌐 Go | 📅 2026-11-30: The premier osquery [fleet manager](https://fleetdm.com/).
-* [Interactsh](https://github.com/projectdiscovery/interactsh) ⭐ 4,674 | 🐛 9 | 🌐 Go | 📅 2026-11-26: An OOB interaction gathering server and client library.
-* [P4wnP1 A.L.O.A.](https://github.com/RoganDawes/P4wnP1_aloa) ⭐ 4,451 | 🐛 208 | 🌐 JavaScript | 📅 2023-10-26 by MaMe82 is a framework which turns a Rapsberry Pi Zero W into a flexible, low-cost platform for pentesting, red teaming and physical engagements ... or into "A Little Offensive Appliance".
-* [IVRE](https://ivre.rocks/): Network recon framework ([github](https://github.com/cea-sec/ivre) ⭐ 4,235 | 🐛 52 | 🌐 Python | 📅 2026-11-20).
-* [EMBA](https://github.com/e-m-b-a/emba) ⭐ 3,788 | 🐛 21 | 🌐 Shell | 📅 2026-11-30: The security analyzer for embedded device firmware.
+* [fleet](https://github.com/fleetdm/fleet) ⭐ 7,292 | 🐛 4,236 | 🌐 Go | 📅 2026-12-01: The premier osquery [fleet manager](https://fleetdm.com/).
+* [Interactsh](https://github.com/projectdiscovery/interactsh) ⭐ 4,676 | 🐛 15 | 🌐 Go | 📅 2026-11-26: An OOB interaction gathering server and client library.
+* [P4wnP1 A.L.O.A.](https://github.com/RoganDawes/P4wnP1_aloa) ⭐ 4,453 | 🐛 208 | 🌐 JavaScript | 📅 2023-10-26 by MaMe82 is a framework which turns a Rapsberry Pi Zero W into a flexible, low-cost platform for pentesting, red teaming and physical engagements ... or into "A Little Offensive Appliance".
+* [IVRE](https://ivre.rocks/): Network recon framework ([github](https://github.com/cea-sec/ivre) ⭐ 4,234 | 🐛 52 | 🌐 Python | 📅 2026-11-20).
+* [EMBA](https://github.com/e-m-b-a/emba) ⭐ 3,790 | 🐛 16 | 🌐 Shell | 📅 2026-12-01: The security analyzer for embedded device firmware.
 * [IoTSecurity101](https://github.com/V33RU/IoTSecurity101) ⭐ 3,585 | 🐛 11 | 📅 2026-10-16: From IoT Pentesting to IoT Security
-* [pentest-tools](https://github.com/gwen001/pentest-tools) ⭐ 3,359 | 🐛 3 | 🌐 Python | 📅 2026-10-18: Custom pentesting tools.
+* [pentest-tools](https://github.com/gwen001/pentest-tools) ⭐ 3,362 | 🐛 3 | 🌐 Python | 📅 2026-10-18: Custom pentesting tools.
 * [OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim) ⚠️ Archived: My experiments in weaponizing Nim.
-* [Snaffler](https://github.com/SnaffCon/Snaffler) ⭐ 3,006 | 🐛 32 | 🌐 C# | 📅 2026-02-27: a tool for pentesters to help find delicious candy, by @l0ss and @Sh3r4 ( Twitter: @/mikeloss and @/sh3r4\_hax )
+* [Snaffler](https://github.com/SnaffCon/Snaffler) ⭐ 3,008 | 🐛 32 | 🌐 C# | 📅 2026-02-27: a tool for pentesters to help find delicious candy, by @l0ss and @Sh3r4 ( Twitter: @/mikeloss and @/sh3r4\_hax )
 * [Penetration Test Guide based on the OWASP + Extra](https://github.com/Voorivex/pentest-guide) ⭐ 2,854 | 🐛 2 | 📅 2022-03-23: This guid is for the penetration testers seeking for the appropriate test cases required during a penetration test project. I rearranged the OWASP Testing Guide v4 from my point of view including 9 Test Classes and each class has several Test Cases to conduct against the target. Each Test Case covers several OWASP tests which also is useful for the report document. I've also added 15 extra Tests Cases marked by the EXTRA-TEST. I hope it will be useful in both penetration test projects and bug-bounty.
   * [Insecure Direct Object References](https://github.com/Voorivex/pentest-guide/tree/master/Insecure-Direct-Object-References) ⭐ 2,854 | 🐛 2 | 📅 2022-03-23 (OTG-AUTHZ-004)
 * [trackerjacker](https://github.com/calebmadrigal/trackerjacker) ⭐ 2,747 | 🐛 17 | 🌐 Python | 📅 2026-03-22: Like nmap for mapping wifi networks you're not connected to, plus device tracking
-* [DroneSploit](https://github.com/dhondta/dronesploit) ⭐ 2,210 | 🐛 2 | 🌐 Python | 📅 2024-11-23: Drone pentesting framework console.
+* [DroneSploit](https://github.com/dhondta/dronesploit) ⭐ 2,209 | 🐛 2 | 🌐 Python | 📅 2024-11-23: Drone pentesting framework console.
 * [GitMiner](https://github.com/UnkL4b/GitMiner) ⭐ 2,146 | 🐛 13 | 🌐 Python | 📅 2025-11-05: Tool for advanced mining for content on Github
 * [pwncat](https://github.com/cytopia/pwncat) ⭐ 1,964 | 🐛 15 | 🌐 Shell | 📅 2022-09-23: netcat on steroids with Firewall, IDS/IPS evasion, bind and reverse shell, self-injecting shell and port forwarding magic - and its fully scriptable with Python (PSE)
 * [BBT](https://github.com/m4ll0k/Bug-Bounty-Toolz) ⭐ 1,917 | 🐛 7 | 🌐 Python | 📅 2024-04-05- Bug Bounty Tools
@@ -1947,12 +1947,12 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Sandmap](https://github.com/trimstray/sandmap) ⭐ 1,874 | 🐛 13 | 🌐 Shell | 📅 2024-11-19 is a tool supporting network and system reconnaissance using the massive Nmap engine.
 * [TIDoS-Framework](https://github.com/theInfectedDrake/TIDoS-Framework) ⭐ 1,871 | 🐛 15 | 🌐 Python | 📅 2026-11-29: The offensive web application penetration testing framework.
 * [SCShell](https://github.com/Mr-Un1k0d3r/SCShell) ⭐ 1,686 | 🐛 1 | 🌐 C | 📅 2023-07-10: Fileless lateral movement tool that relies on ChangeServiceConfigA to run command.
-* [Network Infrastructure Penetration Testing Tool](https://github.com/SECFORCE/sparta) ⭐ 1,669 | 🐛 22 | 🌐 Python | 📅 2021-06-02
+* [Network Infrastructure Penetration Testing Tool](https://github.com/SECFORCE/sparta) ⭐ 1,670 | 🐛 22 | 🌐 Python | 📅 2021-06-02
 * [post-exploitation](https://github.com/mubix/post-exploitation) ⭐ 1,585 | 🐛 1 | 🌐 C | 📅 2020-05-01: Post Exploitation Collection.
 * [LeakLooker](https://hackernoon.com/leaklooker-find-open-databases-in-a-second-9da4249c8472): Find Open Databases in Seconds. [github](https://github.com/woj-ciech/LeakLooker) ⚠️ Archived
 * [pentest\_compilation](https://github.com/adon90/pentest_compilation) ⭐ 1,359 | 🐛 3 | 🌐 XSLT | 📅 2022-12-22: Compilation of commands, tips and scripts that helped me throughout Vulnhub, Hackthebox, OSCP and real scenarios.
 * [Jok3r](https://github.com/koutto/jok3r) ⭐ 1,090 | 🐛 28 | 🌐 HTML | 📅 2024-06-07: Network and Web Pentest Automation Framework. [site](https://www.jok3r-framework.com/)
-* [liffy](https://github.com/mzfr/liffy/) ⭐ 1,008 | 🐛 1 | 🌐 Python | 📅 2026-05-19: Local file inclusion exploitation tool
+* [liffy](https://github.com/mzfr/liffy/) ⭐ 1,009 | 🐛 1 | 🌐 Python | 📅 2026-05-19: Local file inclusion exploitation tool
 * [Penetration Testing Cheat Sheet](https://github.com/ivan-sincek/penetration-testing-cheat-sheet) ⭐ 854 | 🐛 0 | 🌐 PHP | 📅 2026-04-29
 * [Danger-zone](https://github.com/woj-ciech/Danger-zone) ⚠️ Archived: Correlate data between domains, IPs and email addresses, present it as a graph and store everything into Elasticsearch and JSON files.
 * [DHCPwn](https://github.com/mschwager/dhcpwn) ⭐ 675 | 🐛 0 | 🌐 Python | 📅 2018-06-04: All your IPs are belong to us.
@@ -2040,7 +2040,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Reconnaissance
 
-* [subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,899 | 🐛 20 | 🌐 Go | 📅 2026-11-30 is a subdomain discovery tool that discovers valid subdomains for websites. Designed as a passive framework to be useful for bug bounties and safe for penetration testing.
+* [subfinder](https://github.com/projectdiscovery/subfinder) ⭐ 14,904 | 🐛 11 | 🌐 Go | 📅 2026-12-01 is a subdomain discovery tool that discovers valid subdomains for websites. Designed as a passive framework to be useful for bug bounties and safe for penetration testing.
 * [urlhunter](https://github.com/utkusen/urlhunter) ⭐ 1,704 | 🐛 0 | 🌐 Go | 📅 2025-01-23: a recon tool that allows searching on URLs that are exposed via shortener services
 * [degoogle](https://github.com/deepseagirl/degoogle) ⭐ 507 | 🐛 4 | 🌐 Python | 📅 2022-07-12: search Google and extract results directly. skip all the click-through links and other sketchiness.
 * [Automated Reconnaissance Pipeline](https://github.com/epi052/recon-pipeline) ⭐ 455 | 🐛 14 | 🌐 Python | 📅 2023-02-13: An automated target reconnaissance pipeline.
@@ -2050,19 +2050,19 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Enumeration
 
-* [Sublist3r](https://github.com/aboul3la/Sublist3r) ⭐ 11,102 | 🐛 254 | 🌐 Python | 📅 2024-08-02: Fast subdomains enumeration tool for penetration testers
-* [feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,210 | 🐛 29 | 🌐 Rust | 📅 2026-11-12: A fast, simple, recursive content discovery tool written in Rust.
-* [LinEnum](https://github.com/rebootuser/LinEnum) ⭐ 8,110 | 🐛 27 | 🌐 Shell | 📅 2023-09-06: Scripted Local Linux Enumeration & Privilege Escalation Checks
+* [Sublist3r](https://github.com/aboul3la/Sublist3r) ⭐ 11,106 | 🐛 254 | 🌐 Python | 📅 2024-08-02: Fast subdomains enumeration tool for penetration testers
+* [feroxbuster](https://github.com/epi052/feroxbuster) ⭐ 8,214 | 🐛 29 | 🌐 Rust | 📅 2026-11-12: A fast, simple, recursive content discovery tool written in Rust.
+* [LinEnum](https://github.com/rebootuser/LinEnum) ⭐ 8,113 | 🐛 27 | 🌐 Shell | 📅 2023-09-06: Scripted Local Linux Enumeration & Privilege Escalation Checks
 * [Social Mapper](https://www.kitploit.com/2018/08/social-mapper-social-media-enumeration.html) - A Social Media Enumeration & Correlation Tool. [github repo](https://github.com/SpiderLabs/social_mapper) ⭐ 4,105 | 🐛 48 | 🌐 Python | 📅 2022-02-25
 * [social\_mapper](https://github.com/SpiderLabs/social_mapper) ⭐ 4,105 | 🐛 48 | 🌐 Python | 📅 2022-02-25: A Social Media Enumeration & Correlation Tool by Jacob Wilkin(Greenwolf)
-* [linux-smart-enumeration](https://github.com/diego-treitos/linux-smart-enumeration) ⭐ 4,016 | 🐛 3 | 🌐 Shell | 📅 2026-05-03: Linux enumeration tool for pentesting and CTFs with verbosity levels
-* [discover](https://github.com/leebaird/discover) ⭐ 3,958 | 🐛 1 | 🌐 Shell | 📅 2026-11-22 - Custom bash scripts used to automate various penetration testing tasks including recon, scanning, parsing, and creating malicious payloads and listeners with Metasploit.
-* [assetfinder](https://github.com/tomnomnom/assetfinder) ⭐ 3,723 | 🐛 43 | 🌐 Go | 📅 2024-06-07: Find domains and subdomains related to a given domain.
-* [CTFR](https://github.com/UnaPibaGeek/ctfr) ⭐ 2,139 | 🐛 23 | 🌐 Python | 📅 2024-01-02 does not use neither dictionary attack nor brute-force, it just abuses of Certificate Transparency logs.
-* [LEGION](https://github.com/carlospolop/legion) ⭐ 1,038 | 🐛 4 | 🌐 Python | 📅 2026-10-22 - Automatic Enumeration Tool
-* [subscraper](https://github.com/m8r0wn/subscraper) ⭐ 982 | 🐛 0 | 🌐 Python | 📅 2024-06-19: External pentest tool that performs subdomain enumeration through various techniques. In addition, SubScraper will provide information such as HTTP & DNS lookups to aid in potential next steps.
+* [linux-smart-enumeration](https://github.com/diego-treitos/linux-smart-enumeration) ⭐ 4,017 | 🐛 3 | 🌐 Shell | 📅 2026-05-03: Linux enumeration tool for pentesting and CTFs with verbosity levels
+* [discover](https://github.com/leebaird/discover) ⭐ 3,959 | 🐛 1 | 🌐 Shell | 📅 2026-11-22 - Custom bash scripts used to automate various penetration testing tasks including recon, scanning, parsing, and creating malicious payloads and listeners with Metasploit.
+* [assetfinder](https://github.com/tomnomnom/assetfinder) ⭐ 3,726 | 🐛 43 | 🌐 Go | 📅 2024-06-07: Find domains and subdomains related to a given domain.
+* [CTFR](https://github.com/UnaPibaGeek/ctfr) ⭐ 2,140 | 🐛 23 | 🌐 Python | 📅 2024-01-02 does not use neither dictionary attack nor brute-force, it just abuses of Certificate Transparency logs.
+* [LEGION](https://github.com/carlospolop/legion) ⭐ 1,037 | 🐛 4 | 🌐 Python | 📅 2026-10-22 - Automatic Enumeration Tool
+* [subscraper](https://github.com/m8r0wn/subscraper) ⭐ 983 | 🐛 0 | 🌐 Python | 📅 2024-06-19: External pentest tool that performs subdomain enumeration through various techniques. In addition, SubScraper will provide information such as HTTP & DNS lookups to aid in potential next steps.
 * [Skanuvaty](https://github.com/Esc4iCEscEsc/skanuvaty) ⭐ 935 | 🐛 11 | 🌐 Rust | 📅 2022-03-18: Dangerously fast DNS/network/port scanner.
-* [Virtual host scanner](https://github.com/jobertabma/virtual-host-discovery) ⭐ 699 | 🐛 3 | 🌐 Ruby | 📅 2017-12-28: A script to enumerate virtual hosts on a server.
+* [Virtual host scanner](https://github.com/jobertabma/virtual-host-discovery) ⭐ 699 | 🐛 4 | 🌐 Ruby | 📅 2017-12-28: A script to enumerate virtual hosts on a server.
 * [Ghost Eye](https://github.com/BullsEye0/ghost_eye) ⭐ 674 | 🐛 2 | 🌐 Python | 📅 2026-11-01 Informationgathering Footprinting Scanner and Recon Tool Release. Ghost Eye is an Information Gathering Tool I made in python 3. To run Ghost Eye, it only needs a domain or ip. Ghost Eye can work with any Linux distros if they support Python 3. Author: Jolanda de Koff
 * [The art of subdomain enumeration](https://github.com/appsecco/the-art-of-subdomain-enumeration) ⭐ 666 | 🐛 3 | 🌐 Python | 📅 2019-01-30: This repository contains all the supplement material for the book "The art of sub-domain enumeration".
 * [grab\_beacon\_config](https://github.com/whickey-r7/grab_beacon_config) ⭐ 448 | 🐛 2 | 🌐 Lua | 📅 2021-08-04: nmap strip to get beacon info.
@@ -2079,8 +2079,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * Wordlists:
   * [Collection of some common wordlists such as RDP password, user name list, ssh password wordlist for brute force. IP Cameras Default Passwords.](https://github.com/jeanphorn/wordlist) ⭐ 1,849 | 🐛 2 | 🌐 Python | 📅 2026-04-28
   * [Assetnote Wordlists](https://wordlists.assetnote.io/): When performing security testing against an asset, it is vital to have [high quality wordlists](https://github.com/assetnote/wordlists) ⭐ 1,754 | 🐛 4 | 🌐 CSS | 📅 2026-02-27 for content and subdomain discovery.
-  * [Duplicut](https://github.com/nil0x42/duplicut) ⭐ 984 | 🐛 7 | 🌐 C++ | 📅 2026-11-10: Remove duplicates from MASSIVE wordlist, without sorting it (for dictionary-based password cracking)
-  * [Elpscrk](https://github.com/D4Vinci/elpscrk) ⭐ 976 | 🐛 2 | 🌐 Python | 📅 2024-10-14: An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in Mr.Robot series S01E01).
+  * [Duplicut](https://github.com/nil0x42/duplicut) ⭐ 984 | 🐛 8 | 🌐 C++ | 📅 2026-12-01: Remove duplicates from MASSIVE wordlist, without sorting it (for dictionary-based password cracking)
+  * [Elpscrk](https://github.com/D4Vinci/elpscrk) ⭐ 975 | 🐛 2 | 🌐 Python | 📅 2024-10-14: An Intelligent wordlist generator based on user profiling, permutations, and statistics. (Named after the same tool in Mr.Robot series S01E01).
   * [Weakpass](https://weakpass.com/wordlist) rule-based online generator to create a wordlist based on a set of words entered by the user. [Kraker](https://github.com/zzzteph/kraker) ⚠️ Archived is a distributed password brute-force system that focused on easy use.
   * [hackerone\_wordlist](https://github.com/xyele/hackerone_wordlist) ⭐ 1 | 🐛 0 | 📅 2023-11-14: The wordlists that have been compiled using disclosed reports at HackerOne bug bounty platform
   * [paths wordlists](https://gist.github.com/caioluders/e110a5b97d30908475a3f3c176b344e4)
@@ -2094,11 +2094,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Reporting
 
-* [A List of Post-mortems!](https://github.com/danluu/post-mortems) ⭐ 12,768 | 🐛 11 | 📅 2026-08-31: A collection of postmortems. Sorry for the delay in merging PRs!
-* [public-pentesting-reports](https://github.com/juliocesarfort/public-pentesting-reports) ⭐ 9,839 | 🐛 16 | 🌐 HTML | 📅 2026-06-07.
+* [A List of Post-mortems!](https://github.com/danluu/post-mortems) ⭐ 12,777 | 🐛 12 | 📅 2026-08-31: A collection of postmortems. Sorry for the delay in merging PRs!
+* [public-pentesting-reports](https://github.com/juliocesarfort/public-pentesting-reports) ⭐ 9,840 | 🐛 16 | 🌐 HTML | 📅 2026-06-07.
   Curated list of public penetration test reports released by several consulting firms and academic security groups
 * [Offensive Security Exam Report Template in Markdown](https://github.com/noraj/OSCP-Exam-Report-Template-Markdown) ⭐ 4,235 | 🐛 2 | 🌐 Ruby | 📅 2026-08-12: Markdown Templates for Offensive Security OSCP, OSWE, OSCE, OSEE, OSWP exam report.
-* [PwnDoc](https://pwndoc.github.io/pwndoc/): [PwnDoc](https://github.com/pwndoc/pwndoc) ⭐ 2,939 | 🐛 107 | 🌐 JavaScript | 📅 2026-11-16 is a pentest reporting application making it simple and easy to write your findings and generate a customizable Docx report.
+* [PwnDoc](https://pwndoc.github.io/pwndoc/): [PwnDoc](https://github.com/pwndoc/pwndoc) ⭐ 2,938 | 🐛 108 | 🌐 JavaScript | 📅 2026-12-01 is a pentest reporting application making it simple and easy to write your findings and generate a customizable Docx report.
 * [report-ng](https://github.com/hvqzao/report-ng) ⭐ 68 | 🐛 0 | 🌐 Python | 📅 2024-02-09: Generate MS Word template-based reports with HP WebInspect / Burp Suite Pro input, own custom data and knowledge base.
 * [PandocPentestReport](https://github.com/herrfeder/PandocPentestReport) ⭐ 12 | 🐛 0 | 🌐 TeX | 📅 2019-08-25: This repository shows my effort to create a pandoc based pentest report template.
 * [Technical Report template](https://github.com/OR-Bologna/tech-report-template) ⚠️ Archived: LaTeX template for technical reports
@@ -2107,19 +2107,19 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Red Team
 
-* [Sn1per](https://github.com/1N3/Sn1per) ⭐ 11,593 | 🐛 9 | 🌐 Shell | 📅 2026-11-23: Automated pentest framework for offensive security experts
-* [Red-Teaming-Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,918 | 🐛 14 | 📅 2026-05-07: A collection of open source and commercial tools that aid in red team operations.
-* [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) ⭐ 10,602 | 🐛 4 | 📅 2026-04-18: Tools and Techniques for Red Team / Penetration Testing.
-* [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,166 | 🐛 18 | 📅 2023-12-28
-* [caldera](https://github.com/mitre/caldera) ⭐ 7,584 | 🐛 54 | 🌐 Python | 📅 2026-11-23: Automated Adversary Emulation.
-* [Mythic](https://github.com/its-a-feature/Mythic) ⭐ 4,955 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-29: A collaborative, multi-platform, red teaming framework.
-* [Wiki to collect Red Team infrastructure hardening resources](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki) ⭐ 4,563 | 🐛 0 | 📅 2025-10-01.
-* [Red Team's SIEM](https://github.com/outflanknl/RedELK) ⭐ 2,694 | 🐛 12 | 🌐 Python | 📅 2026-11-16: easy deployable tool for Red Teams used for tracking and alarming about Blue Team activities as well as better usability in long term operations.
+* [Sn1per](https://github.com/1N3/Sn1per) ⭐ 11,601 | 🐛 9 | 🌐 Shell | 📅 2026-11-23: Automated pentest framework for offensive security experts
+* [Red-Teaming-Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) ⭐ 10,923 | 🐛 15 | 📅 2026-05-07: A collection of open source and commercial tools that aid in red team operations.
+* [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools) ⭐ 10,659 | 🐛 4 | 📅 2026-04-18: Tools and Techniques for Red Team / Penetration Testing.
+* [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming) ⭐ 8,169 | 🐛 18 | 📅 2023-12-28
+* [caldera](https://github.com/mitre/caldera) ⭐ 7,596 | 🐛 59 | 🌐 Python | 📅 2026-12-01: Automated Adversary Emulation.
+* [Mythic](https://github.com/its-a-feature/Mythic) ⭐ 4,959 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-29: A collaborative, multi-platform, red teaming framework.
+* [Wiki to collect Red Team infrastructure hardening resources](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki) ⭐ 4,564 | 🐛 0 | 📅 2025-10-01.
+* [Red Team's SIEM](https://github.com/outflanknl/RedELK) ⭐ 2,693 | 🐛 12 | 🌐 Python | 📅 2026-11-16: easy deployable tool for Red Teams used for tracking and alarming about Blue Team activities as well as better usability in long term operations.
 * [FireEye Red Team Tool Countermeasures](https://github.com/fireeye/red_team_tool_countermeasures) ⚠️ Archived and [Mandiant SunBurst Countermeasures](https://github.com/fireeye/sunburst_countermeasures) ⚠️ Archived.
 * [wifipumpkin3](https://github.com/P0cL4bs/wifipumpkin3) ⭐ 2,542 | 🐛 3 | 🌐 Python | 📅 2024-01-09: Powerful framework for rogue access point attack.
 * [Self-hosting Your Red Team Payloads](https://breakdev.org/pwndrop/): [pwndrop](https://github.com/kgretzky/pwndrop) ⭐ 2,293 | 🐛 45 | 🌐 JavaScript | 📅 2023-02-25: Self-deployable file hosting service for red teamers, allowing to easily upload and share payloads over HTTP and WebDAV.
 * [The-Hacker-Playbook-3-Translation](https://github.com/Snowming04/The-Hacker-Playbook-3-Translation) ⭐ 2,280 | 🐛 15 | 📅 2020-03-15: 对 The Hacker Playbook 3 的翻译。
-* [FIN6 Adversary Emulation](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/master/fin6) ⭐ 2,197 | 🐛 42 | 🌐 C | 📅 2025-05-28
+* [FIN6 Adversary Emulation](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/master/fin6) ⭐ 2,198 | 🐛 42 | 🌐 C | 📅 2025-05-28
 * [VECTR](https://github.com/SecurityRiskAdvisors/VECTR) ⭐ 1,642 | 🐛 61 | 📅 2026-08-14 is a tool that facilitates tracking of your red and blue team testing activities to measure detection and prevention capabilities across different attack scenarios.
 * [Mortar Loader](https://github.com/0xsp-SRD/mortar) ⭐ 1,516 | 🐛 0 | 🌐 Pascal | 📅 2023-12-21: evasion technique to defeat and divert detection and prevention of security products (AV/EDR/XDR).
 * [demiguise](https://github.com/nccgroup/demiguise) ⭐ 1,433 | 🐛 11 | 🌐 Python | 📅 2022-11-09: HTA encryption tool for RedTeams
@@ -2156,9 +2156,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Command & Control (C2)
 
-* [Silver](https://github.com/BishopFox/sliver) ⭐ 12,461 | 🐛 234 | 🌐 Go | 📅 2026-11-30: Implant framework
-* [Covenant](https://github.com/cobbr/Covenant) ⭐ 4,759 | 🐛 90 | 🌐 C# | 📅 2024-07-18: Covenant is a collaborative .NET C2 framework for red teamers.
-* [PoshC2](https://github.com/nettitude/PoshC2) ⭐ 2,147 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26: is a proxy aware C2 framework used to aid penetration testers with red teaming, post-exploitation and lateral movement. [Native macOS Implants](https://labs.nettitude.com/blog/poshc2-introducing-native-macos-implants/)
+* [Silver](https://github.com/BishopFox/sliver) ⭐ 12,474 | 🐛 234 | 🌐 Go | 📅 2026-12-01: Implant framework
+* [Covenant](https://github.com/cobbr/Covenant) ⭐ 4,761 | 🐛 90 | 🌐 C# | 📅 2024-07-18: Covenant is a collaborative .NET C2 framework for red teamers.
+* [PoshC2](https://github.com/nettitude/PoshC2) ⭐ 2,149 | 🐛 26 | 🌐 PowerShell | 📅 2026-11-26: is a proxy aware C2 framework used to aid penetration testers with red teaming, post-exploitation and lateral movement. [Native macOS Implants](https://labs.nettitude.com/blog/poshc2-introducing-native-macos-implants/)
 * [ToRat](https://github.com/lu4p/ToRat) ⚠️ Archived: is a Remote Administation tool written in Go using Tor as a transport mechanism and RPC for communication.
 * [Octopus](https://github.com/mhaskar/Octopus) ⭐ 767 | 🐛 12 | 🌐 Python | 📅 2021-07-06: Open source pre-operation C2 server based on python and powershell
 * [link](https://github.com/postrequest/link) ⭐ 578 | 🐛 4 | 🌐 Rust | 📅 2021-08-18: is a command and control framework written in rust.
@@ -2181,16 +2181,16 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 ### Frameworks
 
 * [Inject code into running Python processes](https://github.com/lmacken/pyrasite) ⭐ 2,872 | 🐛 0 | 🌐 Python | 📅 2026-11-18
-* [AIL-framework](https://github.com/CIRCL/AIL-framework) ⭐ 1,386 | 🐛 107 | 🌐 HTML | 📅 2026-11-30: AIL framework - [Analysis Information Leak framework](https://github.com/ail-project/ail-framework) ⭐ 1,069 | 🐛 133 | 🌐 HTML | 📅 2026-11-30:
+* [AIL-framework](https://github.com/CIRCL/AIL-framework) ⭐ 1,386 | 🐛 107 | 🌐 HTML | 📅 2026-12-01: AIL framework - [Analysis Information Leak framework](https://github.com/ail-project/ail-framework) ⭐ 1,069 | 🐛 133 | 🌐 HTML | 📅 2026-12-01:
 * [malspider](https://github.com/ciscocsirt/malspider) ⭐ 417 | 🐛 20 | 🌐 Python | 📅 2022-11-04: Malspider is a web spidering framework that detects characteristics of web compromises.
 
 ### Exfiltration
 
-* [gitleaks](https://github.com/zricethezav/gitleaks) ⭐ 31,442 | 🐛 569 | 🌐 Go | 📅 2026-11-25: Searches full repo history for secrets and keys
-* [awesome-python-login-model](https://github.com/CriseLYJ/awesome-python-login-model) ⭐ 16,220 | 🐛 79 | 🌐 Python | 📅 2022-07-26: login access for webscrapping.
-* [whois | GTFOBins](https://gtfobins.github.io/gtfobins/whois/): hangs waiting for the remote peer to close the socket. [github](https://github.com/GTFOBins/GTFOBins.github.io) ⭐ 13,924 | 🐛 39 | 🌐 YAML | 📅 2026-05-27, GTFOBins is a curated list of Unix binaries that can be used to bypass local security restrictions in misconfigured systems.
-* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,438 | 🐛 63 | 🌐 Python | 📅 2026-10-17: Incredibly fast crawler which extracts urls, emails, files, website accounts and much more.
-* [Living Off The Land Binaries and Scripts (and also Libraries)](https://lolbas-project.github.io/#) - [github](https://github.com/LOLBAS-Project/LOLBAS) ⭐ 8,969 | 🐛 37 | 🌐 XSLT | 📅 2026-11-17
+* [gitleaks](https://github.com/zricethezav/gitleaks) ⭐ 31,476 | 🐛 569 | 🌐 Go | 📅 2026-11-25: Searches full repo history for secrets and keys
+* [awesome-python-login-model](https://github.com/CriseLYJ/awesome-python-login-model) ⭐ 16,221 | 🐛 79 | 🌐 Python | 📅 2022-07-26: login access for webscrapping.
+* [whois | GTFOBins](https://gtfobins.github.io/gtfobins/whois/): hangs waiting for the remote peer to close the socket. [github](https://github.com/GTFOBins/GTFOBins.github.io) ⭐ 13,927 | 🐛 39 | 🌐 YAML | 📅 2026-05-27, GTFOBins is a curated list of Unix binaries that can be used to bypass local security restrictions in misconfigured systems.
+* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,446 | 🐛 63 | 🌐 Python | 📅 2026-10-17: Incredibly fast crawler which extracts urls, emails, files, website accounts and much more.
+* [Living Off The Land Binaries and Scripts (and also Libraries)](https://lolbas-project.github.io/#) - [github](https://github.com/LOLBAS-Project/LOLBAS) ⭐ 8,971 | 🐛 38 | 🌐 XSLT | 📅 2026-11-17
 * [hakrawler](https://github.com/hakluke/hakrawler) ⭐ 5,173 | 🐛 9 | 🌐 Go | 📅 2026-08-05: Simple, fast web crawler designed for easy, quick discovery of endpoints and assets within a web application. [A Fast Web Crawler for Hackers](https://medium.com/@hakluke/introducing-hakrawler-a-fast-web-crawler-for-hackers-ff799955f134)
 * [Twitter Scraper](https://github.com/kennethreitz/twitter-scraper) ⚠️ Archived
 * [Awesome Asset Discovery](https://github.com/redhuntlabs/Awesome-Asset-Discovery) ⭐ 2,914 | 🐛 23 | 📅 2025-01-22: List of Awesome Asset Discovery Resources
@@ -2242,11 +2242,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Phishing
 
-* [evilginx2](https://github.com/kgretzky/evilginx2) ⭐ 16,012 | 🐛 267 | 🌐 Go | 📅 2026-06-10: Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication.
-* [gophish](https://github.com/gophish/gophish) ⭐ 14,467 | 🐛 761 | 🌐 Go | 📅 2024-09-23: [Open-Source Phishing Toolkit](https://getgophish.com/)
-* [..Modlishka..](https://github.com/drk1wi/Modlishka) ⭐ 5,456 | 🐛 3 | 🌐 Go | 📅 2026-08-14: Modlishka is a flexible and powerful reverse proxy, that will take your phishing campaigns to the next level (with minimal effort required from your side).
+* [evilginx2](https://github.com/kgretzky/evilginx2) ⭐ 16,020 | 🐛 267 | 🌐 Go | 📅 2026-06-10: Standalone man-in-the-middle attack framework used for phishing login credentials along with session cookies, allowing for the bypass of 2-factor authentication.
+* [gophish](https://github.com/gophish/gophish) ⭐ 14,471 | 🐛 761 | 🌐 Go | 📅 2024-09-23: [Open-Source Phishing Toolkit](https://getgophish.com/)
+* [..Modlishka..](https://github.com/drk1wi/Modlishka) ⭐ 5,457 | 🐛 3 | 🌐 Go | 📅 2026-08-14: Modlishka is a flexible and powerful reverse proxy, that will take your phishing campaigns to the next level (with minimal effort required from your side).
 * [King Phisher](https://github.com/rsmusllp/king-phisher) ⭐ 2,622 | 🐛 2 | 🌐 Python | 📅 2026-08-04: Phishing Campaign Toolkit
-* [ThePhish](https://github.com/emalderson/ThePhish) ⭐ 1,388 | 🐛 14 | 🌐 Python | 📅 2024-08-01: an automated phishing email analysis tool
+* [ThePhish](https://github.com/emalderson/ThePhish) ⭐ 1,389 | 🐛 14 | 🌐 Python | 📅 2024-08-01: an automated phishing email analysis tool
 * [Compromising operating systems through fake software updates](https://medium.com/purple-team/compromising-operating-systems-through-fake-software-updates-3cc4b40a0936). Using: [evilgrade](https://github.com/infobyte/evilgrade) ⭐ 1,331 | 🐛 11 | 🌐 Perl | 📅 2026-11-19 is a modular framework that allows the user to take advantage of poor upgrade implementations by injecting fake updates.
 * [phishing-frenzy](https://github.com/pentestgeek/phishing-frenzy) ⭐ 902 | 🐛 50 | 🌐 PHP | 📅 2023-11-07: Ruby on Rails Phishing Framework.
 * [Phishing on Twitter](https://github.com/omergunal/PoT) ⭐ 255 | 🐛 2 | 🌐 Python | 📅 2018-06-21
@@ -2263,7 +2263,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Social Engineering
 
-* [The Social-Engineer Toolkit (SET)](https://github.com/trustedsec/social-engineer-toolkit) ⭐ 15,531 | 🐛 27 | 🌐 Python | 📅 2026-06-04: repository from TrustedSec - All new versions of SET will be deployed here.
+* [The Social-Engineer Toolkit (SET)](https://github.com/trustedsec/social-engineer-toolkit) ⭐ 15,537 | 🐛 27 | 🌐 Python | 📅 2026-06-04: repository from TrustedSec - All new versions of SET will be deployed here.
 * [Cartero](https://github.com/Section9Labs/Cartero/) ⭐ 176 | 🐛 3 | 🌐 Go | 📅 2026-03-08: Social Engineering Framework
 * [The Basics of Social Engineering](https://www.youtube.com/watch?v=tCRT3QFzwm8\&feature=youtu.be) by Chris Pritchard on DEF CON 27. Books suggested:
   * [Never Split Difference](https://www.thriftbooks.com/w/killer-deals_chris-voss_tahl-raz/10231806/) - Chris Voss
@@ -2276,8 +2276,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Operating Systems
 
-* [UPX](https://upx.github.io/) is a free, portable, extendable, high-performance executable packer for several executable formats. [repo](https://github.com/upx/upx) ⭐ 18,042 | 🐛 17 | 🌐 C++ | 📅 2026-11-26
-* [magic-trace](https://github.com/janestreet/magic-trace) ⭐ 6,464 | 🐛 78 | 🌐 OCaml | 📅 2026-10-19:  collects and displays high-resolution traces of what a process is doing.
+* [UPX](https://upx.github.io/) is a free, portable, extendable, high-performance executable packer for several executable formats. [repo](https://github.com/upx/upx) ⭐ 18,050 | 🐛 17 | 🌐 C++ | 📅 2026-11-26
+* [magic-trace](https://github.com/janestreet/magic-trace) ⭐ 6,467 | 🐛 78 | 🌐 OCaml | 📅 2026-10-19:  collects and displays high-resolution traces of what a process is doing.
 * [routeros](https://github.com/tenable/routeros) ⚠️ Archived: RouterOS Bug Hunt Materials Presented at Derbycon 2018
 * [shellz](https://github.com/evilsocket/shellz) ⭐ 618 | 🐛 6 | 🌐 Go | 📅 2024-07-13: is a small utility to track and control your ssh, telnet, web and custom shells.
 * [Skadi](https://github.com/orlikoski/Skadi) ⭐ 521 | 🐛 5 | 🌐 Shell | 📅 2022-10-21: Collect, Process, and Hunt with host based data from MacOS, Windows, and Linux.
@@ -2292,46 +2292,46 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Windows
 
-* [MSconsole](https://github.com/microsoft/console) ⭐ 105,565 | 🐛 1,803 | 🌐 C++ | 📅 2026-11-28: Windows Console Tools
-* [ProcessHacker](https://github.com/processhacker/processhacker) ⭐ 16,618 | 🐛 316 | 🌐 C | 📅 2026-11-27: The Minimalistic x86/x64 API Hooking Library for Windows
-* [Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples) ⭐ 7,943 | 🐛 134 | 🌐 C | 📅 2026-11-18: This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driver Kit (WDK). It contains both Universal Windows Driver and desktop-only driver samples.
-* [hUACME](https://github.com/hfiref0x/UACME/) ⭐ 7,895 | 🐛 1 | 🌐 C | 📅 2026-07-24: Defeating Windows User Account Control
+* [MSconsole](https://github.com/microsoft/console) ⭐ 105,574 | 🐛 1,795 | 🌐 C++ | 📅 2026-12-01: Windows Console Tools
+* [ProcessHacker](https://github.com/processhacker/processhacker) ⭐ 16,630 | 🐛 319 | 🌐 C | 📅 2026-11-30: The Minimalistic x86/x64 API Hooking Library for Windows
+* [Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples) ⭐ 7,945 | 🐛 134 | 🌐 C | 📅 2026-11-18: This repo contains driver samples prepared for use with Microsoft Visual Studio and the Windows Driver Kit (WDK). It contains both Universal Windows Driver and desktop-only driver samples.
+* [hUACME](https://github.com/hfiref0x/UACME/) ⭐ 7,897 | 🐛 1 | 🌐 C | 📅 2026-07-24: Defeating Windows User Account Control
 * [Analyzing obfuscated powershell with shellcode](https://blog.stillztech.com/2018/06/analyzing-obfuscated-powershell-with.html), [Empire is a PowerShell and Python post-exploitation agent.](https://github.com/EmpireProject/Empire) ⚠️ Archived. [OVERVIEW OF EMPIRE 3.4 FEATURES](https://www.bc-security.org/post/overview-of-empire-3-4-features/)
-* [Detours](https://github.com/Microsoft/Detours) ⭐ 6,435 | 🐛 97 | 🌐 C++ | 📅 2026-10-14: Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
-* [MinHook](https://github.com/TsudaKageyu/minhook) ⭐ 6,150 | 🐛 52 | 🌐 C | 📅 2026-11-30: The Minimalistic x86/x64 API Hooking Library for Windows.
-* [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) ⭐ 5,745 | 🐛 81 | 📅 2024-07-03: Sysmon configuration file template with default high-quality event tracing.
-* [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) ⭐ 5,745 | 🐛 81 | 📅 2024-07-03: A Sysmon configuration file for everybody to fork
-* [Evil-WinRM](https://github.com/Hackplayers/evil-winrm) ⭐ 5,614 | 🐛 0 | 🌐 Ruby | 📅 2026-10-16: The ultimate WinRM shell for hacking/pentesting
-* [DetectionLab](https://github.com/clong/DetectionLab) ⭐ 5,082 | 🐛 42 | 🌐 HTML | 📅 2024-07-06: Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices. Post [here](https://medium.com/@clong/introducing-detection-lab-61db34bed6ae)
-* [pe-sieve](https://github.com/hasherezade/pe-sieve) ⭐ 3,961 | 🐛 8 | 🌐 C++ | 📅 2026-11-08: Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellcodes, hooks, in-memory patches).
+* [Detours](https://github.com/Microsoft/Detours) ⭐ 6,436 | 🐛 94 | 🌐 C++ | 📅 2026-12-01: Detours is a software package for monitoring and instrumenting API calls on Windows. It is distributed in source code form.
+* [MinHook](https://github.com/TsudaKageyu/minhook) ⭐ 6,151 | 🐛 52 | 🌐 C | 📅 2026-11-30: The Minimalistic x86/x64 API Hooking Library for Windows.
+* [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) ⭐ 5,747 | 🐛 81 | 📅 2024-07-03: Sysmon configuration file template with default high-quality event tracing.
+* [sysmon-config](https://github.com/SwiftOnSecurity/sysmon-config) ⭐ 5,747 | 🐛 81 | 📅 2024-07-03: A Sysmon configuration file for everybody to fork
+* [Evil-WinRM](https://github.com/Hackplayers/evil-winrm) ⭐ 5,616 | 🐛 0 | 🌐 Ruby | 📅 2026-10-16: The ultimate WinRM shell for hacking/pentesting
+* [DetectionLab](https://github.com/clong/DetectionLab) ⭐ 5,081 | 🐛 42 | 🌐 HTML | 📅 2024-07-06: Vagrant & Packer scripts to build a lab environment complete with security tooling and logging best practices. Post [here](https://medium.com/@clong/introducing-detection-lab-61db34bed6ae)
+* [pe-sieve](https://github.com/hasherezade/pe-sieve) ⭐ 3,964 | 🐛 8 | 🌐 C++ | 📅 2026-11-08: Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellcodes, hooks, in-memory patches).
 * [Inveigh](https://github.com/Kevin-Robertson/Inveigh) ⭐ 3,070 | 🐛 20 | 🌐 C# | 📅 2025-11-19: Windows PowerShell ADIDNS/LLMNR/mDNS/NBNS spoofer/man-in-the-middle tool. [announcement](https://blog.netspi.com/inveigh-whats-new-in-version-1-4/)
-* [Fibratus](https://github.com/rabbitstack/fibratus) ⭐ 2,572 | 🐛 47 | 🌐 Go | 📅 2026-11-29: A modern tool for the Windows kernel exploration and observability.
-* [fibratus](https://github.com/rabbitstack/fibratus) ⭐ 2,572 | 🐛 47 | 🌐 Go | 📅 2026-11-29: A modern tool for the Windows kernel exploration and tracing.
-* [A process scanner detecting and dumping hollowed PE modules.](https://github.com/hasherezade/hollows_hunter) ⭐ 2,447 | 🐛 2 | 🌐 C | 📅 2026-11-08
-* [windows kernel security development](https://github.com/ExpLife0011/awesome-windows-kernel-security-development) ⭐ 2,073 | 🐛 2 | 📅 2022-09-06
-* [awesome-windows-kernel-security-development](https://github.com/ExpLife0011/awesome-windows-kernel-security-development) ⭐ 2,073 | 🐛 2 | 📅 2022-09-06: windows kernel security development.
+* [Fibratus](https://github.com/rabbitstack/fibratus) ⭐ 2,572 | 🐛 46 | 🌐 Go | 📅 2026-12-01: A modern tool for the Windows kernel exploration and observability.
+* [fibratus](https://github.com/rabbitstack/fibratus) ⭐ 2,572 | 🐛 46 | 🌐 Go | 📅 2026-12-01: A modern tool for the Windows kernel exploration and tracing.
+* [A process scanner detecting and dumping hollowed PE modules.](https://github.com/hasherezade/hollows_hunter) ⭐ 2,449 | 🐛 2 | 🌐 C | 📅 2026-11-08
+* [windows kernel security development](https://github.com/ExpLife0011/awesome-windows-kernel-security-development) ⭐ 2,071 | 🐛 2 | 📅 2022-09-06
+* [awesome-windows-kernel-security-development](https://github.com/ExpLife0011/awesome-windows-kernel-security-development) ⭐ 2,071 | 🐛 2 | 📅 2022-09-06: windows kernel security development.
 * [Awesome Windows Domain Hardening](https://github.com/PaulSec/awesome-windows-domain-hardening) ⭐ 1,807 | 🐛 1 | 📅 2020-01-07: A curated list of awesome Security Hardening techniques for Windows.
 * [rdpy](https://github.com/citronneur/rdpy) ⭐ 1,734 | 🐛 78 | 🌐 Python | 📅 2021-06-28: Remote Desktop Protocol in Twisted Python
-* [internal-monologue](https://github.com/eladshamir/Internal-Monologue) ⭐ 1,697 | 🐛 1 | 🌐 C# | 📅 2018-10-11: Internal Monologue Attack: Retrieving NTLM Hashes without Touching LSASS
+* [internal-monologue](https://github.com/eladshamir/Internal-Monologue) ⭐ 1,698 | 🐛 1 | 🌐 C# | 📅 2018-10-11: Internal Monologue Attack: Retrieving NTLM Hashes without Touching LSASS
 * [SysmonTools](https://github.com/nshalabi/SysmonTools) ⭐ 1,677 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-04: Utilities for Sysmon
 * [Awesome Advanced Windows Exploitation References](https://github.com/yeyintminthuhtut/Awesome-Advanced-Windows-Exploitation-References) ⭐ 1,576 | 🐛 2 | 📅 2022-01-13
 * [powerlessshell](https://github.com/Mr-Un1k0d3r/PowerLessShell) ⭐ 1,564 | 🐛 2 | 🌐 Python | 📅 2026-04-09: Run PowerShell command without invoking powershell.exe.
 * [OffensiveCSharp](https://github.com/matterpreter/OffensiveCSharp) ⭐ 1,474 | 🐛 9 | 🌐 C# | 📅 2023-02-06: Collection of Offensive C# Tooling.
+* [Scylla](https://github.com/NtQuery/Scylla) ⭐ 1,468 | 🐛 23 | 🌐 C++ | 📅 2023-04-05: Imports Reconstructor
 * [Windows AllTools](https://github.com/zodiacon/AllTools) ⭐ 1,468 | 🐛 4 | 📅 2026-10-08: All reasonably stable tools
-* [Scylla](https://github.com/NtQuery/Scylla) ⭐ 1,467 | 🐛 23 | 🌐 C++ | 📅 2023-04-05: Imports Reconstructor
 * Security Research from the Microsoft Security Response Center ([MSRC](https://github.com/Microsoft/MSRC-Security-Research) ⭐ 1,395 | 🐛 13 | 🌐 Python | 📅 2024-08-08)
 * [Windows Event Forwarding Guidance](https://github.com/palantir/windows-event-forwarding) ⭐ 1,348 | 🐛 21 | 🌐 Roff | 📅 2026-10-02
 * [whids](https://github.com/0xrawsec/whids) ⭐ 1,324 | 🐛 21 | 🌐 Go | 📅 2023-02-25: Open Source EDR for Windows.
 * [Windows XP / Windows Server 2003 VLK key generator](https://github.com/Endermanch/XPKeygen) ⭐ 1,148 | 🐛 26 | 🌐 C++ | 📅 2026-07-07
 * [Windows-auditing-mindmap](https://github.com/mdecrevoisier/Windows-auditing-mindmap) ⭐ 1,104 | 🐛 0 | 📅 2025-11-08: Set of Mindmaps providing a detailed overview of the different #Windows auditing capacities and event log files.
-* [ntvdmx64](https://github.com/leecher1337/ntvdmx64) ⭐ 964 | 🐛 88 | 🌐 C | 📅 2026-11-30: Run Microsoft Windows NTVDM (DOS) on 64bit Editions
+* [ntvdmx64](https://github.com/leecher1337/ntvdmx64) ⭐ 964 | 🐛 88 | 🌐 C | 📅 2026-12-01: Run Microsoft Windows NTVDM (DOS) on 64bit Editions
 * [Do You Really Know About LSA Protection (RunAsPPL)?](https://itm4n.github.io/lsass-runasppl/). [Bypassing LSA Protection in Userland](https://blog.scrt.ch/2021/04/22/bypassing-lsa-protection-in-userland/) [PPLdump](https://github.com/itm4n/PPLdump) ⚠️ Archived: Dump the memory of a PPL with a userland exploit. [comments](https://twitter.com/itm4n/status/1385218719320875009)
 * [symboliclink-testing-tools](https://github.com/googleprojectzero/symboliclink-testing-tools) ⚠️ Archived: This is a small suite of tools to test various symbolic link types of Windows.
 * [InveighZero](https://github.com/Kevin-Robertson/InveighZero) ⭐ 816 | 🐛 4 | 📅 2022-08-28: C# LLMNR/NBNS spoofer
 * [dll\_to\_exe](https://github.com/hasherezade/dll_to_exe) ⭐ 814 | 🐛 2 | 🌐 C++ | 📅 2023-07-23: Converts a DLL into EXE
 * [Robber](https://github.com/MojtabaTajik/Robber) ⭐ 798 | 🐛 0 | 🌐 Pascal | 📅 2026-07-08 is open source tool for finding executables prone to DLL hijacking
 * [Hyper-V internals researches](https://github.com/gerhart01/Hyper-V-Internals) ⭐ 755 | 🐛 0 | 🌐 C | 📅 2026-11-15: Internals information about Hyper-V.
-* [RegRipper](https://github.com/keydet89/RegRipper3.0) ⭐ 733 | 🐛 10 | 🌐 Perl | 📅 2026-05-27
+* [RegRipper](https://github.com/keydet89/RegRipper3.0) ⭐ 734 | 🐛 10 | 🌐 Perl | 📅 2026-05-27
 * [DbgShell](https://github.com/Microsoft/DbgShell) ⭐ 702 | 🐛 21 | 🌐 C# | 📅 2024-04-03: A PowerShell front-end for the Windows debugger engine.
 * [Logging Made Easy](https://github.com/ukncsc/lme) ⚠️ Archived: is a self-install tutorial for small organisations to gain a basic level of centralised security logging for Windows clients and provide functionality to detect attacks.
 * [lme](https://github.com/ukncsc/lme) ⚠️ Archived: Logging Made Easy, is a self-install tutorial for small organisations to gain a basic level of centralised security logging for Windows clients and provide functionality to detect attacks.
@@ -2339,7 +2339,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [SharpMapExec](https://github.com/cube0x0/SharpMapExec) ⭐ 669 | 🐛 1 | 🌐 C# | 📅 2021-11-17: A sharpen version of CrackMapExec. This tool is made to simplify penetration testing of networks and to create a swiss army knife that is made for running on Windows which is often a requirement during insider threat simulation engagements.
 * [EKFiddle](https://github.com/malwareinfosec/EKFiddle) ⭐ 643 | 🐛 2 | 🌐 C# | 📅 2024-11-27: A framework based on the Fiddler web debugger to study Exploit Kits, malvertising and malicious traffic in general.
 * [Banshee](https://github.com/eversinc33/Banshee) ⚠️ Archived: Experimental Windows x64 Kernel Driver/Rootkit.
-* [OrgKit](https://github.com/SwiftOnSecurity/OrgKit) ⭐ 618 | 🐛 4 | 🌐 PowerShell | 📅 2024-08-17: Provision a brand-new company with proper defaults in Windows, Offic365, and Azure
+* [OrgKit](https://github.com/SwiftOnSecurity/OrgKit) ⭐ 619 | 🐛 4 | 🌐 PowerShell | 📅 2024-08-17: Provision a brand-new company with proper defaults in Windows, Offic365, and Azure
 * [awesome\_windows\_logical\_bugs](https://github.com/sailay1996/awesome_windows_logical_bugs/) ⭐ 602 | 🐛 1 | 🌐 VBScript | 📅 2026-07-15: collect for learning cases
 * [SpecuCheck](https://github.com/ionescu007/SpecuCheck) ⭐ 586 | 🐛 2 | 🌐 C | 📅 2019-11-19: SpecuCheck is a Windows utility for checking the state of the software mitigations against CVE-2017-5754 (Meltdown) and hardware mitigations against CVE-2017-5715 (Spectre)
 * [azucar](https://github.com/nccgroup/azucar) ⚠️ Archived: Security auditing tool for Azure environments
@@ -2348,7 +2348,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [VDM](https://githacks.org/_xeroxz/vdm):Vulnerable Driver Manipulation.  [physmem\_drivers](https://github.com/namazso/physmem_drivers) ⭐ 496 | 🐛 0 | 🌐 PowerShell | 📅 2022-06-15: A collection of various vulnerable (mostly physical memory exposing) drivers.
 * [Secure DevOps Kit for Azure](https://github.com/azsk/DevOpsKit-docs) ⭐ 494 | 🐛 45 | 🌐 PowerShell | 📅 2022-02-14 (AzSK)
 * [SharpHide](https://github.com/outflanknl/SharpHide) ⭐ 489 | 🐛 2 | 🌐 C# | 📅 2019-10-23: Tool to create hidden registry keys.
-* [Windows 10 System Programming book samples](https://github.com/zodiacon/Win10SysProgBookSamples) ⭐ 463 | 🐛 21 | 🌐 C++ | 📅 2025-10-19 [Windows Internals Book 7th Edition Tools](https://github.com/zodiacon/WindowsInternals) ⭐ 2,807 | 🐛 7 | 🌐 C | 📅 2026-11-28, [The Windows Kernel Programming book samples](https://github.com/zodiacon/windowskernelprogrammingbook) ⭐ 691 | 🐛 3 | 🌐 C++ | 📅 2023-09-25
+* [Windows 10 System Programming book samples](https://github.com/zodiacon/Win10SysProgBookSamples) ⭐ 463 | 🐛 21 | 🌐 C++ | 📅 2025-10-19 [Windows Internals Book 7th Edition Tools](https://github.com/zodiacon/WindowsInternals) ⭐ 2,809 | 🐛 7 | 🌐 C | 📅 2026-11-28, [The Windows Kernel Programming book samples](https://github.com/zodiacon/windowskernelprogrammingbook) ⭐ 691 | 🐛 3 | 🌐 C++ | 📅 2023-09-25
 * [DanderSpritz Lab](https://github.com/francisck/DanderSpritz_lab) ⭐ 454 | 🐛 2 | 🌐 HTML | 📅 2019-05-16: A fully functional [DanderSpritz](https://danderspritz.com/) lab in 2 commands.
 * [NTLMRelay2Self](https://github.com/med0x2e/NTLMRelay2Self) ⭐ 422 | 🐛 1 | 🌐 C | 📅 2024-01-27: An other No-Fix LPE, NTLMRelay2Self over HTTP (Webdav).
 * [Simpleator](https://github.com/ionescu007/Simpleator) ⭐ 403 | 🐛 5 | 🌐 C++ | 📅 2018-12-10: ("Simple-ator") is an innovative Windows-centric x64 user-mode application emulator that lever
@@ -2417,7 +2417,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Windows Incident Response: Updates](http://windowsir.blogspot.com/2018/08/updates.html?spref=tw\&m=1)
 * [UAC bypass using CreateNewLink COM interface](https://gist.github.com/hfiref0x/e58711820276fe8b1b36dd51faae59cf)
 * Privilege Escalation:
-  * [Windows Exploit Suggester - Next Generation (WES-NG)](https://github.com/bitsadmin/wesng) ⭐ 4,984 | 🐛 9 | 🌐 Python | 📅 2026-11-28.
+  * [Windows Exploit Suggester - Next Generation (WES-NG)](https://github.com/bitsadmin/wesng) ⭐ 4,985 | 🐛 9 | 🌐 Python | 📅 2026-11-28.
   * [WinPwnage](https://github.com/rootm0s/WinPwnage) ⭐ 2,756 | 🐛 5 | 🌐 Python | 📅 2023-02-13: Elevate, UAC bypass, privilege escalation, dll hijack techniques
   * [SweetPotato](https://github.com/CCob/SweetPotato) ⭐ 1,850 | 🐛 8 | 🌐 C# | 📅 2024-09-04: Local Service to SYSTEM privilege escalation from Windows 7 to Windows 10 / Server 2019.
   * [Control Flow Guard Teleportation](https://86hh.github.io/cfg2.html): The idea that I tried in 2018 was to use Control Flow Guard (CFG) to regenerate my code in a special memory region. CFG is a security feature that aims to mitigate the redirection of the execution flow, for example, by checking if the target address for an indirect call is valid function. \[demo]\(https\:/The purpose of this application is to analyze and create statistics of repetitive lock patterns that everyday users create and use.nprivileged window could just send commands to a highly privileged window, and that’s what UIPI, User Interface Privilege Isolation, prevents. This isn’t a story about UIPI, but it is how it began. [ctftool](https://github.com/taviso/ctftool) ⭐ 1,668 | 🐛 15 | 🌐 C | 📅 2021-09-17 - Interactive CTF Exploration Tool
@@ -2476,7 +2476,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [WSUS Attacks Part 1: Introducing PyWSUS](https://www.gosecure.net/blog/2020/09/03/wsus-attacks-part-1-introducing-pywsus/)
 * [This is about adding a $ account and have it not show up in net users.](https://twitter.com/Ben0xA/status/1301550957516541952): net user $ LetMeIn123! /add /active:yes
 * [Five PE Analysis Tools Worth Looking At](https://blog.malwarebytes.com/threat-analysis/2014/05/five-pe-analysis-tools-worth-looking-at/)
-  * [exeinfo](http://exeinfo.byethost18.com/?i=1) [github](https://github.com/ExeinfoASL/ASL) ⭐ 1,165 | 🐛 8 | 📅 2026-09-11
+  * [exeinfo](http://exeinfo.byethost18.com/?i=1) [github](https://github.com/ExeinfoASL/ASL) ⭐ 1,164 | 🐛 8 | 📅 2026-09-11
   * [PE Parser](https://github.com/saferwall/pe) ⭐ 399 | 🐛 9 | 🌐 Go | 📅 2026-10-23: pe is a go package for parsing the portable executable file format. This package was designed with malware analysis in mind, and being resistent to PE malformations.
   * [AnalyzePE.py](https://github.com/hiddenillusion/AnalyzePE) ⭐ 211 | 🐛 0 | 🌐 Python | 📅 2014-01-24: Wraps around various tools and provides some additional checks/information to produce a centralized report of a PE file.
   * [pestudio](https://www.winitor.com/download/): The goal of pestudio is to spot suspicious artifacts within executable files in order to ease and accelerate Malware Initial Assessment and is used by Computer Emergency Response Teams and Labs worldwide.
@@ -2530,20 +2530,20 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Active Directory
 
-* [Active-Directory-Exploitation-Cheat-Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) ⭐ 6,825 | 🐛 1 | 📅 2026-05-27: A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.
+* [Active-Directory-Exploitation-Cheat-Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) ⭐ 6,826 | 🐛 1 | 📅 2026-05-27: A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.
 * [Gaining Domain Admin from Outside Active Directory](https://markitzeroday.com/pass-the-hash/crack-map-exec/2018/03/04/da-from-outside-the-domain.html), using [Responder](https://github.com/lgandx/Responder) ⭐ 6,691 | 🐛 32 | 🌐 Python | 📅 2026-06-10(LLMNR/NBT-NS/mDNS Poisoner and NTLMv1/2 Relay)
-* [Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) ⭐ 6,274 | 🐛 160 | 🌐 HTML | 📅 2026-11-30: Cloud-native SIEM for intelligent security analytics for your entire enterprise.
-* [Rubeus](https://github.com/GhostPack/Rubeus) ⭐ 5,249 | 🐛 51 | 🌐 C# | 📅 2026-05-21: is a C# toolset for raw Kerberos interaction and abuses.
+* [Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) ⭐ 6,278 | 🐛 160 | 🌐 HTML | 📅 2026-12-01: Cloud-native SIEM for intelligent security analytics for your entire enterprise.
+* [Rubeus](https://github.com/GhostPack/Rubeus) ⭐ 5,253 | 🐛 51 | 🌐 C# | 📅 2026-05-21: is a C# toolset for raw Kerberos interaction and abuses.
 * [Active Directory Kill Chain Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense) ⭐ 4,892 | 🐛 2 | 📅 2025-07-29: This document was designed to be a useful, informational asset for those looking to understand the specific tactics, techniques, and procedures (TTPs) attackers are leveraging to compromise active directory and guidance to mitigation, detection, and prevention. And understand Active Directory Kill Chain Attack and Modern Post Exploitation Adversary Tradecraft Activity.
-* [Certipy](https://github.com/ly4k/Certipy) ⭐ 3,752 | 🐛 42 | 🌐 Python | 📅 2026-07-30 is a Python tool to enumerate and abuse misconfigurations in Active Directory Certificate Services (AD CS).
+* [Certipy](https://github.com/ly4k/Certipy) ⭐ 3,756 | 🐛 42 | 🌐 Python | 📅 2026-07-30 is a Python tool to enumerate and abuse misconfigurations in Active Directory Certificate Services (AD CS).
 * [WinPwn](https://github.com/S3cur3Th1sSh1t/WinPwn) ⭐ 3,712 | 🐛 3 | 🌐 PowerShell | 📅 2025-08-28: Automation for internal Windows Penetrationtest / AD-Security
 * [BloodyAD](https://github.com/CravateRouge/bloodyAD) ⭐ 2,359 | 🐛 4 | 🌐 Python | 📅 2026-11-10 is an Active Directory Privilege Escalation Framework.
 * [Vulnerable-AD](https://github.com/WazeHell/vulnerable-AD) ⭐ 2,352 | 🐛 11 | 🌐 PowerShell | 📅 2024-04-12: Create a vulnerable active directory that's allowing you to test most of the active directory attacks in a local lab .
 * [BadBlood](https://github.com/davidprowe/BadBlood) ⭐ 2,285 | 🐛 8 | 🌐 PowerShell | 📅 2023-06-07 by @davidprowe, Secframe.com, fills a Microsoft Active Directory Domain with a structure and thousands of objects. The output of the tool is a domain similar to a domain in the real world. After BadBlood is ran on a domain, security analysts and engineers can practice using tools to gain an understanding and prescribe to securing Active…
 * [DSInternals](https://github.com/MichaelGrafnetter/DSInternals) ⭐ 1,987 | 🐛 20 | 🌐 C# | 📅 2026-10-12: Directory Services Internals (DSInternals) PowerShell Module and Framework.
 * [AADInternals](https://github.com/Gerenios/AADInternals) ⭐ 1,709 | 🐛 23 | 🌐 PowerShell | 📅 2025-09-30: PowerShell module for administering Azure AD and Office 365.
-* [KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) ⭐ 1,691 | 🐛 18 | 🌐 C# | 📅 2022-08-06: a universal no-fix local privilege escalation in windows domain environments where LDAP signing is not enforced (the default settings).
-* [Kerberos basics & (ab)use of Certificates within Active Directory (i.e. AD CS and PKINIT)](https://twitter.com/_nwodtuhs/status/1451510341041594377) - [The Hacker Recipes](https://github.com/ShutdownRepo/The-Hacker-Recipes) ⭐ 1,158 | 🐛 20 | 📅 2026-10-03:
+* [KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) ⭐ 1,692 | 🐛 18 | 🌐 C# | 📅 2022-08-06: a universal no-fix local privilege escalation in windows domain environments where LDAP signing is not enforced (the default settings).
+* [Kerberos basics & (ab)use of Certificates within Active Directory (i.e. AD CS and PKINIT)](https://twitter.com/_nwodtuhs/status/1451510341041594377) - [The Hacker Recipes](https://github.com/ShutdownRepo/The-Hacker-Recipes) ⭐ 1,159 | 🐛 22 | 📅 2026-10-03:
   * [Pass the Certificate](https://www.thehacker.recipes/ad/movement/kerberos/pass-the-certificate)
   * [UnPAC the hash](https://www.thehacker.recipes/ad/movement/kerberos/unpac-the-hash)
   * [Shadow Credentials](https://www.thehacker.recipes/ad/movement/kerberos/shadow-credentials)
@@ -2573,8 +2573,8 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Wagging the Dog](https://shenaniganslabs.io/2019/01/28/Wagging-the-Dog.html): Abusing Resource-Based Constrained Delegation to Attack Active Directory.
 * [Exploiting PrivExchange](https://chryzsh.github.io/exploiting-privexchange/): The PrivExchange tool simply logs in on Exchange Web Services to subscribe to push notifications to a specific host.
 * BloodHound:
-  * [BloodHound](https://github.com/BloodHoundAD/BloodHound) ⭐ 10,642 | 🐛 93 | 🌐 PowerShell | 📅 2026-03-02: Six Degrees of Domain Admin, and a [Python](https://github.com/fox-it/BloodHound.py) ⭐ 2,478 | 🐛 23 | 🌐 Python | 📅 2026-10-24 based ingestor for BloodHound
-  * [BloodHound.py](https://github.com/fox-it/BloodHound.py) ⭐ 2,478 | 🐛 23 | 🌐 Python | 📅 2026-10-24: A Python based ingestor for BloodHound.
+  * [BloodHound](https://github.com/BloodHoundAD/BloodHound) ⭐ 10,641 | 🐛 93 | 🌐 PowerShell | 📅 2026-03-02: Six Degrees of Domain Admin, and a [Python](https://github.com/fox-it/BloodHound.py) ⭐ 2,480 | 🐛 23 | 🌐 Python | 📅 2026-10-24 based ingestor for BloodHound
+  * [BloodHound.py](https://github.com/fox-it/BloodHound.py) ⭐ 2,480 | 🐛 23 | 🌐 Python | 📅 2026-10-24: A Python based ingestor for BloodHound.
   * [aclpwn.py](https://github.com/fox-it/aclpwn.py/) ⭐ 770 | 🐛 10 | 🌐 Python | 📅 2021-11-18: Active Directory ACL exploitation with BloodHound. [Exploit ACL Based Privilege Escalation Paths in Active Directory](https://www.darknet.org.uk/2021/07/aclpwn-py-exploit-acl-based-privilege-escalation-paths-in-active-directory/)
   * [SharpHound3](https://github.com/BloodHoundAD/SharpHound3) ⚠️ Archived
   * [BloodHound-Tools](https://github.com/zeronetworks/BloodHound-Tools) ⭐ 451 | 🐛 0 | 🌐 Python | 📅 2022-10-19: Collection of tools that reflect the network dimension into Bloodhound's data.
@@ -2622,7 +2622,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ##### Mimikatz
 
-* [A little tool to play with Windows security](https://github.com/gentilkiwi/mimikatz) ⭐ 22,007 | 🐛 199 | 🌐 C | 📅 2026-11-29
+* [A little tool to play with Windows security](https://github.com/gentilkiwi/mimikatz) ⭐ 22,011 | 🐛 199 | 🌐 C | 📅 2026-11-29
 * [Active Directory Kill Chain Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense) ⭐ 4,892 | 🐛 2 | 📅 2025-07-29: This document was designed to be a useful, informational asset for those looking to understand the specific tactics, techniques, and procedures (TTPs) attackers are leveraging to compromise active directory and guidance to mitigation, detection, and prevention. And understand Active Directory Kill Chain Attack and Modern Post Exploitation Adversary Tradecraft Activity.
 * [pypykatz](https://github.com/skelsec/pypykatz) ⭐ 3,391 | 🐛 56 | 🌐 Python | 📅 2026-04-09: Mimikatz implementation in pure Python
 * [SharpKatz](https://github.com/b4rtik/SharpKatz) ⭐ 1,021 | 🐛 4 | 🌐 C# | 📅 2021-11-07: Porting of mimikatz sekurlsa::logonpasswords, sekurlsa::ekeys and lsadump::dcsync commands
@@ -2640,15 +2640,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Powershell
 
-* [Empire](https://github.com/BC-SECURITY/Empire) ⭐ 5,369 | 🐛 19 | 🌐 PowerShell | 📅 2026-11-18: Empire is a PowerShell and Python 3.x post-exploitation framework.
-* [PrivescCheck](https://github.com/itm4n/PrivescCheck) ⭐ 4,029 | 🐛 2 | 🌐 PowerShell | 📅 2026-10-28: Privilege Escalation Enumeration Script for Windows
+* [Empire](https://github.com/BC-SECURITY/Empire) ⭐ 5,371 | 🐛 19 | 🌐 PowerShell | 📅 2026-11-18: Empire is a PowerShell and Python 3.x post-exploitation framework.
+* [PrivescCheck](https://github.com/itm4n/PrivescCheck) ⭐ 4,031 | 🐛 2 | 🌐 PowerShell | 📅 2026-10-28: Privilege Escalation Enumeration Script for Windows
 * [PSBits](https://github.com/gtworek/PSBits) ⭐ 3,529 | 🐛 0 | 🌐 C | 📅 2026-08-13: Simple (relatively) things allowing you to dig a bit deeper than usual.
 * [DeepBlueCLI](https://github.com/sans-blue-team/DeepBlueCLI) ⭐ 2,447 | 🐛 14 | 🌐 PowerShell | 📅 2023-10-14: DeepBlueCLI - a PowerShell Module for Threat Hunting via Windows Event Logs.
 * [powercat](https://github.com/besimorhino/powercat) ⭐ 2,405 | 🐛 12 | 🌐 PowerShell | 📅 2024-03-05: netshell features all in version 2 powershell.
 * [Invoke-PSImage](https://github.com/peewpw/Invoke-PSImage) ⭐ 2,186 | 🐛 7 | 🌐 PowerShell | 📅 2019-09-23: Embeds a PowerShell script in the pixels of a PNG file and generates a oneliner to execute
 * [Invoke-TheHash](https://github.com/Kevin-Robertson/Invoke-TheHash) ⭐ 1,825 | 🐛 5 | 🌐 PowerShell | 📅 2018-12-09: powerShell Pass The Hash Utils
 * [Chimera](https://github.com/tokyoneon/chimera) ⭐ 1,611 | 🐛 7 | 🌐 PowerShell | 📅 2021-11-09: is a (shiny and very hack-ish) PowerShell obfuscation script designed to bypass AMSI and commercial antivirus solutions.
-* [Invisi-Shell](https://github.com/OmerYa/Invisi-Shell) ⭐ 1,348 | 🐛 0 | 🌐 C++ | 📅 2019-08-19: Hide your Powershell script in plain sight. Bypass all Powershell security features.
+* [Invisi-Shell](https://github.com/OmerYa/Invisi-Shell) ⭐ 1,349 | 🐛 0 | 🌐 C++ | 📅 2019-08-19: Hide your Powershell script in plain sight. Bypass all Powershell security features.
 * [Evading Detection: A Beginner's Guide to Obfuscation](https://github.com/BC-SECURITY/Beginners-Guide-to-Obfuscation) ⭐ 1,078 | 🐛 0 | 🌐 PowerShell | 📅 2024-05-18
 * [LDAP Monitor](https://github.com/p0dalirius/LDAPmonitor) ⭐ 950 | 🐛 4 | 🌐 C# | 📅 2025-10-30: Monitor creation, deletion and changes to LDAP objects live during your pentest or system administration!
 * [Invoke-CradleCrafter](https://github.com/danielbohannon/Invoke-CradleCrafter) ⭐ 851 | 🐛 4 | 🌐 PowerShell | 📅 2018-03-23: PowerShell Remote Download Cradle Generator & Obfuscator. [the-invoke-cradlecrafter-overview](https://www.danielbohannon.com/blog-1/2017/12/2/the-invoke-cradlecrafter-overview)
@@ -2678,11 +2678,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Microsoft-365-Defender-Hunting-Queries](https://github.com/microsoft/Microsoft-365-Defender-Hunting-Queries) ⚠️ Archived: Sample queries for Advanced hunting in Microsoft 365 Defender
 * [Advanced hunting queries for Microsoft 365 Defender](https://github.com/microsoft/Microsoft-365-Defender-Hunting-Queries) ⚠️ Archived: Sample queries for Advanced hunting in Microsoft 365 Defender.
 * [Exploiting MFA Inconsistencies on Microsoft Services](https://www.blackhillsinfosec.com/exploiting-mfa-inconsistencies-on-microsoft-services/). [MFASweep](https://github.com/dafthack/MFASweep) ⭐ 1,718 | 🐛 0 | 🌐 PowerShell | 📅 2026-04-13: A tool for checking if MFA is enabled on multiple Microsoft Services
-* [cli-microsoft365](https://github.com/pnp/cli-microsoft365) ⭐ 1,491 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-30: Manage Microsoft 365 and SharePoint Framework projects on any platform. [site](https://pnp.github.io/cli-microsoft365/) [export teams conversations](https://techgenix.com/export-microsoft-teams-conversations-with-cli-for-microsoft-365/)
+* [cli-microsoft365](https://github.com/pnp/cli-microsoft365) ⭐ 1,493 | 🐛 202 | 🌐 TypeScript | 📅 2026-12-01: Manage Microsoft 365 and SharePoint Framework projects on any platform. [site](https://pnp.github.io/cli-microsoft365/) [export teams conversations](https://techgenix.com/export-microsoft-teams-conversations-with-cli-for-microsoft-365/)
 * [o365spray](https://github.com/0xZDH/o365spray) ⭐ 1,077 | 🐛 10 | 🌐 Python | 📅 2024-11-06: Username enumeration and password spraying tool aimed at Microsoft O365.
 * [Go365](https://github.com/optiv/Go365) ⭐ 652 | 🐛 11 | 🌐 Go | 📅 2024-03-19: An Office365 User Attack Tool.
-* [msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) ⭐ 631 | 🐛 22 | 🌐 Python | 📅 2026-11-04: Python tool and library for decrypting MS Office files with passwords or other keys
-* [Comparison of MOTW (Mark of the Web) propagation support of archiver software for Windows](https://github.com/nmantani/archiver-MOTW-support-comparison) ⭐ 291 | 🐛 0 | 📅 2026-08-02
+* [msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) ⭐ 632 | 🐛 22 | 🌐 Python | 📅 2026-11-04: Python tool and library for decrypting MS Office files with passwords or other keys
+* [Comparison of MOTW (Mark of the Web) propagation support of archiver software for Windows](https://github.com/nmantani/archiver-MOTW-support-comparison) ⭐ 292 | 🐛 0 | 📅 2026-08-02
 * [SnaffPoint](https://github.com/nheiniger/SnaffPoint) ⭐ 289 | 🐛 0 | 🌐 C# | 📅 2022-11-04: A tool for pointesters to find candies in SharePoint.
 * [MSSpray](https://github.com/SecurityRiskAdvisors/msspray) ⚠️ Archived is used to conduct password spray attacks against Azure AD as well as validate the implementation of MFA on Azure and Office 365 endpoints
 * [m365\_groups\_enum](https://github.com/cnotin/m365_groups_enum) ⭐ 55 | 🐛 0 | 🌐 Python | 📅 2021-03-02: Enumerate Microsoft 365 Groups in a tenant with their metadata.
@@ -2708,11 +2708,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### macOS/iOS
 
-* [UTM](https://mac.getutm.app/): Securely run operating systems on your Mac. [repo](https://github.com/utmapp/UTM) ⭐ 37,131 | 🐛 1,039 | 🌐 Swift | 📅 2026-11-18
-* [OpenHaystack](https://github.com/seemoo-lab/openhaystack) ⭐ 14,300 | 🐛 146 | 🌐 Swift | 📅 2026-08-17: Build your own 'AirTags' label today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-* [opendrop](https://github.com/seemoo-lab/opendrop) ⭐ 9,972 | 🐛 61 | 🌐 Python | 📅 2026-08-17: An open Apple AirDrop implementation written in Python
+* [UTM](https://mac.getutm.app/): Securely run operating systems on your Mac. [repo](https://github.com/utmapp/UTM) ⭐ 37,149 | 🐛 1,039 | 🌐 Swift | 📅 2026-11-18
+* [OpenHaystack](https://github.com/seemoo-lab/openhaystack) ⭐ 14,307 | 🐛 146 | 🌐 Swift | 📅 2026-08-17: Build your own 'AirTags' label today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+* [opendrop](https://github.com/seemoo-lab/opendrop) ⭐ 9,971 | 🐛 61 | 🌐 Python | 📅 2026-08-17: An open Apple AirDrop implementation written in Python
 * [ipwndfu](https://github.com/axi0mX/ipwndfu) ⭐ 7,472 | 🐛 168 | 🌐 Python | 📅 2024-02-21: open-source jailbreaking tool for older iOS devices.
-* [macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web), [nist](https://github.com/usnistgov/macos_security) ⭐ 2,543 | 🐛 32 | 🌐 YAML | 📅 2026-11-25
+* [macOS Security Compliance Project](https://support.apple.com/guide/sccc/macos-security-compliance-project-sccc22685bb2/web), [nist](https://github.com/usnistgov/macos_security) ⭐ 2,547 | 🐛 32 | 🌐 YAML | 📅 2026-11-25
 * [qemu-t8030](https://github.com/TrungNguyen1909/qemu-t8030) ⚠️ Archived:  iPhone 11 emulated on QEMU.
 * [kfd](https://github.com/felix-pb/kfd/) ⭐ 1,017 | 🐛 0 | 🌐 C | 📅 2024-01-21: short for kernel file descriptor, is a project to read and write kernel memory on Apple devices. Attacks: [smith](https://github.com/felix-pb/kfd/blob/main/writeups/smith.md) ⭐ 1,017 | 🐛 0 | 🌐 C | 📅 2024-01-21 [landa](https://github.com/felix-pb/kfd/blob/main/writeups/landa.md) ⭐ 1,017 | 🐛 0 | 🌐 C | 📅 2024-01-21.
 * [KisMac2](https://github.com/IGRSoft/KisMac2) ⚠️ Archived: KisMAC is a free, open source wireless stumbling and security tool for Mac OS X.
@@ -2721,12 +2721,12 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * An iOS App In [Assembly](https://github.com/richardjrossiii/iOSAppInAssembly) ⭐ 567 | 🐛 1 | 🌐 Assembly | 📅 2018-03-05
 * [macOS-Fortress](https://github.com/essandess/macOS-Fortress) ⭐ 450 | 🐛 1 | 🌐 Shell | 📅 2021-11-24: Firewall and Privatizing Proxy for Trackers, Attackers, Malware, Adware, and Spammers with Anti-Virus On-Demand and On-Access Scanning (PF, squid, privoxy, hphosts, dshield, emergingthreats, hostsfile, PAC file, clamav).
 * [Compromising the macOS Kernel through Safari by Chaining Six Vulnerabilities](https://github.com/sslab-gatech/pwn2own2020) ⭐ 415 | 🐛 2 | 🌐 C++ | 📅 2021-03-19
-* [Introducing](https://posts.specterops.io/introducing-mystikal-4fbd2f7ae520) [Mystikal](https://github.com/D00MFist/Mystikal) ⭐ 330 | 🐛 1 | 🌐 Python | 📅 2024-01-10: macOS Initial Access Payload Generator.
+* [Introducing](https://posts.specterops.io/introducing-mystikal-4fbd2f7ae520) [Mystikal](https://github.com/D00MFist/Mystikal) ⭐ 329 | 🐛 1 | 🌐 Python | 📅 2024-01-10: macOS Initial Access Payload Generator.
 * [Sinter](https://blog.trailofbits.com/2020/08/12/sinter-new-user-mode-security-enforcement-for-macos/): New user-mode security enforcement for macOS. [A user-mode application authorization system for MacOS written in Swift](https://github.com/trailofbits/sinter/) ⚠️ Archived
 * [TrueTree](https://github.com/themittenmac/TrueTree) ⭐ 288 | 🐛 2 | 🌐 Swift | 📅 2026-10-21: A command line tool for pstree-like output on macOS with additional pid capturing capabilities.
 * [Armor](https://github.com/tokyoneon/Armor) ⭐ 278 | 🐛 5 | 🌐 Shell | 📅 2023-08-24: is a simple Bash script designed to create encrypted macOS payloads capable of evading antivirus scanners. [Tool Designed To Create Encrypted macOS Payloads](https://www.kitploit.com/2018/11/armor-tool-designed-to-create-encrypted.html)
 * [macOSTools](https://github.com/xorrior/macOSTools) ⭐ 272 | 🐛 0 | 🌐 Objective-C | 📅 2023-09-28: macOS Offensive Tools
-* [jelbrekTime](https://github.com/tihmstar/jelbrekTime) ⭐ 254 | 🐛 1 | 🌐 Objective-C | 📅 2018-09-27: An developer jailbreak for Apple watch S3 watchOS 4.1
+* [jelbrekTime](https://github.com/tihmstar/jelbrekTime) ⭐ 255 | 🐛 1 | 🌐 Objective-C | 📅 2018-09-27: An developer jailbreak for Apple watch S3 watchOS 4.1
 * [mOSL](https://github.com/0xmachos/mOSL) ⚠️ Archived: Bash script to audit and fix macOS High Sierra (10.13.x) security settings
 * [SDQAnalyzer](https://github.com/nezza/SDQAnalyzer) ⭐ 217 | 🐛 0 | 🌐 C++ | 📅 2023-11-27: a Saleae analyzer plugin for the SDQ (Apple Lightning, MagSafe, Battery) protocol.
 * [AirTag Scripts & Resources](https://github.com/seemoo-lab/airtag) ⭐ 200 | 🐛 1 | 🌐 JavaScript | 📅 2025-01-14: AirTag instrumentation including AirTechno and firmware downgrades.
@@ -2784,27 +2784,27 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Linux/ \*Nix
 
-* [BCC](https://github.com/iovisor/bcc) ⭐ 22,771 | 🐛 1,097 | 🌐 C | 📅 2026-11-26: Tools for BPF-based Linux IO analysis, networking, monitoring, and more
-* [OpenSnitch is a GNU/Linux port of the Little Snitch application firewall](https://github.com/evilsocket/opensnitch) ⭐ 14,356 | 🐛 233 | 🌐 Python | 📅 2026-07-26
-* [tpotce](https://github.com/dtag-dev-sec/tpotce) ⭐ 9,785 | 🐛 2 | 🌐 Shell | 📅 2026-11-27: T-Pot Universal Installer and ISO Creator.
+* [BCC](https://github.com/iovisor/bcc) ⭐ 22,772 | 🐛 1,097 | 🌐 C | 📅 2026-11-26: Tools for BPF-based Linux IO analysis, networking, monitoring, and more
+* [OpenSnitch is a GNU/Linux port of the Little Snitch application firewall](https://github.com/evilsocket/opensnitch) ⭐ 14,361 | 🐛 234 | 🌐 Python | 📅 2026-07-26
+* [tpotce](https://github.com/dtag-dev-sec/tpotce) ⭐ 9,797 | 🐛 0 | 🌐 Shell | 📅 2026-11-30: T-Pot Universal Installer and ISO Creator.
 * [Traitor](https://github.com/liamg/traitor) ⭐ 7,160 | 🐛 22 | 🌐 Go | 📅 2024-03-12: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins ⬆️ ☠️
 * [traitor](https://github.com/liamg/traitor) ⭐ 7,160 | 🐛 22 | 🌐 Go | 📅 2024-03-12
-* [OPNsense GUI, API and systems backend](https://github.com/opnsense/core) ⭐ 4,842 | 🐛 349 | 🌐 PHP | 📅 2026-11-30
-* [ProcMon-for-Linux](https://github.com/Sysinternals/ProcMon-for-Linux/) ⭐ 4,776 | 🐛 33 | 🌐 C | 📅 2026-11-09: is a Linux reimagining of the classic Procmon tool from the Sysinternals suite of tools for Windows. Procmon provides a convenient and efficient way for Linux developers to trace the syscall activity on the system.
+* [OPNsense GUI, API and systems backend](https://github.com/opnsense/core) ⭐ 4,854 | 🐛 348 | 🌐 PHP | 📅 2026-12-01
+* [ProcMon-for-Linux](https://github.com/Sysinternals/ProcMon-for-Linux/) ⭐ 4,778 | 🐛 33 | 🌐 C | 📅 2026-11-09: is a Linux reimagining of the classic Procmon tool from the Sysinternals suite of tools for Windows. Procmon provides a convenient and efficient way for Linux developers to trace the syscall activity on the system.
 * [static-binaries](https://github.com/andrew-d/static-binaries) ⭐ 3,786 | 🐛 38 | 🌐 Shell | 📅 2023-08-21: Various \*nix tools built as statically-linked binaries.
 * [Security Onion](https://github.com/Security-Onion-Solutions/security-onion) ⚠️ Archived:Linux distro for IDS, NSM, and Log Management
 * [ProcDump-for-Linux](https://github.com/microsoft/ProcDump-for-Linux) ⭐ 3,091 | 🐛 22 | 🌐 C | 📅 2026-11-06: A Linux version of the ProcDump Sysinternals tool
-* [ebpf\_exporter](https://github.com/cloudflare/ebpf_exporter) ⭐ 2,663 | 🐛 18 | 🌐 Go | 📅 2026-11-02: Prometheus exporter for custom eBPF metrics
+* [ebpf\_exporter](https://github.com/cloudflare/ebpf_exporter) ⭐ 2,663 | 🐛 22 | 🌐 Go | 📅 2026-12-01: Prometheus exporter for custom eBPF metrics
 * [Linux Kernel Defence Map](https://github.com/a13xp0p0v/linux-kernel-defence-map) ⭐ 2,330 | 🐛 1 | 📅 2026-10-11
-* [wcc](https://github.com/endrazine/wcc) ⭐ 2,017 | 🐛 0 | 🌐 C | 📅 2026-11-12: The Witchcraft Compiler Collection
-* [Linuxprivchecker.py](https://github.com/sleventyeleven/linuxprivchecker) ⭐ 1,876 | 🐛 0 | 🌐 Python | 📅 2022-01-31: A Linux Privilege Escalation Check Script.
+* [wcc](https://github.com/endrazine/wcc) ⭐ 2,018 | 🐛 0 | 🌐 C | 📅 2026-11-12: The Witchcraft Compiler Collection
+* [Linuxprivchecker.py](https://github.com/sleventyeleven/linuxprivchecker) ⭐ 1,877 | 🐛 0 | 🌐 Python | 📅 2022-01-31: A Linux Privilege Escalation Check Script.
 * [A gentle introduction to Linux Kernel fuzzing](https://blog.cloudflare.com/a-gentle-introduction-to-linux-kernel-fuzzing/) - [code](https://github.com/cloudflare/cloudflare-blog/tree/master/2019-07-kernel-fuzzing) ⭐ 1,225 | 🐛 16 | 🌐 C | 📅 2026-04-24
 * [dlinject.py](https://github.com/DavidBuchanan314/dlinject) ⭐ 834 | 🐛 11 | 🌐 Python | 📅 2025-02-09: Inject a shared library (i.e. arbitrary code) into a live linux process, without ptrace
 * [LKRG](https://github.com/openwall/lkrg) ⭐ 631 | 🐛 99 | 🌐 C | 📅 2026-11-29: Linux Kernel Runtime Guard
 * [Zydra](https://github.com/hamedA2/Zydra) ⭐ 436 | 🐛 28 | 🌐 Python | 📅 2023-11-23: is a file password recovery tool and Linux shadow file cracker. It uses the dictionary search or Brute force method for cracking passwords.
 * [Ropstar](https://github.com/xct/ropstar) ⭐ 323 | 🐛 2 | 🌐 Python | 📅 2023-05-14: Automatic exploit generation for simple linux pwn challenges.
 * [Linux Kernel exploitation Tutorial.](https://github.com/Lazenca/Kernel-exploit-tech) ⭐ 276 | 🐛 0 | 🌐 C | 📅 2020-06-30
-* [Packet Strider](https://github.com/benjeems/packetStrider) ⭐ 255 | 🐛 2 | 🌐 Python | 📅 2021-02-15: A network packet forensics tool for SSH.
+* [Packet Strider](https://github.com/benjeems/packetStrider) ⭐ 254 | 🐛 2 | 🌐 Python | 📅 2021-02-15: A network packet forensics tool for SSH.
 * [Shadow-Box](https://github.com/kkamagui/shadow-box-for-x86/tree/gatekeeper) ⭐ 202 | 🐛 3 | 🌐 C | 📅 2019-06-24: Lightweight and Practical Kernel Protector for x86 (Presented at BlackHat Asia 2017/2018, beVX 2018 and HITBSecConf 2017) - [presentation](https://github.com/kkamagui/papers/blob/master/bevx-2018/presentation.pdf) ⭐ 28 | 🐛 0 | 📅 2023-08-06 and [other papers](https://github.com/kkamagui/papers) ⭐ 28 | 🐛 0 | 📅 2023-08-06
 * [telfhash](https://github.com/trendmicro/telfhash) ⭐ 117 | 🐛 2 | 🌐 Python | 📅 2022-02-09 (Trend Micro ELF Hash): Symbol hash for ELF files.
 * [OSWatcher](https://github.com/Wenzel/oswatcher) ⭐ 71 | 🐛 1 | 🌐 Shell | 📅 2026-09-30: A framework to track the evolution of Operating Systems over time.
@@ -2850,7 +2850,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 ### UEFI
 
 * [PSPTool](https://github.com/cwerling/psptool) ⭐ 729 | 🐛 18 | 🌐 Python | 📅 2026-11-20: Display, extract, and manipulate PSP firmware inside UEFI images
-* [Project Mu](https://microsoft.github.io/mu/): is a modular adaptation of TianoCore's edk2 tuned for building modern devices using a scalable, maintainable, and reusable pattern. [github repo](https://github.com/microsoft/mu/) ⭐ 665 | 🐛 3 | 🌐 Python | 📅 2026-11-26
+* [Project Mu](https://microsoft.github.io/mu/): is a modular adaptation of TianoCore's edk2 tuned for building modern devices using a scalable, maintainable, and reusable pattern. [github repo](https://github.com/microsoft/mu/) ⭐ 665 | 🐛 4 | 🌐 Python | 📅 2026-12-01
 * [uefi-jitfuck](https://github.com/m4tx/uefi-jitfuck) ⭐ 91 | 🐛 0 | 🌐 C | 📅 2018-07-23: A JIT compiler for Brainfuck running on x86\_64 UEFI
 * [Secure Boot in the Era of the T2](https://duo.com/labs/research/secure-boot-in-the-era-of-the-t2): Continuing our series on Apple’s new T2 platform and examining the role it plays in Apple’s vision of Secure Boot.
 * [Force firmware code to be measured and attested by Secure Launch on Windows 10](https://www.microsoft.com/security/blog/2020/09/01/force-firmware-code-to-be-measured-and-attested-by-secure-launch-on-windows-10/)
@@ -2861,13 +2861,13 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Android
 
-* [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,429 | 🐛 64 | 🌐 Kotlin | 📅 2026-11-24: is a suite of open source software for customizing Android, supporting devices higher than Android 5.0.
-* [mvt](https://github.com/mvt-project/mvt) ⭐ 16,248 | 🐛 63 | 🌐 Python | 📅 2026-11-30: MVT is a forensic tool to look for signs of infection in smartphone devices.
-* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,870 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30: A collection of android security related resources.
-* [Android-PIN-Bruteforce](https://github.com/urbanadventurer/Android-PIN-Bruteforce) ⭐ 4,912 | 🐛 28 | 🌐 Shell | 📅 2023-10-10: Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforce PIN cracker for Android devices! (no root, no adb).
-* [CiLocks](https://github.com/tegal1337/CiLocks) ⭐ 3,419 | 🐛 56 | 🌐 HTML | 📅 2024-03-12: Crack Interface lockscreen, Metasploit and More Android/IOS Hacking.
-* [Magisk Trust User Certs](https://github.com/NVISOsecurity/MagiskTrustUserCerts) ⭐ 2,623 | 🐛 11 | 🌐 Shell | 📅 2026-11-13: A Magisk module that automatically adds user certificates to the system root CA store.
-* [MagiskFrida](https://github.com/ViRb3/magisk-frida) ⭐ 1,491 | 🐛 5 | 🌐 Shell | 📅 2026-11-29: Run frida-server on boot with Magisk, always up-to-date.
+* [Magisk](https://github.com/topjohnwu/Magisk) ⭐ 64,457 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-24: is a suite of open source software for customizing Android, supporting devices higher than Android 5.0.
+* [mvt](https://github.com/mvt-project/mvt) ⭐ 16,260 | 🐛 65 | 🌐 Python | 📅 2026-12-01: MVT is a forensic tool to look for signs of infection in smartphone devices.
+* [android-security-awesome](https://github.com/ashishb/android-security-awesome) ⭐ 9,871 | 🐛 1 | 🌐 Makefile | 📅 2026-11-30: A collection of android security related resources.
+* [Android-PIN-Bruteforce](https://github.com/urbanadventurer/Android-PIN-Bruteforce) ⭐ 4,914 | 🐛 28 | 🌐 Shell | 📅 2023-10-10: Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforce PIN cracker for Android devices! (no root, no adb).
+* [CiLocks](https://github.com/tegal1337/CiLocks) ⭐ 3,423 | 🐛 56 | 🌐 HTML | 📅 2024-03-12: Crack Interface lockscreen, Metasploit and More Android/IOS Hacking.
+* [Magisk Trust User Certs](https://github.com/NVISOsecurity/MagiskTrustUserCerts) ⭐ 2,627 | 🐛 9 | 🌐 Shell | 📅 2026-11-30: A Magisk module that automatically adds user certificates to the system root CA store.
+* [MagiskFrida](https://github.com/ViRb3/magisk-frida) ⭐ 1,491 | 🐛 5 | 🌐 Shell | 📅 2026-11-30: Run frida-server on boot with Magisk, always up-to-date.
 * [Droidefense](https://github.com/droidefense/engine) ⭐ 480 | 🐛 27 | 🌐 Java | 📅 2022-12-14: Advance Android Malware Analysis Framework
 * [setools-android](https://github.com/xmikos/setools-android) ⭐ 289 | 🐛 8 | 🌐 C | 📅 2017-08-22: Unofficial port of setools to Android with additional sepolicy-inject utility included.
 * [TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices](https://github.com/secmob/TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices) ⭐ 174 | 🐛 2 | 📅 2020-08-06
@@ -2891,11 +2891,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Cloud
 
-* [gVisor](https://github.com/google/gvisor) ⭐ 20,165 | 🐛 1,216 | 🌐 Go | 📅 2026-11-29: is an application kernel, written in Go, that implements a substantial portion of the Linux system surface.
-* [Checkov](https://github.com/bridgecrewio/checkov) ⭐ 9,183 | 🐛 296 | 🌐 Python | 📅 2026-11-30 is a static code analysis tool for infrastructure-as-code.
-* [Scout Suite](https://github.com/nccgroup/ScoutSuite) ⭐ 7,889 | 🐛 298 | 🌐 Python | 📅 2025-09-23: Multi-Cloud Security Auditing Tool
+* [gVisor](https://github.com/google/gvisor) ⭐ 20,179 | 🐛 1,203 | 🌐 Go | 📅 2026-12-01: is an application kernel, written in Go, that implements a substantial portion of the Linux system surface.
+* [Checkov](https://github.com/bridgecrewio/checkov) ⭐ 9,189 | 🐛 292 | 🌐 Python | 📅 2026-12-01 is a static code analysis tool for infrastructure-as-code.
+* [Scout Suite](https://github.com/nccgroup/ScoutSuite) ⭐ 7,892 | 🐛 298 | 🌐 Python | 📅 2025-09-23: Multi-Cloud Security Auditing Tool
 * [CloudFlair](https://github.com/christophetd/CloudFlair) ⭐ 2,989 | 🐛 11 | 🌐 Python | 📅 2025-05-01:  Find origin servers of websites behind CloudFlare by using Internet-wide scan data from Censys.
-* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,755 | 🐛 346 | 🌐 Open Policy Agent | 📅 2026-11-27 stands for Keeping Infrastructure as Code Secure, it is open source and is a must-have for any cloud native project. [KICS](https://kics.checkmarx.net/) finds security vulnerabilities, compliance issues, and infrastructure misconfigurations in following Infrastructure as Code solutions: Terraform, Kubernetes, Docker, AWS CloudFormation, Ansible. 1900+ queries are available.
+* [KICS](https://github.com/Checkmarx/kics) ⭐ 2,758 | 🐛 348 | 🌐 Open Policy Agent | 📅 2026-11-27 stands for Keeping Infrastructure as Code Secure, it is open source and is a must-have for any cloud native project. [KICS](https://kics.checkmarx.net/) finds security vulnerabilities, compliance issues, and infrastructure misconfigurations in following Infrastructure as Code solutions: Terraform, Kubernetes, Docker, AWS CloudFormation, Ansible. 1900+ queries are available.
 * [CloudFail](https://github.com/m0rtem/CloudFail) ⭐ 2,697 | 🐛 60 | 🌐 Python | 📅 2024-03-26: Utilize misconfigured DNS and old database records to find hidden IP's behind the CloudFlare network
 * [badPods](https://github.com/BishopFox/badPods) ⭐ 720 | 🐛 0 | 🌐 Shell | 📅 2025-12-30: A collection of manifests that will create pods with elevated privileges.
 * (discontinued) [HatCloud](https://github.com/HatBashBR/HatCloud) ⭐ 525 | 🐛 16 | 🌐 Ruby | 📅 2023-08-17
@@ -2915,9 +2915,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### AWS
 
-* [Prowler](https://github.com/toniblyx/prowler#features) ⭐ 15,351 | 🐛 485 | 🌐 Python | 📅 2026-11-30: Prowler is a security tool to perform AWS security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness.
+* [Prowler](https://github.com/toniblyx/prowler#features) ⭐ 15,363 | 🐛 487 | 🌐 Python | 📅 2026-12-01: Prowler is a security tool to perform AWS security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness.
 * [git-secrets](https://github.com/awslabs/git-secrets) ⭐ 13,450 | 🐛 131 | 🌐 Shell | 📅 2025-09-17: Prevents you from committing secrets and credentials into git repositories.
-* [my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) ⭐ 9,542 | 🐛 17 | 🌐 Shell | 📅 2026-10-02: List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.
+* [my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) ⭐ 9,543 | 🐛 17 | 🌐 Shell | 📅 2026-10-02: List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.
 * [CloudMapper](https://github.com/duo-labs/cloudmapper) ⭐ 6,289 | 🐛 211 | 🌐 JavaScript | 📅 2024-07-15: CloudMapper helps you analyze your Amazon Web Services (AWS) environments.
 * [Security Monkey](https://github.com/Netflix/security_monkey) ⚠️ Archived: Security Monkey monitors AWS, GCP, OpenStack, and GitHub orgs for assets and their changes over time.
 * [FireProx](https://github.com/ustayready/fireprox) ⭐ 2,298 | 🐛 18 | 🌐 Python | 📅 2023-04-03: AWS API Gateway management tool for creating on the fly HTTP pass-through proxies for unique IP rotation.
@@ -2947,9 +2947,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Browsers
 
-* [Puppeteer](https://github.com/GoogleChrome/puppeteer) ⭐ 95,920 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-30: Headless Chrome Node API. [site](https://pptr.dev/)
-* [uBlock Origin](https://github.com/gorhill/uBlock) ⭐ 69,857 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-30: An efficient blocker for Chromium and Firefox. Fast and lean.
-* [browsergap.ce](https://github.com/dosycorp/browsergap.ce) ⭐ 3,938 | 🐛 0 | 🌐 Shell | 📅 2026-11-30: Simple Isolated Remote Browsers, Open Source
+* [Puppeteer](https://github.com/GoogleChrome/puppeteer) ⭐ 95,929 | 🐛 189 | 🌐 TypeScript | 📅 2026-12-01: Headless Chrome Node API. [site](https://pptr.dev/)
+* [uBlock Origin](https://github.com/gorhill/uBlock) ⭐ 69,890 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-30: An efficient blocker for Chromium and Firefox. Fast and lean.
+* [browsergap.ce](https://github.com/dosycorp/browsergap.ce) ⭐ 3,938 | 🐛 0 | 🌐 Shell | 📅 2026-12-01: Simple Isolated Remote Browsers, Open Source
 * [autochrome](https://github.com/nccgroup/autochrome) ⭐ 482 | 🐛 14 | 🌐 HTML | 📅 2024-04-03: This tool downloads, installs, and configures a shiny new copy of Chromium.
 * [Lightnion](https://github.com/spring-epfl/lightnion) ⭐ 120 | 🐛 12 | 🌐 Python | 📅 2020-10-09: A light version of Tor portable to the browser.
 * [SOK: On the Analysis of Web Browser Security](https://arxiv.org/abs/2112.15561v1)
@@ -2985,14 +2985,14 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 ### Archs
 
 * [me\_cleaner](https://github.com/corna/me_cleaner) ⭐ 5,088 | 🐛 251 | 🌐 Python | 📅 2026-10-02: Tool for partial deblobbing of Intel ME/TXE firmware images.
-* [Hacker Finds Hidden 'God Mode' on Old x86 CPUs](https://www.tomshardware.com/news/x86-hidden-god-mode,37582.html) ->  [rosenbridge](https://github.com/xoreaxeaxeax/rosenbridge) ⭐ 2,626 | 🐛 13 | 🌐 C | 📅 2018-10-12: Hardware backdoors in some x86 CPUs
+* [Hacker Finds Hidden 'God Mode' on Old x86 CPUs](https://www.tomshardware.com/news/x86-hidden-god-mode,37582.html) ->  [rosenbridge](https://github.com/xoreaxeaxeax/rosenbridge) ⭐ 2,627 | 🐛 13 | 🌐 C | 📅 2018-10-12: Hardware backdoors in some x86 CPUs
 * [The Hacker's Hardware Toolkit](https://github.com/yadox666/The-Hackers-Hardware-Toolkit) ⭐ 2,181 | 🐛 5 | 📅 2020-09-07: The best hacker's gadgets for Red Team pentesters and security researchers.
 * [A collection of vulnerable ARM binaries for practicing exploit development](https://github.com/Billy-Ellis/Exploit-Challenges) ⭐ 960 | 🐛 3 | 🌐 C | 📅 2021-11-15
 * [arm vm working out of the box for everyone](https://github.com/nongiach/arm_now) ⭐ 886 | 🐛 21 | 🌐 Python | 📅 2022-09-16
 * [mac-age](https://github.com/hdm/mac-ages) ⚠️ Archived: MAC address age tracking
 * [IntelTEX-PoC](https://github.com/ptresearch/IntelTXE-PoC) ⚠️ Archived: Intel Management Engine JTAG Proof of Concept
 * [Statically compiled ARM binaries for debugging and runtime analysis.](https://github.com/therealsaumil/static-arm-bins/) ⭐ 528 | 🐛 7 | 🌐 C | 📅 2021-03-15
-* [wacker](https://github.com/blunderbuss-wctf/wacker) ⭐ 379 | 🐛 2 | 🌐 C | 📅 2023-07-10: A WPA3 dictionary cracker.
+* [wacker](https://github.com/blunderbuss-wctf/wacker) ⭐ 380 | 🐛 2 | 🌐 C | 📅 2023-07-10: A WPA3 dictionary cracker.
 * [IDA-scripts](https://github.com/secrary/IDA-scripts/) ⭐ 94 | 🐛 0 | 🌐 Python | 📅 2019-02-26: IDAPro scripts/plugins
 * [Osiris](https://publications.cispa.saarland/3431/1/main.pdf): [Automated Discovery ofMicroarchitectural Side Channels](https://github.com/cispa/osiris) ⭐ 68 | 🐛 1 | 🌐 C++ | 📅 2025-06-04
 * [riscv-ida](https://github.com/lcq2/riscv-ida) ⭐ 31 | 🐛 3 | 🌐 Python | 📅 2020-09-05: RISC-V ISA processor module for IDAPro 7.x
@@ -3015,11 +3015,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Hardware
 
-* [awesome flipper](https://github.com/djsime1/awesome-flipperzero) ⭐ 24,788 | 🐛 18 | 📅 2024-09-27: 🐬 A collection of awesome resources for the Flipper Zero device.
-* [Dark Flipper](https://github.com/DarkFlippers/unleashed-firmware) ⭐ 22,905 | 🐛 41 | 🌐 C | 📅 2026-11-29:  Flipper Zero Unleashed Firmware
-* [Valetudo](https://valetudo.cloud): Cloud replacement for vacuum robots enabling local-only operation. [repo](https://github.com/Hypfer/Valetudo) ⭐ 10,088 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-21
-* [My Flipper Shits](https://github.com/aleff-github/my-flipper-shits/) ⭐ 1,924 | 🐛 3 | 🌐 HTML | 📅 2026-11-05: Free and libre source BadUSB payloads for Flipper Zero. \[Windows, GNU/Linux, iOS]
-* [Hacker's guide to deep-learning side-channel attacks: the theory](https://elie.net/blog/security/hacker-guide-to-deep-learning-side-channel-attacks-the-theory/). [SCAAML](https://github.com/google/scaaml) ⭐ 210 | 🐛 50 | 🌐 Python | 📅 2026-11-24: Side Channel Attacks Assisted with Machine Learning
+* [awesome flipper](https://github.com/djsime1/awesome-flipperzero) ⭐ 24,799 | 🐛 18 | 📅 2024-09-27: 🐬 A collection of awesome resources for the Flipper Zero device.
+* [Dark Flipper](https://github.com/DarkFlippers/unleashed-firmware) ⭐ 22,917 | 🐛 42 | 🌐 C | 📅 2026-12-01:  Flipper Zero Unleashed Firmware
+* [Valetudo](https://valetudo.cloud): Cloud replacement for vacuum robots enabling local-only operation. [repo](https://github.com/Hypfer/Valetudo) ⭐ 10,094 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-21
+* [My Flipper Shits](https://github.com/aleff-github/my-flipper-shits/) ⭐ 1,926 | 🐛 3 | 🌐 HTML | 📅 2026-11-05: Free and libre source BadUSB payloads for Flipper Zero. \[Windows, GNU/Linux, iOS]
+* [Hacker's guide to deep-learning side-channel attacks: the theory](https://elie.net/blog/security/hacker-guide-to-deep-learning-side-channel-attacks-the-theory/). [SCAAML](https://github.com/google/scaaml) ⭐ 210 | 🐛 50 | 🌐 Python | 📅 2026-12-01: Side Channel Attacks Assisted with Machine Learning
 * [HammerKit](https://github.com/google/hammer-kit) ⚠️ Archived: HammerKit is an open-source library for inducing and characterizing rowhammer that provides out-of-the-box support for Chrome OS platforms.
 * [Analyzing a buffer overflow in the DLINK DIR-645 with Qiling framework, Part I](https://github.com/nahueldsanchez/blogpost_qiling_dlink_1) ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2020-11-18
 * [ToorCon 14 Badge](https://greatscottgadgets.com/tc14badge/), and [ToorChat](https://github.com/hathcox/ToorChat) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2012-10-21.
@@ -3038,10 +3038,10 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [A Practical Guide to BLE Throughput](https://interrupt.memfault.com/blog/ble-throughput-primer)
   * [Exploiting IoT enabled BLE smart bulb security](https://blog.attify.com/exploiting-iot-enabled-ble-smart-bulb-security/)
 * Wireless / Wifi:
-  * [ESP8266 Deauther Version 2](https://github.com/SpacehuhnTech/esp8266_deauther) ⭐ 15,141 | 🐛 99 | 🌐 C | 📅 2024-08-14: Scan for WiFi devices, block selected connections, create dozens of networks and confuse WiFi scanners!
-  * [hcxdumptool](https://github.com/ZerBea/hcxdumptool) ⭐ 2,240 | 🐛 0 | 🌐 C | 📅 2026-11-30: small tool to capture packets from wlan devices.
+  * [ESP8266 Deauther Version 2](https://github.com/SpacehuhnTech/esp8266_deauther) ⭐ 15,145 | 🐛 99 | 🌐 C | 📅 2024-08-14: Scan for WiFi devices, block selected connections, create dozens of networks and confuse WiFi scanners!
+  * [hcxdumptool](https://github.com/ZerBea/hcxdumptool) ⭐ 2,240 | 🐛 0 | 🌐 C | 📅 2026-12-01: small tool to capture packets from wlan devices.
   * [infernal-twin](https://github.com/entropy1337/infernal-twin) ⭐ 1,290 | 🐛 21 | 🌐 Python | 📅 2022-10-27: wireless hacking - This is automated wireless hacking tool
-  * [Airspy-Utils](https://github.com/kholia/airspy-utils) ⭐ 27 | 🐛 0 | 🌐 C | 📅 2026-11-03: is a small software collection to help with firmware related operations on Airspy HF+ devices.
+  * [Airspy-Utils](https://github.com/kholia/airspy-utils) ⭐ 28 | 🐛 0 | 🌐 C | 📅 2026-11-03: is a small software collection to help with firmware related operations on Airspy HF+ devices.
   * [Cracking WiFi at Scale with One Simple Trick](https://www.cyberark.com/resources/threat-research-blog/cracking-wifi-at-scale-with-one-simple-trick)
   * [Unlocking free WiFi on British Airways](https://www.saxrag.com/tech/reversing/2025/06/01/BAWiFi.html)
 * Drone:
@@ -3076,7 +3076,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### ICS (SCADA)
 
-* [Conpot](https://github.com/mushorg/conpot) ⭐ 1,557 | 🐛 34 | 🌐 Python | 📅 2026-11-09: ICS/SCADA honeypot.
+* [Conpot](https://github.com/mushorg/conpot) ⭐ 1,557 | 🐛 34 | 🌐 Python | 📅 2026-12-01: ICS/SCADA honeypot.
 * [GRASSMARLIN](https://github.com/nsacyber/GRASSMARLIN) ⚠️ Archived: Provides situational awareness of Industrial Control Systems (ICS) and Supervisory Control and Data Acquisition (SCADA) networks in support of network security assessments.
 * [Hello\_Proto](https://github.com/industrialarmy/hello_proto) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2021-08-12: "Banner Grabbing" en entornos industriales.
 * [ATT\&CK® for Industrial Control Systems](https://collaborate.mitre.org/attackics/index.php/Main_Page)
@@ -3093,16 +3093,16 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Radio
 
-* [srsLTE](https://github.com/srsLTE/srsLTE) ⭐ 4,114 | 🐛 384 | 🌐 C++ | 📅 2026-11-09: Open source SDR LTE software suite from Software Radio Systems (SRS)
+* [srsLTE](https://github.com/srsLTE/srsLTE) ⭐ 4,116 | 🐛 384 | 🌐 C++ | 📅 2026-11-09: Open source SDR LTE software suite from Software Radio Systems (SRS)
 * [RFSec-ToolKit](https://github.com/cn0xroot/RFSec-ToolKit) ⭐ 1,739 | 🐛 1 | 📅 2024-05-28 is a collection of Radio Frequency Communication Protocol Hacktools.
-* [Presenting QCSuper](https://labs.p1sec.com/2019/07/09/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones/): a tool for capturing your 2G/3G/4G air traffic on Qualcomm-based phones. [github](https://github.com/P1sec/QCSuper) ⭐ 1,683 | 🐛 120 | 🌐 Python | 📅 2026-10-20
+* [Presenting QCSuper](https://labs.p1sec.com/2019/07/09/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones/): a tool for capturing your 2G/3G/4G air traffic on Qualcomm-based phones. [github](https://github.com/P1sec/QCSuper) ⭐ 1,684 | 🐛 120 | 🌐 Python | 📅 2026-10-20
 * [The gr-gsm project](https://github.com/ptrkrysik/gr-gsm) ⭐ 1,519 | 🐛 1 | 🌐 C++ | 📅 2026-11-13: Gnuradio blocks and tools for receiving GSM transmissions.
 * [Qualcomm chain-of-trust](https://lineageos.org/engineering/Qualcomm-Firmware/)
 * [Logitech keyboards and mice vulnerable to extensive cyber attacks](https://www.heise.de/ct/artikel/Logitech-keyboards-and-mice-vulnerable-to-extensive-cyber-attacks-4464533.html)
 * [A look at GSM](https://harrisonsand.com/posts/gsm-security/)
 * [List of software-defined radios](https://en.wikipedia.org/wiki/List_of_software-defined_radios)
 * [Spectrum Analyzers, Linux](https://www.hitsquad.com/smm/linux/SPECTRUM_ANALYZERS/)
-  * [spek](http://spek.cc/). [repo](https://github.com/alexkay/spek) ⭐ 3,506 | 🐛 152 | 🌐 C++ | 📅 2024-07-28
+  * [spek](http://spek.cc/). [repo](https://github.com/alexkay/spek) ⭐ 3,508 | 🐛 152 | 🌐 C++ | 📅 2024-07-28
   * [Sonic Visualiser](https://www.sonicvisualiser.org/download.html):
   * [SpectMorph](https://www.spectmorph.org/): is a free software project which allows to analyze samples of musical instruments, and to combine them (morphing).
 * [The LibreCellular project](https://librecellular.org/) aims to make it easier to create 4G cellular networks with open source software and low cost software-defined radio (SDR) hardware.
@@ -3126,15 +3126,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Hardening
 
-* [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) ⭐ 32,116 | 🐛 35 | 📅 2026-09-07: An evolving how-to guide for securing a Linux server.
+* [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) ⭐ 32,119 | 🐛 35 | 📅 2026-09-07: An evolving how-to guide for securing a Linux server.
 * [Streisand](https://github.com/StreisandEffect/streisand) ⚠️ Archived sets up a new server running your choice of WireGuard, OpenConnect, OpenSSH, OpenVPN, Shadowsocks, sslh, Stunnel, or a Tor bridge. It also generates custom instructions for all of these services. At the end of the run you are given an HTML file with instructions that can be shared with friends, family members, and fellow activists.
-* [prowler](https://github.com/toniblyx/prowler) ⭐ 15,351 | 🐛 485 | 🌐 Python | 📅 2026-11-30: AWS Security Best Practices Assessment, Auditing, Hardening and Forensics Readiness Tool. It follows guidelines of the CIS Amazon Web Services Foundations Benchmark and additional checks. Official CIS for [AWS guide](https://d0.awsstatic.com/whitepapers/compliance/AWS_CIS_Foundations_Benchmark.pdf).
-* [The Practical Linux Hardening Guide](https://github.com/trimstray/the-practical-linux-hardening-guide) ⭐ 10,932 | 🐛 10 | 📅 2024-11-19: 🔥 This guide details the planning and the tools involved in creating a secure Linux production systems - work in progress.
-* [How to Secure Anything](https://github.com/veeral-patel/how-to-secure-anything) ⭐ 10,269 | 🐛 5 | 📅 2023-03-07. How to systematically secure anything: a repository about security engineering
-* [Securing Docker Containers](https://0x00sec.org/t/securing-docker-containers/16913). [The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.](https://github.com/docker/docker-bench-security) ⭐ 9,718 | 🐛 28 | 🌐 Shell | 📅 2026-06-04
+* [prowler](https://github.com/toniblyx/prowler) ⭐ 15,363 | 🐛 487 | 🌐 Python | 📅 2026-12-01: AWS Security Best Practices Assessment, Auditing, Hardening and Forensics Readiness Tool. It follows guidelines of the CIS Amazon Web Services Foundations Benchmark and additional checks. Official CIS for [AWS guide](https://d0.awsstatic.com/whitepapers/compliance/AWS_CIS_Foundations_Benchmark.pdf).
+* [The Practical Linux Hardening Guide](https://github.com/trimstray/the-practical-linux-hardening-guide) ⭐ 10,931 | 🐛 10 | 📅 2024-11-19: 🔥 This guide details the planning and the tools involved in creating a secure Linux production systems - work in progress.
+* [How to Secure Anything](https://github.com/veeral-patel/how-to-secure-anything) ⭐ 10,273 | 🐛 5 | 📅 2023-03-07. How to systematically secure anything: a repository about security engineering
+* [Securing Docker Containers](https://0x00sec.org/t/securing-docker-containers/16913). [The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.](https://github.com/docker/docker-bench-security) ⭐ 9,717 | 🐛 28 | 🌐 Shell | 📅 2026-06-04
 * [Endlessh](https://github.com/skeeto/endlessh) ⭐ 8,603 | 🐛 49 | 🌐 C | 📅 2024-06-03: an SSH tarpit.
-* [ssh-audit](https://github.com/jtesta/ssh-audit) ⭐ 4,352 | 🐛 44 | 🌐 Python | 📅 2026-11-29: SSH server & client auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)
-* [List of sites with two factor auth](https://github.com/2factorauth/twofactorauth) ⭐ 3,469 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-22
+* [ssh-audit](https://github.com/jtesta/ssh-audit) ⭐ 4,355 | 🐛 42 | 🌐 Python | 📅 2026-11-30: SSH server & client auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)
+* [List of sites with two factor auth](https://github.com/2factorauth/twofactorauth) ⭐ 3,469 | 🐛 49 | 🌐 JavaScript | 📅 2026-11-22
 * [Hardentools](https://github.com/securitywithoutborders/hardentools) ⭐ 3,109 | 🐛 12 | 🌐 Go | 📅 2025-08-10 is a utility that disables a number of risky Windows features.
 * [kconfig-hardened-check](https://github.com/a13xp0p0v/kconfig-hardened-check) ⭐ 2,158 | 🐛 15 | 🌐 Python | 📅 2026-09-19: A tool for checking the hardening options in the Linux kernel config
 * [auditd](https://github.com/Neo23x0/auditd) ⭐ 1,968 | 🐛 19 | 🌐 Shell | 📅 2026-05-04: Best Practice Auditd Configuration.
@@ -3143,7 +3143,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Iptables Essentials](https://github.com/trimstray/iptables-essentials) ⭐ 1,590 | 🐛 4 | 📅 2024-11-19: Common Firewall Rules and Commands.
 * [iptables-essentials](https://github.com/trimstray/iptables-essentials) ⭐ 1,590 | 🐛 4 | 📅 2024-11-19: Iptables Essentials: Common Firewall Rules and Commands.
 * [bdshemu](https://hvmi.github.io/blog/2020/11/11/bdshemu.html): The [Bitdefender](https://github.com/bitdefender/bddisasm) ⭐ 1,096 | 🐛 0 | 🌐 C | 📅 2026-11-09 shellcode emulator
-* [debian-cis](https://github.com/ovh/debian-cis) ⭐ 1,084 | 🐛 10 | 🌐 Shell | 📅 2026-11-09: PCI-DSS compliant Debian 7/8 hardening.
+* [debian-cis](https://github.com/ovh/debian-cis) ⭐ 1,085 | 🐛 11 | 🌐 Shell | 📅 2026-11-30: PCI-DSS compliant Debian 7/8 hardening.
 * [opmsg](https://github.com/stealth/opmsg) ⭐ 758 | 🐛 3 | 🌐 C++ | 📅 2023-03-02: is a replacement for gpg which can encrypt/sign/verify your mails or create/verify detached signatures of local files. Even though the opmsg output looks similar, the concept is entirely different.
 * [ERNW Repository of Hardening Guides](https://github.com/ernw/hardening) ⭐ 655 | 🐛 3 | 📅 2026-10-01: This repository contains various hardening guides compiled by ERNW for various purposes.
 * [ssh-auditor](https://github.com/ncsa/ssh-auditor) ⭐ 616 | 🐛 5 | 🌐 Go | 📅 2023-12-18: The best way to scan for weak ssh passwords on your network
@@ -3192,7 +3192,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### WebServers
 
-* [ENVOY](https://www.envoyproxy.io/) is an open source edge and service proxy, designed for cloud-native applications. [code](https://github.com/envoyproxy/envoy) ⭐ 29,325 | 🐛 1,969 | 🌐 C++ | 📅 2026-11-30
+* [ENVOY](https://www.envoyproxy.io/) is an open source edge and service proxy, designed for cloud-native applications. [code](https://github.com/envoyproxy/envoy) ⭐ 29,331 | 🐛 1,958 | 🌐 C++ | 📅 2026-12-01
 * [Secure Headers](https://github.com/github/secure_headers) ⭐ 3,231 | 🐛 13 | 🌐 Ruby | 📅 2026-11-25: Manages application of security headers with many safe defaults.
 * [NFHTTP](https://github.com/spotify/NFHTTP) ⭐ 589 | 🐛 16 | 🌐 C | 📅 2023-05-23: A cross platform C++ HTTP library that interfaces natively to other platforms.
 * [dotdotslash](https://github.com/jcesarstef/dotdotslash) ⭐ 463 | 🐛 9 | 🌐 Python | 📅 2026-01-11: An tool to help you search for Directory Traversal Vulnerabilities
@@ -3206,7 +3206,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [How to Enable TLS 1.3 in Nginx, Cloudflare?](https://geekflare.com/enable-tls-1-3/)
   * [Apache Web Server Hardening & Security Guide](https://geekflare.com/apache-web-server-hardening-security/) (broken!??)
 * CaCerts
-  * [certstream-server](https://github.com/CaliDog/certstream-server) ⭐ 365 | 🐛 31 | 🌐 Vue | 📅 2026-02-17: Certificate Transparency Log aggregation, parsing, and streaming service written in Elixir
+  * [certstream-server](https://github.com/CaliDog/certstream-server) ⭐ 366 | 🐛 31 | 🌐 Vue | 📅 2026-02-17: Certificate Transparency Log aggregation, parsing, and streaming service written in Elixir
   * [List of free rfc3161 servers.](https://gist.github.com/Manouchehri/fd754e402d98430243455713efada710) TSA Servers
 * Apache:
   * [dotdotslash](https://github.com/jcesarstef/dotdotslash) ⭐ 463 | 🐛 9 | 🌐 Python | 📅 2026-01-11: An tool to help you search for Directory Traversal Vulnerabilities
@@ -3238,15 +3238,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Credentials
 
-* [bitwarden\_rs](https://github.com/dani-garcia/bitwarden_rs/) ⭐ 71,861 | 🐛 64 | 🌐 Rust | 📅 2026-11-30: Unofficial Bitwarden compatible server written in Rust
-* [XSStrike](https://github.com/s0md3v/XSStrike) ⭐ 15,291 | 🐛 93 | 🌐 Python | 📅 2025-04-26: Most advanced XSS detection suite.
+* [bitwarden\_rs](https://github.com/dani-garcia/bitwarden_rs/) ⭐ 71,950 | 🐛 65 | 🌐 Rust | 📅 2026-11-30: Unofficial Bitwarden compatible server written in Rust
+* [XSStrike](https://github.com/s0md3v/XSStrike) ⭐ 15,293 | 🐛 93 | 🌐 Python | 📅 2025-04-26: Most advanced XSS detection suite.
 * [Depix](https://github.com/beurtschipper/Depix) ⚠️ Archived: Recovers passwords from pixelized screenshots.
 * Search if your credentials where leaked: [Cr3dOv3r](https://github.com/D4Vinci/Cr3dOv3r) ⭐ 2,171 | 🐛 12 | 🌐 Python | 📅 2025-12-09
 * [Was my password leaked?](https://davidtavarez.github.io/osint/2019/01/25/pwndb-command-line-tool-python.html) [pwndb](https://github.com/davidtavarez/pwndb) ⚠️ Archived: Search for creadentials leaked on pwndb.
 * [pwndb](https://github.com/davidtavarez/pwndb) ⚠️ Archived: Search for leaked credentials.
 * [pwndb.py](https://github.com/davidtavarez/pwndb) ⚠️ Archived: [Search for leaked credentials](https://davidtavarez.github.io/2019/tutorial-pwndb-command-line-tool-python/).
-* KeePass [awsome](https://github.com/lgg/awesome-keepass) ⭐ 583 | 🐛 3 | 📅 2026-11-28:Curated list of KeePass-related projects
-  * [KeePassium](https://github.com/keepassium/KeePassium) ⭐ 1,772 | 🐛 110 | 🌐 Swift | 📅 2026-05-23: KeePass-compatible password manager for iOS
+* KeePass [awsome](https://github.com/lgg/awesome-keepass) ⭐ 583 | 🐛 0 | 📅 2026-12-01:Curated list of KeePass-related projects
+  * [KeePassium](https://github.com/keepassium/KeePassium) ⭐ 1,776 | 🐛 110 | 🌐 Swift | 📅 2026-05-23: KeePass-compatible password manager for iOS
   * [Launch PowerShell Script From Within KeePass And Include Password Secure String Credential](https://www.sans.org/blog/launch-powershell-script-from-within-keepass-and-include-password-secure-string-credential/), [PowerShell for KeePass Password Manager](https://www.sans.org/blog/powershell-for-keepass-password-manager/), [PowerShell KeePass](https://github.com/PSKeePass/PoShKeePass) ⭐ 255 | 🐛 56 | 🌐 PowerShell | 📅 2020-01-18.
   * [libkeepass](https://github.com/libkeepass/libkeepass) ⭐ 105 | 🐛 0 | 🌐 Python | 📅 2020-10-03: Python module to read KeePass 1.x/KeePassX (v3) and KeePass 2.x (v4) files.
   * [KeepassXC-Pwned](https://github.com/seanbreckenridge/keepassxc-pwned) ⚠️ Archived: Check your keepassxc database against previously breached haveibeenpwned passwords.
@@ -3259,9 +3259,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Tokens
 
-* [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) ⭐ 13,116 | 🐛 5 | 🌐 HTML | 📅 2026-11-02: Guide to using YubiKey for GPG and SSH
-* [This is a practical guide to using YubiKey as a SmartCard for storing GPG encryption and signing keys.](https://github.com/drduh/YubiKey-Guide) ⭐ 13,116 | 🐛 5 | 🌐 HTML | 📅 2026-11-02
-* [yubikey-ssh-setup](https://github.com/jessfraz/dotfiles/blob/master/bin/yubikey-ssh-setup) ⭐ 3,567 | 🐛 0 | 🌐 Shell | 📅 2026-11-30
+* [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) ⭐ 13,119 | 🐛 5 | 🌐 HTML | 📅 2026-11-02: Guide to using YubiKey for GPG and SSH
+* [This is a practical guide to using YubiKey as a SmartCard for storing GPG encryption and signing keys.](https://github.com/drduh/YubiKey-Guide) ⭐ 13,119 | 🐛 5 | 🌐 HTML | 📅 2026-11-02
+* [yubikey-ssh-setup](https://github.com/jessfraz/dotfiles/blob/master/bin/yubikey-ssh-setup) ⭐ 3,568 | 🐛 0 | 🌐 Shell | 📅 2026-12-01
 * [YubiKey at Datadog](https://github.com/DataDog/yubikey) ⚠️ Archived
 * [URU Card](https://en.ovcharov.me/2020/06/29/uru-card-arduino-fido2-authenticator/): Arduino FIDO2 Authenticator. [uru-card](https://github.com/uru-card/uru-card) ⭐ 194 | 🐛 9 | 🌐 C++ | 📅 2023-01-05
 * [Use YubiKey security key to sign into AWS Management Console with YubiKey for multi-factor authentication](https://aws.amazon.com/pt/blogs/security/use-yubikey-security-key-sign-into-aws-management-console/)
@@ -3272,27 +3272,27 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Secure Programming
 
-* [Tooling for verification of PGP signed commits](https://github.com/bitcoin/bitcoin/tree/master/contrib/verify-commits) ⭐ 90,784 | 🐛 843 | 🌐 C++ | 📅 2026-11-30
-* [Checklist of the most important security countermeasures when designing, testing, and releasing your API](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,375 | 🐛 2 | 📅 2026-07-21
-* [rubocop](https://github.com/rubocop-hq/rubocop) ⭐ 12,925 | 🐛 175 | 🌐 Ruby | 📅 2026-11-29: A Ruby static code analyzer and formatter, based on the community Ruby style guide.
-* [sanitizers](https://github.com/google/sanitizers) ⭐ 12,542 | 🐛 549 | 🌐 C | 📅 2026-11-08
-* [QL](https://github.com/Semmle/ql) ⭐ 10,436 | 🐛 1,544 | 🌐 CodeQL | 📅 2026-11-30: The libraries and queries that power CodeQL and LGTM.com
-* [Awesome AppSec](https://github.com/paragonie/awesome-appsec) ⭐ 7,160 | 🐛 51 | 🌐 PHP | 📅 2026-11-25: A curated list of resources for learning about application security.
+* [Tooling for verification of PGP signed commits](https://github.com/bitcoin/bitcoin/tree/master/contrib/verify-commits) ⭐ 90,791 | 🐛 841 | 🌐 C++ | 📅 2026-12-01
+* [Checklist of the most important security countermeasures when designing, testing, and releasing your API](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,376 | 🐛 2 | 📅 2026-07-21
+* [rubocop](https://github.com/rubocop-hq/rubocop) ⭐ 12,927 | 🐛 181 | 🌐 Ruby | 📅 2026-12-01: A Ruby static code analyzer and formatter, based on the community Ruby style guide.
+* [sanitizers](https://github.com/google/sanitizers) ⭐ 12,541 | 🐛 549 | 🌐 C | 📅 2026-11-08
+* [QL](https://github.com/Semmle/ql) ⭐ 10,442 | 🐛 1,547 | 🌐 CodeQL | 📅 2026-12-01: The libraries and queries that power CodeQL and LGTM.com
+* [Awesome AppSec](https://github.com/paragonie/awesome-appsec) ⭐ 7,161 | 🐛 54 | 🌐 PHP | 📅 2026-11-25: A curated list of resources for learning about application security.
 * [TSLint](https://github.com/palantir/tslint) ⚠️ Archived: An extensible linter for the TypeScript language.
-* [Security Scorecards](https://github.com/ossf/scorecard) ⭐ 5,881 | 🐛 376 | 🌐 Go | 📅 2026-11-27: Security health metrics for Open Source. [Check Documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md#check-documentation) ⭐ 5,881 | 🐛 376 | 🌐 Go | 📅 2026-11-27
+* [Security Scorecards](https://github.com/ossf/scorecard) ⭐ 5,890 | 🐛 377 | 🌐 Go | 📅 2026-11-27: Security health metrics for Open Source. [Check Documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md#check-documentation) ⭐ 5,890 | 🐛 377 | 🌐 Go | 📅 2026-11-27
 * [shhgit](https://github.com/eth0izzle/shhgit/) ⭐ 3,996 | 🐛 33 | 🌐 JavaScript | 📅 2025-02-28: Ah [shhgit!](https://www.shhgit.com/) Find GitHub secrets in real time.
 * [Checked C](https://www.microsoft.com/en-us/research/publication/checkedc-making-c-safe-by-extension/): Making C Safe by Extension. [github](https://github.com/Microsoft/checkedc) ⭐ 3,263 | 🐛 74 | 🌐 C | 📅 2024-10-07
-* [Wycheproof](https://github.com/google/wycheproof) ⭐ 3,153 | 🐛 18 | 🌐 Go | 📅 2026-11-29: Project Wycheproof tests crypto libraries against known attacks.
+* [Wycheproof](https://github.com/google/wycheproof) ⭐ 3,156 | 🐛 18 | 🌐 Go | 📅 2026-11-29: Project Wycheproof tests crypto libraries against known attacks.
 * [GitGuardian Documentation and Resources](https://github.com/GitGuardian/APISecurityBestPractices) ⭐ 1,989 | 🐛 12 | 📅 2019-07-08: Resources to help you keep secrets (API keys, database credentials, certificates, ...) out of source code and remediate the issue in case of a leaked API key. Made available by GitGuardian. [python API Client](https://github.com/GitGuardian/py-gitguardian) ⭐ 89 | 🐛 3 | 🌐 Python | 📅 2026-11-30
-* [SLSA](https://github.com/slsa-framework/slsa) ⭐ 1,974 | 🐛 169 | 🌐 HTML | 📅 2026-11-23: Supply-chain Levels for Software Artifacts, Proposal
-* [HACL\*](https://github.com/project-everest/hacl-star) ⭐ 1,848 | 🐛 49 | 🌐 F\* | 📅 2026-11-29: a formally verified cryptographic library written in F\*
-* [Sandboxed API](https://github.com/google/sandboxed-api) ⭐ 1,775 | 🐛 22 | 🌐 C++ | 📅 2026-11-30: Sandboxed API automatically generates sandboxes for C/C++ libraries
+* [SLSA](https://github.com/slsa-framework/slsa) ⭐ 1,975 | 🐛 169 | 🌐 HTML | 📅 2026-11-23: Supply-chain Levels for Software Artifacts, Proposal
+* [HACL\*](https://github.com/project-everest/hacl-star) ⭐ 1,848 | 🐛 50 | 🌐 F\* | 📅 2026-11-29: a formally verified cryptographic library written in F\*
+* [Sandboxed API](https://github.com/google/sandboxed-api) ⭐ 1,776 | 🐛 22 | 🌐 C++ | 📅 2026-12-01: Sandboxed API automatically generates sandboxes for C/C++ libraries
 * [tinyalloc](https://github.com/thi-ng/tinyalloc) ⭐ 821 | 🐛 8 | 🌐 C | 📅 2024-07-24: malloc / free replacement for unmanaged, linear memory situations (e.g. WASM, embedded devices...)
 * [tlse](https://github.com/eduardsui/tlse) ⭐ 686 | 🐛 41 | 🌐 C | 📅 2026-11-25: Single C file TLS 1.2/1.3 implementation, using tomcrypt as crypto library
 * [pigaios](https://github.com/joxeankoret/pigaios) ⭐ 650 | 🐛 14 | 🌐 Python | 📅 2023-01-09: A tool for diffing source codes directly against binaries.  [slides](https://docs.google.com/presentation/d/1ifvugStGL7Qc8xSFeYXp2MGQ6jQGOOMSolBrJy8kCMY/edit#slide=id.g4453e8add5_0_129)
 * [Villoc](https://github.com/wapiflapi/villoc) ⭐ 617 | 🐛 5 | 🌐 Python | 📅 2024-12-05: Villoc is a heap visualisation tool, it's a python script that renders a static html file.
 * [huskyCI](https://github.com/globocom/huskyCI) ⭐ 598 | 🐛 25 | 🌐 Go | 📅 2024-05-15: huskyCI is an open source tool that performs security tests inside CI pipelines of multiple projects and centralizes all results into a database for further analysis and metrics.
-* [MazuCC](https://github.com/jserv/MazuCC) ⭐ 537 | 🐛 5 | 🌐 C | 📅 2020-10-09: A minimalist C compiler with x86\_64 code generation
+* [MazuCC](https://github.com/jserv/MazuCC) ⭐ 538 | 🐛 5 | 🌐 C | 📅 2020-10-09: A minimalist C compiler with x86\_64 code generation
 * [Cheatsheet for finding vulnerable PHP code using grep](https://github.com/dustyfresh/PHP-vulnerability-audit-cheatsheet) ⭐ 358 | 🐛 0 | 📅 2025-03-06: This will assist you in the finding of potentially vulnerable PHP code. Each type of grep command is categorized in the type of vulnerabilities you generally find with that function.
 * [git-wild-hunt](https://github.com/d1vious/git-wild-hunt) ⭐ 297 | 🐛 7 | 🌐 Python | 📅 2022-12-08: A tool to hunt for credentials in github wild AKA git\*hunt
 * [heaphopper](https://github.com/angr/heaphopper) ⭐ 233 | 🐛 1 | 🌐 Python | 📅 2026-09-03: HeapHopper is a bounded model checking framework for Heap-implementations
@@ -3349,11 +3349,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### SAST
 
-* [trivy](https://github.com/aquasecurity/trivy) ⭐ 39,907 | 🐛 350 | 🌐 Go | 📅 2026-11-27: Scanner for vulnerabilities in container images, file systems, and Git repositories, as well as for configuration issues.
+* [trivy](https://github.com/aquasecurity/trivy) ⭐ 39,942 | 🐛 362 | 🌐 Go | 📅 2026-12-01: Scanner for vulnerabilities in container images, file systems, and Git repositories, as well as for configuration issues.
 * [brakeman](https://github.com/presidentbeef/brakeman) ⭐ 7,294 | 🐛 123 | 🌐 Ruby | 📅 2026-11-20: A static analysis security vulnerability scanner for Ruby on Rails applications.
-* [Static analysis powered security scanner for your terraform code](https://github.com/liamg/tfsec) ⭐ 7,055 | 🐛 18 | 🌐 Go | 📅 2026-03-25
+* [Static analysis powered security scanner for your terraform code](https://github.com/liamg/tfsec) ⭐ 7,057 | 🐛 18 | 🌐 Go | 📅 2026-03-25
 * [ikos](https://github.com/NASA-SW-VnV/ikos) ⭐ 3,183 | 🐛 55 | 🌐 C++ | 📅 2026-05-31: Static analyzer for C/C++ based on the theory of Abstract Interpretation.
-* [Sonarqube Community Branch Plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ⭐ 2,913 | 🐛 8 | 🌐 Java | 📅 2026-11-30: A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube.
+* [Sonarqube Community Branch Plugin](https://github.com/mc1arke/sonarqube-community-branch-plugin) ⭐ 2,914 | 🐛 3 | 🌐 Java | 📅 2026-12-01: A plugin that allows branch analysis and pull request decoration in the Community version of Sonarqube.
 * [Trojan Source](https://trojansource.codes/): invisible Source Code Vulnerabilities. [repo](https://github.com/nickboucher/trojan-source) ⭐ 1,289 | 🐛 9 | 🌐 SCSS | 📅 2023-04-26
 * [Scan](https://slscan.io/en/latest/) (skæn) is a free open-source security audit tool for modern DevOps teams. [sast-scan](https://github.com/ShiftLeftSecurity/sast-scan) ⭐ 882 | 🐛 49 | 🌐 Python | 📅 2023-09-01: A Free & Open Source DevSecOps Platform.
 * [Coccinelle](https://coccinelle.gitlabpages.inria.fr/website/):  is a program matching and transformation engine which provides the language SmPL (Semantic Patch Language) for specifying desired matches and transformations in C code.
@@ -3372,13 +3372,13 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Secure Web dev
 
-* [secDevLabs](https://github.com/globocom/secDevLabs) ⭐ 980 | 🐛 34 | 🌐 PHP | 📅 2024-09-25: A laboratory for learning secure web development in a practical manner.
-* [Datashare Server Mode](https://github.com/ICIJ/datashare/wiki/Datashare-Server-Mode) ⭐ 784 | 🐛 86 | 🌐 Java | 📅 2026-11-30
+* [secDevLabs](https://github.com/globocom/secDevLabs) ⭐ 981 | 🐛 34 | 🌐 PHP | 📅 2024-09-25: A laboratory for learning secure web development in a practical manner.
+* [Datashare Server Mode](https://github.com/ICIJ/datashare/wiki/Datashare-Server-Mode) ⭐ 786 | 🐛 86 | 🌐 Java | 📅 2026-12-01
 * [VulnyCode](https://github.com/swisskyrepo/Vulny-Code-Static-Analysis) ⭐ 428 | 🐛 0 | 🌐 PHP | 📅 2025-02-27: PHP Code Static Analysis. Python script to detect vulnerabilities inside PHP source code using static analysis, based on regex
 * [oxAuth](https://github.com/GluuFederation/oxAuth) ⭐ 421 | 🐛 38 | 🌐 Java | 📅 2025-04-03: OAuth 2.0 server and client; OpenID Connect Provider (OP) & UMA Authorization Server (AS).
 * [PwnMachine](https://github.com/yeswehack/pwn-machine) ⭐ 331 | 🐛 13 | 🌐 Vue | 📅 2024-07-31: PwnMachine is a self hosting solution based on docker aiming to provide an easy to use pwning station for bughunters.
 * OWASP:
-  * [OWASP Web Security Testing Guide](https://github.com/OWASP/wstg) ⭐ 10,526 | 🐛 9 | 🌐 CSS | 📅 2026-11-30: The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services. [portal](https://owasp.org/www-project-web-security-testing-guide/)
+  * [OWASP Web Security Testing Guide](https://github.com/OWASP/wstg) ⭐ 10,551 | 🐛 10 | 🌐 CSS | 📅 2026-11-30: The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services. [portal](https://owasp.org/www-project-web-security-testing-guide/)
   * [OWASP-Web-Checklist](https://github.com/0xRadi/OWASP-Web-Checklist) ⭐ 2,223 | 🐛 5 | 📅 2022-08-18: OWASP Web Application Security Testing Checklist.
   * [Projects/OWASP Node js Goat Project](https://wiki.owasp.org/index.php/Projects/OWASP_Node_js_Goat_Project), [repo](https://github.com/OWASP/NodeGoat) ⭐ 2,092 | 🐛 120 | 🌐 HTML | 📅 2024-06-15
   * [OWASP-Testing-Checklist](https://github.com/tanprathan/OWASP-Testing-Checklist) ⭐ 1,840 | 🐛 4 | 📅 2023-02-09
@@ -3390,7 +3390,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
   * [OWASP API Security Project](https://owasp.org/www-project-api-security/)
   * [Exploiting OWASP Top 10 API Vulnerabilities](https://cyc0rpion.medium.com/exploiting-owasp-top-10-api-vulnerabilities-fb9d4b1dd471).
   * CheatSheets:
-    * [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries/) ⭐ 34,256 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-29: The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
+    * [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries/) ⭐ 34,279 | 🐛 30 | 🌐 JavaScript | 📅 2026-12-01: The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
     * [Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
     * [Database Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html)
   * [OWASP Cornucopia](https://owasp.org/www-project-cornucopia/)
@@ -3416,16 +3416,16 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Fuzzing
 
-* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,138 | 🐛 249 | 🌐 Go | 📅 2026-09-26: Fast web fuzzer written in Go
-* [AFLplusplus](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,917 | 🐛 21 | 🌐 C | 📅 2026-11-27: The fuzzer afl++ is afl with community patches, qemu 5.1 upgrade, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt mutators, unicorn\_mode, and a lot more!
+* [ffuf](https://github.com/ffuf/ffuf) ⭐ 17,146 | 🐛 249 | 🌐 Go | 📅 2026-09-26: Fast web fuzzer written in Go
+* [AFLplusplus](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,921 | 🐛 24 | 🌐 C | 📅 2026-11-27: The fuzzer afl++ is afl with community patches, qemu 5.1 upgrade, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt mutators, unicorn\_mode, and a lot more!
 * [Fuzzing-101](https://github.com/antonio-morales/Fuzzing101) ⭐ 3,948 | 🐛 28 | 📅 2026-06-16: Do you want to learn how to fuzz like a real expert, but don't know how to start?
-* [RESTler finds security and reliability bugs through automated fuzzing](https://www.microsoft.com/en-us/research/blog/restler-finds-security-and-reliability-bugs-through-automated-fuzzing/). [RESTler](https://github.com/microsoft/restler-fuzzer) ⭐ 2,975 | 🐛 300 | 🌐 Python | 📅 2026-06-10: is the first stateful REST API fuzzing tool for automatically testing cloud services through their REST APIs and finding security and reliability bugs in these services. [REST API Fuzz Testing (RAFT)](https://github.com/microsoft/rest-api-fuzz-testing) ⚠️ Archived: Source code for self-hosted service developed for Azure, including the API, orchestration engine, and default set of security tools (including MSR's RESTler), that enables developers to embed security tooling into their CI/CD workflows.
+* [RESTler finds security and reliability bugs through automated fuzzing](https://www.microsoft.com/en-us/research/blog/restler-finds-security-and-reliability-bugs-through-automated-fuzzing/). [RESTler](https://github.com/microsoft/restler-fuzzer) ⭐ 2,977 | 🐛 300 | 🌐 Python | 📅 2026-06-10: is the first stateful REST API fuzzing tool for automatically testing cloud services through their REST APIs and finding security and reliability bugs in these services. [REST API Fuzz Testing (RAFT)](https://github.com/microsoft/rest-api-fuzz-testing) ⚠️ Archived: Source code for self-hosted service developed for Azure, including the API, orchestration engine, and default set of security tools (including MSR's RESTler), that enables developers to embed security tooling into their CI/CD workflows.
 * [onefuzz](https://github.com/microsoft/onefuzz) ⚠️ Archived: A self-hosted Fuzzing-As-A-Service platform.
 * [Start-Hollow.ps1](https://github.com/FuzzySecurity/PowerShell-Suite/blob/master/Start-Hollow.ps1) ⭐ 2,748 | 🐛 8 | 🌐 PowerShell | 📅 2021-11-19: My musings with PowerShell
 * [Fuzzilli](https://github.com/googleprojectzero/fuzzilli) ⭐ 2,401 | 🐛 75 | 🌐 Swift | 📅 2026-11-30: A JavaScript Engine Fuzzer.
 * [Structure-Aware Fuzzing with libFuzzer](https://github.com/google/fuzzer-test-suite/blob/master/tutorial/structure-aware-fuzzing.md) ⚠️ Archived with [fuzzer test suite](https://github.com/google/fuzzer-test-suite) ⚠️ Archived
 * [Jackalope](https://github.com/googleprojectzero/Jackalope) ⭐ 1,395 | 🐛 28 | 🌐 C++ | 📅 2026-08-25: Binary, coverage-guided fuzzer for Windows and macOS
-* [Generating Software Tests](https://www.fuzzingbook.org/) ([github](https://github.com/uds-se/fuzzingbook/) ⭐ 1,283 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2026-01-22)
+* [Generating Software Tests](https://www.fuzzingbook.org/) ([github](https://github.com/uds-se/fuzzingbook/) ⭐ 1,284 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2026-01-22)
 * [AFLNet](https://github.com/aflnet/aflnet) ⭐ 1,018 | 🐛 43 | 🌐 C | 📅 2025-05-26: A Greybox Fuzzer for Network Protocols.
 * [auditd-attack](https://github.com/bfuzzy/auditd-attack) ⭐ 826 | 🐛 3 | 📅 2020-07-08: A Linux Auditd rule set mapped to MITRE's Attack Framework
 * [s a n d s i f t e r](https://github.com/Battelle/sandsifter) ⭐ 537 | 🐛 0 | 🌐 Python | 📅 2018-10-11: The x86 processor fuzzer.
@@ -3453,9 +3453,9 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### API
 
-* [Istio](https://github.com/istio/istio) ⭐ 38,544 | 🐛 524 | 🌐 Go | 📅 2026-11-30: An open platform to connect, manage, and secure microservices.
-* [API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,375 | 🐛 2 | 📅 2026-07-21: Checklist of the most important security countermeasures when designing, testing, and releasing your API
-* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,375 | 🐛 2 | 📅 2026-07-21: Checklist of the most important security countermeasures when designing, testing, and releasing your API
+* [Istio](https://github.com/istio/istio) ⭐ 38,549 | 🐛 505 | 🌐 Go | 📅 2026-12-01: An open platform to connect, manage, and secure microservices.
+* [API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,376 | 🐛 2 | 📅 2026-07-21: Checklist of the most important security countermeasures when designing, testing, and releasing your API
+* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,376 | 🐛 2 | 📅 2026-07-21: Checklist of the most important security countermeasures when designing, testing, and releasing your API
 * [MindAPI](https://github.com/dsopas/MindAPI) ⭐ 877 | 🐛 0 | 📅 2026-05-27: Organize your API security assessment by using MindAPI. It's free and open for community collaboration.
 * [hack-requests](https://github.com/boy-hack/hack-requests) ⭐ 474 | 🐛 19 | 🌐 Python | 📅 2023-05-08: The hack-requests is an http network library for hackers
 * [The Web API Checklist](https://mathieu.fenniak.net/the-api-checklist/): 43 Things To Think About When Designing, Testing, and Releasing your API
@@ -3474,7 +3474,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ##### REST
 
-* [REST Security Cheat Sheet](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/REST_Security_Cheat_Sheet.md) ⭐ 34,256 | 🐛 31 | 🌐 JavaScript | 📅 2026-11-29: CheatSheetSeries
+* [REST Security Cheat Sheet](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/REST_Security_Cheat_Sheet.md) ⭐ 34,279 | 🐛 30 | 🌐 JavaScript | 📅 2026-12-01: CheatSheetSeries
 * [bad\_json\_parsers](https://github.com/lovasoa/bad_json_parsers) ⭐ 372 | 🐛 9 | 🌐 Python | 📅 2022-12-08: Exposing problems in json parsers of several programming languages.
 * [REST API Testing Tutorial](https://www.guru99.com/testing-rest-api-manually.html): Sample Manual Test Case
 * [Penetration Testing RESTful Web Services](http://blog.isecurion.com/2017/10/10/penetration-testing-restful-web-services/)
@@ -3499,7 +3499,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Privacy
 
-* [Yggdrasil](https://github.com/yggdrasil-network/yggdrasil-go) ⭐ 5,608 | 🐛 182 | 🌐 Go | 📅 2026-10-24: An experiment in scalable routing as an encrypted IPv6 overlay network.
+* [Yggdrasil](https://github.com/yggdrasil-network/yggdrasil-go) ⭐ 5,612 | 🐛 182 | 🌐 Go | 📅 2026-10-24: An experiment in scalable routing as an encrypted IPv6 overlay network.
 * [apollo](https://github.com/amirgamil/apollo) ⭐ 1,384 | 🐛 8 | 🌐 Go | 📅 2023-10-27: A Unix-style personal search engine and web crawler for your digital footprint.
 * [TrackerControl](https://github.com/OxfordHCC/tracker-control-android) ⭐ 49 | 🐛 0 | 📅 2023-03-19: monitor and control trackers and ads.
 * Apple: [Device and Data Access when Personal Safety is At Risk](https://manuals.info.apple.com/MANUALS/1000/MA1976/en_US/device-and-data-access-when-personal-safety-is-at-risk.pdf)
@@ -3526,29 +3526,29 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### General Tools
 
-* [mkcert](https://github.com/FiloSottile/mkcert) ⭐ 59,958 | 🐛 182 | 🌐 Go | 📅 2024-08-13: A simple zero-config tool to make locally trusted development certificates with any names you'd like
-* [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) ⭐ 47,720 | 🐛 109 | 🌐 Python | 📅 2024-04-18
-* [vault](https://github.com/hashicorp/vault) ⭐ 36,575 | 🐛 1,501 | 🌐 Go | 📅 2026-11-30: A tool for secrets management, encryption as a service, and privileged access management
-* [Google Chromium](https://github.com/Eloston/ungoogled-chromium) ⭐ 28,394 | 🐛 189 | 🌐 Python | 📅 2026-11-25, sans integration with Google
+* [mkcert](https://github.com/FiloSottile/mkcert) ⭐ 59,977 | 🐛 182 | 🌐 Go | 📅 2024-08-13: A simple zero-config tool to make locally trusted development certificates with any names you'd like
+* [Big List of Naughty Strings](https://github.com/minimaxir/big-list-of-naughty-strings) ⭐ 47,719 | 🐛 109 | 🌐 Python | 📅 2024-04-18
+* [vault](https://github.com/hashicorp/vault) ⭐ 36,582 | 🐛 1,502 | 🌐 Go | 📅 2026-12-01: A tool for secrets management, encryption as a service, and privileged access management
+* [Google Chromium](https://github.com/Eloston/ungoogled-chromium) ⭐ 28,410 | 🐛 193 | 🌐 Python | 📅 2026-11-25, sans integration with Google
 * [ngrok](https://github.com/inconshreveable/ngrok) ⚠️ Archived: Introspected tunnels to localhost
-* [chezmoi](https://github.com/twpayne/chezmoi) ⭐ 22,407 | 🐛 53 | 🌐 Go | 📅 2026-11-29: Manage your dotfiles securely across multiple machines.
-* [bettercap](https://github.com/evilsocket/bettercap-ng) ⭐ 20,378 | 🐛 38 | 🌐 Go | 📅 2026-11-25, the Swiss army knife for network attacks and monitoring.
-* [Wifiphisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,021 | 🐛 354 | 🌐 Python | 📅 2026-05-22: is a rogue Access Point framework for conducting red team engagements or Wi-Fi security testing.
-* [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) ⭐ 12,036 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-30: Program for determining types of files for Windows, Linux and MacOS. [DIE Engine](https://github.com/horsicq/DIE-engine) ⭐ 3,392 | 🐛 18 | 🌐 C++ | 📅 2026-11-30
-* [git-bug](https://github.com/MichaelMure/git-bug) ⭐ 10,894 | 🐛 141 | 🌐 Go | 📅 2026-11-27: Distributed bug tracker embedded in Git
-* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,368 | 🐛 44 | 🌐 Rust | 📅 2026-04-30: A command-line hex viewer.
+* [chezmoi](https://github.com/twpayne/chezmoi) ⭐ 22,426 | 🐛 53 | 🌐 Go | 📅 2026-12-01: Manage your dotfiles securely across multiple machines.
+* [bettercap](https://github.com/evilsocket/bettercap-ng) ⭐ 20,388 | 🐛 38 | 🌐 Go | 📅 2026-11-25, the Swiss army knife for network attacks and monitoring.
+* [Wifiphisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,022 | 🐛 354 | 🌐 Python | 📅 2026-05-22: is a rogue Access Point framework for conducting red team engagements or Wi-Fi security testing.
+* [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) ⭐ 12,049 | 🐛 26 | 🌐 JavaScript | 📅 2026-12-01: Program for determining types of files for Windows, Linux and MacOS. [DIE Engine](https://github.com/horsicq/DIE-engine) ⭐ 3,393 | 🐛 18 | 🌐 C++ | 📅 2026-12-01
+* [git-bug](https://github.com/MichaelMure/git-bug) ⭐ 10,895 | 🐛 143 | 🌐 Go | 📅 2026-12-01: Distributed bug tracker embedded in Git
+* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,376 | 🐛 44 | 🌐 Rust | 📅 2026-04-30: A command-line hex viewer.
 * [Pwnagotchi](https://github.com/evilsocket/pwnagotchi) ⭐ 9,276 | 🐛 293 | 🌐 Python | 📅 2026-08-19: (⌐■\_■) - Deep Reinforcement Learning vs WiFI
-* [kbd-audio](https://github.com/ggerganov/kbd-audio) ⭐ 9,039 | 🐛 12 | 🌐 C++ | 📅 2023-01-15: Tools for capturing and analysing keyboard input paired with microphone capture
+* [kbd-audio](https://github.com/ggerganov/kbd-audio) ⭐ 9,055 | 🐛 12 | 🌐 C++ | 📅 2023-01-15: Tools for capturing and analysing keyboard input paired with microphone capture
 * [commando-vm](https://github.com/fireeye/commando-vm) ⭐ 7,856 | 🐛 13 | 🌐 PowerShell | 📅 2025-10-16: a fully customized, Windows-based security distribution for penetration testing and red teaming.
   * [commando packages](https://github.com/mandiant/commando-vm/blob/master/packages.csv) ⭐ 7,856 | 🐛 13 | 🌐 PowerShell | 📅 2025-10-16
 * [structured-text-tools](https://github.com/dbohdan/structured-text-tools) ⭐ 7,149 | 🐛 11 | 📅 2026-10-16: A list of command line tools for manipulating structured text data
 * [howmanypeoplearearound](https://github.com/schollz/howmanypeoplearearound) ⭐ 7,087 | 🐛 27 | 🌐 Python | 📅 2024-08-17: Count the number of people around you  by monitoring wifi signals .
 * [find3](https://github.com/schollz/find3) ⭐ 4,815 | 🐛 78 | 🌐 Go | 📅 2022-12-30: High-precision indoor positioning framework, version 3
 * [usbkill](https://github.com/hephaest0s/usbkill) ⭐ 4,693 | 🐛 34 | 🌐 Python | 📅 2024-03-01: is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer.
-* [fuxploider](https://github.com/almandin/fuxploider) ⭐ 3,340 | 🐛 14 | 🌐 Python | 📅 2025-05-08: File upload vulnerability scanner and exploitation tool.
-* [APTSimulator](https://github.com/NextronSystems/APTSimulator) ⭐ 2,796 | 🐛 4 | 🌐 Batchfile | 📅 2025-09-23: A toolset to make a system look as if it was the victim of an APT attack
+* [fuxploider](https://github.com/almandin/fuxploider) ⭐ 3,343 | 🐛 14 | 🌐 Python | 📅 2025-05-08: File upload vulnerability scanner and exploitation tool.
+* [APTSimulator](https://github.com/NextronSystems/APTSimulator) ⭐ 2,797 | 🐛 4 | 🌐 Batchfile | 📅 2025-09-23: A toolset to make a system look as if it was the victim of an APT attack
 * [trackerjacker](https://github.com/calebmadrigal/trackerjacker) ⭐ 2,747 | 🐛 17 | 🌐 Python | 📅 2026-03-22: Like nmap for mapping wifi networks you're not connected to, plus device tracking
-* [nipe](https://github.com/GouveaHeitor/nipe) ⭐ 2,416 | 🐛 14 | 🌐 Perl | 📅 2026-09-13: is a script to make Tor Network your default gateway.
+* [nipe](https://github.com/GouveaHeitor/nipe) ⭐ 2,417 | 🐛 14 | 🌐 Perl | 📅 2026-09-13: is a script to make Tor Network your default gateway.
 * [solo](https://github.com/SoloKeysSec/solo) ⭐ 2,386 | 🐛 218 | 🌐 C | 📅 2022-11-13: FIDO2 USB+NFC token optimized for security, extensibility, and style
 * [Machine Learning and Security](https://github.com/13o-bbr-bbq/machine_learning_security) ⭐ 2,094 | 🐛 112 | 🌐 Python | 📅 2026-05-07: Source code about machine learning and security.
 * [Bashfuscator](https://github.com/Bashfuscator/Bashfuscator) ⭐ 2,019 | 🐛 20 | 🌐 Python | 📅 2023-09-05: A fully configurable and extendable Bash obfuscation framework. This tool is intended to help both red team and blue team.
@@ -3556,13 +3556,13 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [Gamifying machine learning for stronger security and AI models](https://www.microsoft.com/security/blog/2021/04/08/gamifying-machine-learning-for-stronger-security-and-ai-models/): [CyberBattleSim](https://github.com/microsoft/CyberBattleSim) ⭐ 1,804 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2026-11-13: An experimentation and research platform to investigate the interaction of automated agents in an abstract simulated network environments.
 * [noisy](https://github.com/1tayH/noisy) ⭐ 1,780 | 🐛 21 | 🌐 Python | 📅 2023-11-25: Simple random DNS, HTTP/S internet traffic noise generator
 * [PyREBox](https://github.com/Cisco-Talos/pyrebox) ⚠️ Archived is a Python scriptable Reverse Engineering sandbox
-* [gatekeeper](https://github.com/AltraMayor/gatekeeper) ⭐ 1,657 | 🐛 98 | 🌐 C | 📅 2026-09-23: First open-source DDoS protection system
+* [gatekeeper](https://github.com/AltraMayor/gatekeeper) ⭐ 1,658 | 🐛 98 | 🌐 C | 📅 2026-09-23: First open-source DDoS protection system
 * [python-nubia](https://github.com/facebookincubator/python-nubia/) ⚠️ Archived: A command-line and interactive shell framework.
-* [USB armory](https://github.com/inversepath/usbarmory) ⭐ 1,513 | 🐛 1 | 🌐 Ruby | 📅 2026-11-23: [open source flash-drive-sized computer](http://inversepath.com/usbarmory)
+* [USB armory](https://github.com/inversepath/usbarmory) ⭐ 1,514 | 🐛 1 | 🌐 Ruby | 📅 2026-11-23: [open source flash-drive-sized computer](http://inversepath.com/usbarmory)
 * [XKCD-password-generator](https://github.com/redacted/XKCD-password-generator) ⭐ 1,437 | 🐛 9 | 🌐 Python | 📅 2026-01-24: Generate secure multiword passwords/passphrases, inspired by XKCD
 * [0bin](https://github.com/sametmax/0bin) ⭐ 1,402 | 🐛 37 | 🌐 JavaScript | 📅 2025-08-19: Client side encrypted pastebin.
 * [DarkNet\_ChineseTrading](https://github.com/aoii103/DarkNet_ChineseTrading) ⚠️ Archived
-* [CORE](https://github.com/coreemu/core) ⭐ 848 | 🐛 39 | 🌐 Python | 📅 2026-06-02: The Common Open Research Emulator (CORE) is a tool for emulating networks on one or more machines.
+* [CORE](https://github.com/coreemu/core) ⭐ 849 | 🐛 39 | 🌐 Python | 📅 2026-06-02: The Common Open Research Emulator (CORE) is a tool for emulating networks on one or more machines.
 * [AntiCheat-Testing-Framework](https://github.com/niemand-sec/AntiCheat-Testing-Framework) ⭐ 824 | 🐛 1 | 🌐 C++ | 📅 2022-07-25: Framework to test any Anti-Cheat on the market. This can be used as Template or Code Base to test any Anti-Cheat and learn along the way. All this code is the result of a research done for Recon2019 (Montreal).
 * [Network Security Monitoring on Raspberry Pi type devices](https://github.com/TravisFSmith/SweetSecurity) ⭐ 795 | 🐛 41 | 🌐 Python | 📅 2018-02-09
 * [Unit 42 Public Tools Repo](https://github.com/pan-unit42/public_tools) ⚠️ Archived: Listing of tools released by Palo Alto Networks Threat Intelligence team.
@@ -3576,7 +3576,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 * [freedomfighting](https://github.com/JusticeRage/freedomfighting/) ⭐ 422 | 🐛 1 | 🌐 Python | 📅 2023-05-08: A collection of scripts which may come in handy during your freedom fighting activities.
 * [LASCAR](https://github.com/Ledger-Donjon/lascar) ⭐ 416 | 🐛 0 | 🌐 Python | 📅 2026-11-27: Ledger's Advanced Side-Channel Analysis Repository.
 * [Tool Analysis Result Sheet](https://github.com/JPCERTCC/ToolAnalysisResultSheet) ⭐ 358 | 🐛 0 | 🌐 HTML | 📅 2017-12-04 and [guide](https://jpcertcc.github.io/ToolAnalysisResultSheet/), via [Detecting Lateral Movement through Tracking Event Logs](http://www.jpcert.or.jp/english/pub/sr/ir_research.html) by jpcertcc
-* [Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/): [An inventory of tools and resources about CyberSecurity.](https://github.com/noraj/rawsec-cybersecurity-inventory) ⭐ 354 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29
+* [Rawsec's CyberSecurity Inventory](https://inventory.raw.pm/): [An inventory of tools and resources about CyberSecurity.](https://github.com/noraj/rawsec-cybersecurity-inventory) ⭐ 354 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01
 * [DockerAttack](https://github.com/ZephrFish/DockerAttack) ⚠️ Archived: Various Tools and Docker Images
 * [Beta](https://github.com/DidierStevens/Beta) ⭐ 279 | 🐛 1 | 🌐 Python | 📅 2026-10-12: Beta versions of Didier Stevens's software
 * [Hostintel](https://www.kitploit.com/2019/03/hostintel-modular-python-application-to.html): A Modular Python Application To Collect Intelligence For Malicious Hosts - [github](https://github.com/keithjjones/hostintel) ⭐ 272 | 🐛 1 | 🌐 Python | 📅 2021-04-13
@@ -3649,11 +3649,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Note-taking
 
-* [marktext](https://github.com/marktext/marktext/) ⭐ 64,523 | 🐛 309 | 🌐 TypeScript | 📅 2026-11-25: A simple and elegant markdown editor, available for Linux, macOS and Windows.
-* [helix](https://github.com/helix-editor/helix) ⭐ 47,121 | 🐛 1,774 | 🌐 Rust | 📅 2026-11-30: A post-modern modal text editor.
-* \[trilium]<https://github.com/zadam/trilium> ⭐ 39,179 | 🐛 578 | 🌐 TypeScript | 📅 2026-11-30): Build your personal knowledge base with Trilium Notes.
-* [cherrytree](https://www.giuspen.com/cherrytree/): A hierarchical note taking application, featuring rich text and syntax highlighting, storing data in a single xml or sqlite file. [repo](https://github.com/giuspen/cherrytree) ⭐ 4,010 | 🐛 991 | 🌐 C++ | 📅 2026-11-29
-* [CudaText](https://www.fosshub.com/CudaText.html), [repo](https://github.com/Alexey-T/CudaText) ⭐ 3,257 | 🐛 33 | 🌐 Python | 📅 2026-11-30
+* [marktext](https://github.com/marktext/marktext/) ⭐ 64,571 | 🐛 312 | 🌐 TypeScript | 📅 2026-12-01: A simple and elegant markdown editor, available for Linux, macOS and Windows.
+* [helix](https://github.com/helix-editor/helix) ⭐ 47,148 | 🐛 1,779 | 🌐 Rust | 📅 2026-11-30: A post-modern modal text editor.
+* \[trilium]<https://github.com/zadam/trilium> ⭐ 39,223 | 🐛 577 | 🌐 TypeScript | 📅 2026-12-01): Build your personal knowledge base with Trilium Notes.
+* [cherrytree](https://www.giuspen.com/cherrytree/): A hierarchical note taking application, featuring rich text and syntax highlighting, storing data in a single xml or sqlite file. [repo](https://github.com/giuspen/cherrytree) ⭐ 4,012 | 🐛 991 | 🌐 C++ | 📅 2026-12-01
+* [CudaText](https://www.fosshub.com/CudaText.html), [repo](https://github.com/Alexey-T/CudaText) ⭐ 3,259 | 🐛 35 | 🌐 Python | 📅 2026-12-01
 * [SwiftnessX](https://github.com/ehrishirajsharma/SwiftnessX) ⭐ 918 | 🐛 87 | 🌐 JavaScript | 📅 2023-01-17: A cross-platform note-taking & target-tracking app for penetration testers.
 * [Awesome note-taking apps for hackers !](https://github.com/nil0x42/awesome-hacker-note-taking) ⭐ 396 | 🐛 4 | 📅 2021-01-14
 * [obsidian](https://obsidian.md/download): is a powerful knowledge base that works on top of a local folder of plain text Markdown files.
@@ -3672,7 +3672,7 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 #### Shell tools
 
 * [SubEnum](https://github.com/bing0o/SubEnum) ⭐ 408 | 🐛 2 | 🌐 Shell | 📅 2025-07-30: bash script for Subdomain Enumeration
-* [Python-Scripts](https://github.com/bing0o/Python-Scripts) ⭐ 192 | 🐛 0 | 🌐 Python | 📅 2024-11-12: some scripts for penetration testing.
+* [Python-Scripts](https://github.com/bing0o/Python-Scripts) ⭐ 193 | 🐛 0 | 🌐 Python | 📅 2024-11-12: some scripts for penetration testing.
 * [password-store](https://git.zx2c4.com/password-store/): Simple password manager using gpg and ordinary unix directories.
 
 #### Search Engines
@@ -3699,11 +3699,11 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### VPN
 
-* [Nebula](https://github.com/slackhq/nebula) ⭐ 18,584 | 🐛 135 | 🌐 Go | 📅 2026-11-24: A scalable overlay networking tool with a focus on performance, simplicity and security. [Introducing Nebula](https://slack.engineering/introducing-nebula-the-open-source-global-overlay-network-from-slack/)
-* [SSHuttle](https://github.com/sshuttle/sshuttle) ⭐ 13,689 | 🐛 196 | 🌐 Python | 📅 2026-11-30: Transparent proxy server that works as a poor man's VPN. Forwards over ssh. Doesn't require admin. Works with Linux and MacOS. Supports DNS tunneling.
-* [jigsaw project](https://jigsaw.google.com/vision/) by Alphabet/Google. [Outline](https://github.com/Jigsaw-Code/outline-server) ⭐ 6,264 | 🐛 179 | 🌐 TypeScript | 📅 2026-11-30: VPN Server.
+* [Nebula](https://github.com/slackhq/nebula) ⭐ 18,589 | 🐛 135 | 🌐 Go | 📅 2026-11-30: A scalable overlay networking tool with a focus on performance, simplicity and security. [Introducing Nebula](https://slack.engineering/introducing-nebula-the-open-source-global-overlay-network-from-slack/)
+* [SSHuttle](https://github.com/sshuttle/sshuttle) ⭐ 13,692 | 🐛 194 | 🌐 Python | 📅 2026-12-01: Transparent proxy server that works as a poor man's VPN. Forwards over ssh. Doesn't require admin. Works with Linux and MacOS. Supports DNS tunneling.
+* [jigsaw project](https://jigsaw.google.com/vision/) by Alphabet/Google. [Outline](https://github.com/Jigsaw-Code/outline-server) ⭐ 6,264 | 🐛 177 | 🌐 TypeScript | 📅 2026-11-30: VPN Server.
 * [uncaptcha2](https://github.com/ecthros/uncaptcha2) ⭐ 4,907 | 🐛 5 | 🌐 Python | 📅 2019-01-18: defeating the latest version of ReCaptcha with 91% accuracy
-* [PCredz](https://github.com/lgandx/PCredz) ⭐ 2,607 | 🐛 1 | 🌐 Python | 📅 2026-03-02: This tool extracts Credit card numbers, NTLM(DCE-RPC, HTTP, SQL, LDAP, etc), Kerberos (AS-REQ Pre-Auth etype 23), HTTP Basic, SNMP, POP, SMTP, FTP, IMAP, etc from a pcap file or from a live interface.
+* [PCredz](https://github.com/lgandx/PCredz) ⭐ 2,608 | 🐛 2 | 🌐 Python | 📅 2026-03-02: This tool extracts Credit card numbers, NTLM(DCE-RPC, HTTP, SQL, LDAP, etc), Kerberos (AS-REQ Pre-Auth etype 23), HTTP Basic, SNMP, POP, SMTP, FTP, IMAP, etc from a pcap file or from a live interface.
 * [Nefarious LinkedIn](https://github.com/dandrews/nefarious-linkedin) ⭐ 846 | 🐛 3 | 🌐 JavaScript | 📅 2019-01-08: A look at how LinkedIn spies on its users.
 * [WireGuard](https://www.wireguard.com/): is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography. It aims to be faster, simpler, leaner, and more useful than IPSec, while avoiding the massive headache.
 * [Crockford’s base 32 encoding](https://www.johndcook.com/blog/2018/12/28/base-32-and-base-64-encoding/): Crockford’s base 32 encoding is a compromise between efficiency and human legibility.
@@ -3714,10 +3714,10 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 #### Secure Sharing
 
-* [Cryptomator](https://cryptomator.org/): Multi-platform transparent client-side encryption of your files in the cloud. [code](https://github.com/cryptomator/cryptomator) ⭐ 16,629 | 🐛 262 | 🌐 Java | 📅 2026-11-24
-* Mozilla [send](https://github.com/mozilla/send) ⚠️ Archived: Simple, private file sharing from the makers of Firefox (archived). Revival: [send](https://github.com/timvisee/send) ⭐ 5,958 | 🐛 84 | 🌐 JavaScript | 📅 2026-11-02
+* [Cryptomator](https://cryptomator.org/): Multi-platform transparent client-side encryption of your files in the cloud. [code](https://github.com/cryptomator/cryptomator) ⭐ 16,635 | 🐛 265 | 🌐 Java | 📅 2026-12-01
+* Mozilla [send](https://github.com/mozilla/send) ⚠️ Archived: Simple, private file sharing from the makers of Firefox (archived). Revival: [send](https://github.com/timvisee/send) ⭐ 5,961 | 🐛 84 | 🌐 JavaScript | 📅 2026-11-02
 * [CryFS](https://www.cryfs.org/comparison/): Keep your data safe in the cloud. [code](https://github.com/cryfs/cryfs) ⭐ 2,336 | 🐛 150 | 🌐 Rust | 📅 2026-10-31
-* [ProjectSend](https://github.com/projectsend/projectsend) ⭐ 2,075 | 🐛 17 | 🌐 PHP | 📅 2026-11-24 is a free, open source software that lets you share files with your clients, focused on ease of use and privacy. It supports clients groups, system users roles, statistics, multiple languages, detailed logs... and much more!
+* [ProjectSend](https://github.com/projectsend/projectsend) ⭐ 2,075 | 🐛 18 | 🌐 PHP | 📅 2026-11-24 is a free, open source software that lets you share files with your clients, focused on ease of use and privacy. It supports clients groups, system users roles, statistics, multiple languages, detailed logs... and much more!
 * [DiskCryptor](https://www.diskcryptor.org/) is an open encryption solution that offers encryption of all disk partitions, including the system partition. [code](https://github.com/DavidXanatos/DiskCryptor) ⭐ 664 | 🐛 27 | 🌐 C | 📅 2026-11-20
 * [CipherShed](https://www.ciphershed.org/): is a program that can be used to create encrypted files or encrypt entire drives (including USB flash drives and external HDDs). [code](https://github.com/CipherShed/CipherShed) ⭐ 647 | 🐛 13 | 🌐 C | 📅 2020-12-14
 * [Nextcloud E2E](https://github.com/nextcloud/end_to_end_encryption_rfc) ⭐ 34 | 🐛 35 | 📅 2026-11-12: End-to-end encryption RFC. Some old news [about it](https://www.bitblokes.de/end-to-end-verschluesselung-e2e-nextcloud-14/)
@@ -3728,16 +3728,16 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### CTFs
 
-* [pwntools](https://github.com/Gallopsled/pwntools) ⭐ 13,903 | 🐛 124 | 🌐 Python | 📅 2026-11-25: CTF framework and exploit development library
-* [RsaCtfTool](https://github.com/Ganapati/RsaCtfTool) ⭐ 7,234 | 🐛 10 | 🌐 Python | 📅 2026-11-30: RSA attack tool (mainly for ctf) - retreive private key from weak public key and/or uncipher data
-* [Metasploitable3](https://github.com/rapid7/metasploitable3) ⭐ 5,804 | 🐛 75 | 🌐 HTML | 📅 2025-02-13: is a VM that is built from the ground up with a large amount of security vulnerabilities.
-* [google-ctf](https://github.com/google/google-ctf) ⭐ 5,063 | 🐛 3 | 🌐 Python | 📅 2026-11-16
+* [pwntools](https://github.com/Gallopsled/pwntools) ⭐ 13,906 | 🐛 125 | 🌐 Python | 📅 2026-11-25: CTF framework and exploit development library
+* [RsaCtfTool](https://github.com/Ganapati/RsaCtfTool) ⭐ 7,238 | 🐛 10 | 🌐 Python | 📅 2026-12-01: RSA attack tool (mainly for ctf) - retreive private key from weak public key and/or uncipher data
+* [Metasploitable3](https://github.com/rapid7/metasploitable3) ⭐ 5,806 | 🐛 75 | 🌐 HTML | 📅 2025-02-13: is a VM that is built from the ground up with a large amount of security vulnerabilities.
+* [google-ctf](https://github.com/google/google-ctf) ⭐ 5,064 | 🐛 3 | 🌐 Python | 📅 2026-11-16
 * [HackTheBox CTF Cheatsheet](https://github.com/Ignitetechnologies/HackTheBox-CTF-Writeups) ⭐ 1,851 | 🐛 5 | 📅 2026-03-14: This cheasheet is aimed at the CTF Players and Beginners to help them sort Hack The Box Labs on the basis of Operating System and Difficulty.
 * [ctftool](https://github.com/taviso/ctftool) ⭐ 1,668 | 🐛 15 | 🌐 C | 📅 2021-09-17: Interactive CTF Exploration Tool.
 * [Crypton](https://github.com/ashutosh1206/Crypton) ⚠️ Archived: Library consisting of explanation and implementation of all the existing attacks on various Encryption Systems, Digital Signatures, Key Exchange, Authentication methods along with example challenges from CTFs.
 * [ctf-tasks](https://github.com/j00ru/ctf-tasks) ⭐ 660 | 🐛 0 | 🌐 Python | 📅 2021-11-28: An archive of low-level CTF challenges developed over the years.
 * [$50 million CTF Writeup](https://github.com/manoelt/50M_CTF_Writeup) ⭐ 601 | 🐛 1 | 📅 2019-04-02.
-* [Boss of the SOC (BOTS) Dataset Version 3](https://github.com/splunk/botsv3) ⭐ 529 | 🐛 0 | 📅 2020-06-18
+* [Boss of the SOC (BOTS) Dataset Version 3](https://github.com/splunk/botsv3) ⭐ 531 | 🐛 0 | 📅 2020-06-18
 * [Mellivora](https://github.com/Nakiami/mellivora) ⭐ 451 | 🐛 29 | 🌐 PHP | 📅 2023-12-21 is a CTF engine written in PHP
 * [SA-ctf\_scoreboard](https://github.com/splunk/SA-ctf_scoreboard) ⭐ 130 | 🐛 4 | 🌐 Python | 📅 2022-01-27
 * [35c3ctf-challs](https://github.com/niklasb/35c3ctf-challs) ⭐ 88 | 🐛 0 | 🌐 Python | 📅 2018-12-30
@@ -3789,14 +3789,14 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### General
 
-* [Resources-for-Beginner-Bug-Bounty-Hunters](https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters) ⭐ 12,371 | 🐛 50 | 📅 2024-07-23: A list of resources for those interested in getting started in bug bounties
-* [A curated list of awesome Threat Intelligence resources](https://github.com/hslatman/awesome-threat-intelligence) ⭐ 10,910 | 🐛 180 | 📅 2026-10-30
-* [CleverHans](https://github.com/tensorflow/cleverhans) ⭐ 6,459 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2024-04-10: An adversarial example library for constructing attacks, building defenses, and benchmarking both
-* [Our latest updates on Fully Homomorphic Encryption](https://developers.googleblog.com/2021/06/our-latest-updates-on-fully-homomorphic-encryption.html) [repo](https://github.com/google/fully-homomorphic-encryption) ⭐ 3,786 | 🐛 17 | 🌐 Starlark | 📅 2026-11-27
-* [trillian](https://github.com/google/trillian) ⭐ 3,766 | 🐛 39 | 🌐 Go | 📅 2026-11-18: Trillian implements a Merkle tree whose contents are served from a data storage layer, to allow scalability to extremely large trees.
-* [Yet another SIP003 plugin for shadowsocks, based on v2ray](https://github.com/shadowsocks/v2ray-plugin) ⭐ 2,841 | 🐛 87 | 🌐 Go | 📅 2026-11-14: A SIP003 plugin based on v2ray
+* [Resources-for-Beginner-Bug-Bounty-Hunters](https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters) ⭐ 12,373 | 🐛 50 | 📅 2024-07-23: A list of resources for those interested in getting started in bug bounties
+* [A curated list of awesome Threat Intelligence resources](https://github.com/hslatman/awesome-threat-intelligence) ⭐ 10,914 | 🐛 181 | 📅 2026-10-30
+* [CleverHans](https://github.com/tensorflow/cleverhans) ⭐ 6,458 | 🐛 46 | 🌐 Jupyter Notebook | 📅 2024-04-10: An adversarial example library for constructing attacks, building defenses, and benchmarking both
+* [Our latest updates on Fully Homomorphic Encryption](https://developers.googleblog.com/2021/06/our-latest-updates-on-fully-homomorphic-encryption.html) [repo](https://github.com/google/fully-homomorphic-encryption) ⭐ 3,787 | 🐛 16 | 🌐 Starlark | 📅 2026-12-01
+* [trillian](https://github.com/google/trillian) ⭐ 3,767 | 🐛 41 | 🌐 Go | 📅 2026-11-18: Trillian implements a Merkle tree whose contents are served from a data storage layer, to allow scalability to extremely large trees.
+* [Yet another SIP003 plugin for shadowsocks, based on v2ray](https://github.com/shadowsocks/v2ray-plugin) ⭐ 2,841 | 🐛 88 | 🌐 Go | 📅 2026-11-30: A SIP003 plugin based on v2ray
 * [HTTP/3 Explained](https://daniel.haxx.se/blog/2018/11/26/http3-explained/) - [github](https://github.com/bagder/http3-explained) ⭐ 2,229 | 🐛 12 | 📅 2024-08-07/[http2 explained](https://daniel.haxx.se/http2/) - [github](https://github.com/bagder/http2-explained) ⭐ 2,302 | 🐛 25 | 🌐 CSS | 📅 2024-04-13
-* [hash collisions](https://github.com/corkami/pocs/blob/master/collisions/README.md) ⭐ 1,562 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22 exploitation and other [pocs](https://github.com/corkami/pocs) ⭐ 1,562 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22, a [script to collide PDFs](https://github.com/corkami/pocs/commit/3832f62d8aad64d541c5d1fee755f30c44535374) ⭐ 1,562 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22
+* [hash collisions](https://github.com/corkami/pocs/blob/master/collisions/README.md) ⭐ 1,563 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22 exploitation and other [pocs](https://github.com/corkami/pocs) ⭐ 1,563 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22, a [script to collide PDFs](https://github.com/corkami/pocs/commit/3832f62d8aad64d541c5d1fee755f30c44535374) ⭐ 1,563 | 🐛 7 | 🌐 Assembly | 📅 2024-12-22
 * [AgentMaps](https://github.com/noncomputable/AgentMaps) ⭐ 968 | 🐛 4 | 🌐 JavaScript | 📅 2024-09-17: Make social simulations on interactive maps with Javascript!
 * [Vulncode-DB project](https://github.com/google/vulncode-db) ⚠️ Archived: The vulnerable code database (Vulncode-DB) is a database for vulnerabilities and their corresponding source code if available.
 * [SwiftFilter](https://github.com/SwiftOnSecurity/SwiftFilter) ⭐ 420 | 🐛 8 | 📅 2020-05-09: Exchange Transport rules to detect and enable response to phishing
@@ -3849,15 +3849,15 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ### Fun
 
-* [Enigma, the Bombe, and Typex](https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex) ⭐ 36,629 | 🐛 585 | 🌐 JavaScript | 📅 2026-11-27
+* [Enigma, the Bombe, and Typex](https://github.com/gchq/CyberChef/wiki/Enigma,-the-Bombe,-and-Typex) ⭐ 36,641 | 🐛 585 | 🌐 JavaScript | 📅 2026-11-27
 * [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) ⚠️ Archived: A curated list of awesome warez and piracy links.
-* [Posters, drawings...](https://github.com/corkami/pics) ⭐ 11,520 | 🐛 5 | 🌐 Assembly | 📅 2024-02-18
+* [Posters, drawings...](https://github.com/corkami/pics) ⭐ 11,521 | 🐛 5 | 🌐 Assembly | 📅 2024-02-18
 * [abusing github commit history for the lulz](https://github.com/gelstudios/gitfiti) ⭐ 8,450 | 🐛 19 | 🌐 Python | 📅 2024-10-28
-* [KeyDecoder](https://github.com/MaximeBeasse/KeyDecoder) ⭐ 3,203 | 🐛 5 | 🌐 Dart | 📅 2024-02-04 app lets you use your smartphone or tablet to decode your mechanical keys in seconds.
-* [Dumb Password Rules](https://github.com/dumb-password-rules/dumb-password-rules) ⭐ 3,021 | 🐛 63 | 🌐 Nunjucks | 📅 2026-11-01
+* [KeyDecoder](https://github.com/MaximeBeasse/KeyDecoder) ⭐ 3,204 | 🐛 5 | 🌐 Dart | 📅 2024-02-04 app lets you use your smartphone or tablet to decode your mechanical keys in seconds.
+* [Dumb Password Rules](https://github.com/dumb-password-rules/dumb-password-rules) ⭐ 3,021 | 🐛 63 | 🌐 Nunjucks | 📅 2026-11-30
 * [BitmapFonts](https://github.com/ianhan/BitmapFonts) ⭐ 1,953 | 🐛 3 | 🌐 HTML | 📅 2026-04-16: My collection of bitmap fonts pulled from various demoscene archives over the years
 * [Spoilerwall introduces a brand new concept in the field of network hardening](https://github.com/infobyte/spoilerwall) ⭐ 765 | 🐛 3 | 🌐 Python | 📅 2020-06-22
-* [Reverse Engineering Pokémon GO Plus](https://tinyhack.com/2018/11/21/reverse-engineering-pokemon-go-plus/): TL;DR; You can clone a Pokemon GO Plus device that you own. [pgpemu](https://github.com/yohanes/pgpemu) ⭐ 245 | 🐛 4 | 🌐 C | 📅 2020-07-19: github repo.
+* [Reverse Engineering Pokémon GO Plus](https://tinyhack.com/2018/11/21/reverse-engineering-pokemon-go-plus/): TL;DR; You can clone a Pokemon GO Plus device that you own. [pgpemu](https://github.com/yohanes/pgpemu) ⭐ 246 | 🐛 4 | 🌐 C | 📅 2020-07-19: github repo.
 * [resist\_oped](https://github.com/mkearney/resist_oped/) ⭐ 202 | 🐛 0 | 🌐 R | 📅 2018-09-10: 🕵🏽‍♀️ Identifying the author behind New York Time’s op-ed from inside the Trump White House.
 * [rot8000](http://rot8000.com/Index): rot13 for the Unicode generation ([github](https://github.com/rottytooth/rot8000) ⭐ 128 | 🐛 5 | 🌐 JavaScript | 📅 2025-08-03)
 * [Goodbye-World](https://github.com/datacorruption/Goodbye-World) ⭐ 60 | 🐛 4 | 🌐 Assembly | 📅 2018-09-25: The last program that every developer writes.
@@ -3897,4 +3897,4 @@ jaVasCript:/*-/*`/*\`/*'/*"/**/( oNcliCk=alert() )//%0D%0a%0d%0A//</stYle/</titL
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
